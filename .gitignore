@@ -1,3 +1,4 @@
 # Server-only settings (database login, email)
 app/config.php
 deploy/.env
+malawi/app/config.php

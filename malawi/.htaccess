@@ -1,0 +1,24 @@
+# Malawi site. Lets it work both at /malawi/ inside the main site and as the
+# document root of mw.skywavetech.co.zm in its own folder.
+RewriteEngine On
+
+# Clean URLs: /about serves about.php (existing folders are left alone)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [NC,L]
+
+Options -Indexes
+
+# Interim mitigation for CVE-2026-109618, as on the main site. See SECURITY.md.
+LimitRequestBody 1048576
+
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Never serve the settings file
+<Files "config.php">
+    Require all denied
+</Files>
