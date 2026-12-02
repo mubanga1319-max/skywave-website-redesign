@@ -19,8 +19,8 @@
           "@context": "https://schema.org",
           "@type": "Organization",
           "name": "Skywave Technologies",
-          "url": "https://skywave.com",
-          "logo": "https://skywave.com/public/images/logo/skywave-tech-logo.webp"
+          "url": "https://skywavetech.co.zm",
+          "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp"
       }
   </script>
 
@@ -30,7 +30,7 @@
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Products – Skywave Technologies",
-          "url": "https://skywave.com/products.php"
+          "url": "https://skywavetech.co.zm/products.php"
       }
   </script>
 </head>
@@ -206,6 +206,7 @@
           <a href="index#why">Why Us</a>
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
           <a href="fishafrica">Fish Africa</a>
+          <a href="malawi-office">Malawi Office</a>
         </div>
         <div class="footer-right">
           <a href="index#contact">Contact Us</a>

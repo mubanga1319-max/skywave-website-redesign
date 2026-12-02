@@ -16,6 +16,7 @@ services:
       DB_USER: skywave_web
       DB_PASS: ${DB_PASS:?set in deploy/.env}
       ADMIN_EMAIL: ${ADMIN_EMAIL:-support@skywavetech.co.zm}
+      MALAWI_ADMIN_EMAIL: ${MALAWI_ADMIN_EMAIL:-operations@mw.skywavetech.co.zm}
       SMTP_HOST: ${SMTP_HOST:-}
       SMTP_PORT: ${SMTP_PORT:-587}
       SMTP_USER: ${SMTP_USER:-}

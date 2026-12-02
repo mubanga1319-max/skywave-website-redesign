@@ -16,6 +16,12 @@ if (!isset($page) || !isset($b)) {
             <div class="footer-brand">
                 <img src="<?= $b ?>/public/images/logo/skywave-tech-logo.webp" alt="Skywave Technologies">
                 <p>Business communication solutions.</p>
+                <address class="footer-address">
+                    Plot 526 Songwe Street, New Area 12<br>
+                    PO Box 30269, Lilongwe, Malawi<br>
+                    <a href="tel:+265992350210">+265 992 350 210</a><br>
+                    <a href="mailto:operations@mw.skywavetech.co.zm">operations@mw.skywavetech.co.zm</a>
+                </address>
             </div>
 
             <div class="footer-links">

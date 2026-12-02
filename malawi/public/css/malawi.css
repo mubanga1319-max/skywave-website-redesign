@@ -929,6 +929,11 @@ header nav a.contact-btn::after {
     border-bottom-color: #fff;
 }
 
+.contact-details p {
+    color: #fff;
+    font-weight: 600;
+}
+
 .contact-form {
     background: #fff;
     border: 1px solid var(--line);
@@ -1087,6 +1092,22 @@ footer {
 .footer-brand p {
     color: var(--muted);
     font-size: 0.9rem;
+}
+
+.footer-brand {
+    max-width: 280px;
+}
+
+.footer-address {
+    font-style: normal;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+.footer-address a {
+    color: inherit;
 }
 
 .footer-links {

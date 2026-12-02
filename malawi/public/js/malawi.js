@@ -81,7 +81,7 @@ if (contactForm && formMessage) {
             formMessage.textContent =
                 error instanceof Error && error.message
                     ? error.message
-                    : "An error occurred. Please try again or email info@skywavetech.co.zm.";
+                    : "An error occurred. Please try again or email operations@mw.skywavetech.co.zm.";
             formMessage.classList.add("error");
         } finally {
             if (submitButton) {
