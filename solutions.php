@@ -110,6 +110,7 @@
           <a href="index#why">Why Us</a>
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
           <a href="fishafrica">Fish Africa</a>
+          <a href="malawi-office">Malawi Office</a>
           <a href="privacy-policy">Privacy Policy</a>
         </div>
         <div class="footer-right">

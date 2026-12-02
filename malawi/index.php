@@ -187,8 +187,24 @@ require __DIR__ . '/app/partials/header.php';
                     </p>
                     <div class="contact-details">
                         <div>
+                            <span>Call us</span>
+                            <a href="tel:+265992350210">+265 992 350 210</a>
+                        </div>
+                        <div>
                             <span>Email</span>
-                            <a href="mailto:info@skywavetech.co.zm">info@skywavetech.co.zm</a>
+                            <a href="mailto:operations@mw.skywavetech.co.zm">operations@mw.skywavetech.co.zm</a>
+                        </div>
+                        <div>
+                            <span>Support</span>
+                            <a href="mailto:helpdesk@mw.skywavetech.co.zm">helpdesk@mw.skywavetech.co.zm</a>
+                        </div>
+                        <div>
+                            <span>Office</span>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Plot+526+Songwe+Street%2C+Area+12%2C+Lilongwe%2C+Malawi" target="_blank" rel="noopener">Plot 526 Songwe Street, New Area 12, Lilongwe</a>
+                        </div>
+                        <div>
+                            <span>Postal address</span>
+                            <p>PO Box 30269, Lilongwe, Malawi</p>
                         </div>
                         <div>
                             <span>Customer messaging</span>

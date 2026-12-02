@@ -7,4 +7,6 @@ return [
     'db_user'     => 'skywave_web',
     'db_pass'     => 'change-me',
     'admin_email' => 'support@skywavetech.co.zm',
+    // Malawi site contact form (optional; this is the default)
+    'malawi_admin_email' => 'operations@mw.skywavetech.co.zm',
 ];

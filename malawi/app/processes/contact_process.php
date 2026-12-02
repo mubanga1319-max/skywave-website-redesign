@@ -2,8 +2,9 @@
 /**
  * Contact form handler for the Malawi website.
  *
- * Reuses the same database settings and admin address as the main booking
- * process (app/config.php, environment variables, or development defaults).
+ * Reuses the same database settings as the main booking process
+ * (app/config.php, environment variables, or development defaults).
+ * Enquiries go to the Malawi office: 'malawi_admin_email' / MALAWI_ADMIN_EMAIL.
  */
 header('Content-Type: application/json; charset=utf-8');
 
@@ -38,7 +39,7 @@ $db   = $setting('db_name', 'DB_NAME', 'skywave_db');
 $user = $setting('db_user', 'DB_USER', 'root');
 $pass = $setting('db_pass', 'DB_PASS', '');
 
-$adminEmail = $setting('admin_email', 'ADMIN_EMAIL', 'support@skywavetech.co.zm');
+$adminEmail = $setting('malawi_admin_email', 'MALAWI_ADMIN_EMAIL', 'operations@mw.skywavetech.co.zm');
 
 $name    = trim($_POST['name'] ?? '');
 $email   = trim($_POST['email'] ?? '');
@@ -70,7 +71,7 @@ try {
     http_response_code(500);
     echo json_encode([
         'status'  => 'error',
-        'message' => 'Sorry, we could not save your message. Please email info@skywavetech.co.zm.',
+        'message' => 'Sorry, we could not save your message. Please email operations@mw.skywavetech.co.zm.',
     ]);
     exit;
 }
