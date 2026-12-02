@@ -20,8 +20,15 @@ if (!empty($_POST['website'])) {
     exit;
 }
 
-$configPath = __DIR__ . '/../../../app/config.php';
-$cfg = is_file($configPath) ? (include $configPath) : [];
+// Settings: malawi/app/config.php if the Malawi site has its own copy (e.g. a
+// subdomain with its own folder), otherwise the main site's app/config.php.
+$cfg = [];
+foreach ([__DIR__ . '/../config.php', __DIR__ . '/../../../app/config.php'] as $configPath) {
+    if (is_file($configPath)) {
+        $cfg = include $configPath;
+        break;
+    }
+}
 if (!is_array($cfg)) {
     $cfg = [];
 }

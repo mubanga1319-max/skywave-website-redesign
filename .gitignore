@@ -1,6 +1,7 @@
 # Server-only settings (database login, email)
 app/config.php
 deploy/.env
+<<<<<<< HEAD
 
 # Local working files (not part of the site)
 git-pull-cron.sh
@@ -9,3 +10,6 @@ git-pull-cron.log
 graphify-out/
 *.pdf
 !public/documents/*.pdf
+=======
+malawi/app/config.php
+>>>>>>> a7a83bc (Let the Malawi site run from its own folder on a subdomain)
