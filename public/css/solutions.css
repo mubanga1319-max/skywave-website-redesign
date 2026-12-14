@@ -1,0 +1,37 @@
+/* Solutions overview page: uses about.css for the header, footer and colours. */
+
+.hero.hero-short { height: auto; min-height: 0; padding: 150px 5% 70px; }
+.hero.hero-short h1 { font-size: 2.6rem; }
+.hero.hero-short p { margin-bottom: 0; }
+
+.sol { max-width: 900px; margin: 0 auto; padding: 50px 5% 20px; }
+.sol-options { display: grid; gap: 18px; }
+
+.sol-option {
+  display: flex; align-items: center; gap: 24px;
+  background: white; border: 1px solid #e5e7eb; border-radius: var(--radius);
+  padding: 26px 30px; text-decoration: none; color: inherit;
+  box-shadow: var(--shadow); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.sol-option:hover, .sol-option:focus-visible {
+  transform: translateY(-2px); border-color: var(--blue);
+  box-shadow: 0 10px 26px rgba(22, 59, 108, 0.12);
+}
+.sol-icon {
+  flex: none; width: 60px; height: 60px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: #eaf0f8; color: var(--blue);
+}
+.sol-text { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.sol-title { font-size: 1.3rem; font-weight: 600; color: var(--dark-blue); }
+.sol-desc { color: #4b5563; }
+.sol-arrow { flex: none; color: var(--blue); transition: transform .2s ease; }
+.sol-option:hover .sol-arrow { transform: translateX(4px); }
+
+@media (max-width: 640px) {
+  .hero.hero-short { padding: 120px 5% 50px; }
+  .hero.hero-short h1 { font-size: 2rem; }
+  .sol-option { padding: 20px; gap: 16px; }
+  .sol-icon { width: 48px; height: 48px; }
+  .sol-arrow { display: none; }
+}

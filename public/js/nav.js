@@ -34,7 +34,7 @@
 
   // Pages that have no tab of their own highlight their closest parent tab.
   // (Products, Solutions and Services now have their own tabs.)
-  var NAV_ALIASES = {};
+  var NAV_ALIASES = { voip: "solutions", fishafrica: "solutions", cybersecurity: "solutions" };
 
   links.forEach(function (link) {
     var raw = (link.getAttribute("href") || "").trim();
