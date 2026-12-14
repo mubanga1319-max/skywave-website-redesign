@@ -16,3 +16,7 @@ merging: runs merge into claude/demo-build only; the user approves merging into 
 menu addition (14 Dec, on master as 7f1874f): a 'Cybersecurity' tab after Fish Africa, linking to /cybersecurity
   (cybersecurity.php + public/css/cybersecurity.css). Merge master into the build and add the tab to the shared menu.
   Do not change Fish Africa's content (marketing's request).
+menu change (14 Dec, management, on master as 57b4063): REPLACES the Cybersecurity-tab note above.
+  No Fish Africa or Cybersecurity tabs. 'Solutions' opens an overview page (solutions.php) with three wide option
+  rows: VoIP (/voip, the former Solutions content), Fish Africa (/fishafrica), Cybersecurity (/cybersecurity).
+  No drop-down menu. nav.js highlights Solutions on all three. Merge master into the build before the shared menu work.
