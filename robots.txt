@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skywave.com/sitemap.xml
+Sitemap: https://skywavetech.co.zm/sitemap.xml
