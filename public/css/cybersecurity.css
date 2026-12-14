@@ -26,7 +26,12 @@
 .cyber-cta .hero-btn:hover { background: #e8eef8; }
 .cyber-cta .cyber-note { font-size: 0.85rem; margin: 12px 0 0; color: #b9c6dc; }
 
+.cyber-why.has-img { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; margin-top: 26px; }
+.cyber-why.has-img .cyber-reasons { grid-template-columns: 1fr; gap: 22px; margin: 0; }
+.cyber-photo { width: 100%; height: 100%; max-height: 460px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+
 @media (max-width: 720px) {
+  .cyber-why.has-img { grid-template-columns: 1fr; gap: 26px; }
   .cyber-cards { grid-template-columns: 1fr; }
   .hero.hero-short { padding: 120px 5% 60px; }
   .hero.hero-short h1 { font-size: 2rem; }

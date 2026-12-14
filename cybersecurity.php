@@ -90,6 +90,11 @@
 
       <section class="cyber-block">
         <h2>Why businesses do it</h2>
+        <?php $vaptImg = 'public/images/cybersecurity/vapt.jpg'; $hasImg = file_exists(__DIR__ . '/' . $vaptImg); ?>
+        <div class="cyber-why<?php echo $hasImg ? ' has-img' : ''; ?>">
+          <?php if ($hasImg): ?>
+          <img class="cyber-photo" src="<?php echo $vaptImg; ?>" alt="Two IT specialists reviewing code on a laptop" loading="lazy" width="960" height="641">
+          <?php endif; ?>
         <div class="cyber-reasons">
           <div class="cyber-reason">
             <h3>Audits and compliance</h3>
@@ -111,6 +116,7 @@
             <h3>Act first</h3>
             <p>Fix weaknesses before someone else finds them.</p>
           </div>
+        </div>
         </div>
       </section>
 
