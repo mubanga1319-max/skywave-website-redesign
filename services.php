@@ -51,7 +51,7 @@
         <a href="index#why">Why Us</a>
         <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
         <a href="fishafrica">Fish Africa</a>
-        <a href="https://forms.monday.com/forms/cc4a4cf99833d5baceff5301edec277d?r=use1&amp;Lead+Origin=Website" target="_blank" rel="noopener">VAPT</a>
+        <a href="cybersecurity">Cybersecurity</a>
       </nav>
       <button class="hamburger" id="menuBtn" aria-label="Open menu">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
