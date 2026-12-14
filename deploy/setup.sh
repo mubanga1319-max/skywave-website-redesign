@@ -1,12 +1,18 @@
 #!/bin/bash
 # One-time setup of the Skywave website on a local Linux server with Docker.
-#   sudo git clone https://github.com/skywave/skywave-website.git /opt/skywave-website
-#   sudo bash /opt/skywave-website/deploy/setup.sh
-# Afterwards the server follows GitHub (branch master) by itself, checking every minute.
+#   Main site (branch master, port 80):
+#     sudo git clone https://github.com/skywave/skywave-website.git /opt/skywave-website
+#     sudo bash /opt/skywave-website/deploy/setup.sh
+#   Beta site (branch beta, its own port, containers and database), next to the main site:
+#     sudo git clone -b beta https://github.com/skywave/skywave-website.git /opt/skywave-website-beta
+#     sudo WEB_PORT=8080 bash /opt/skywave-website-beta/deploy/setup.sh
+# Afterwards the server follows GitHub by itself (the branch the folder was cloned on), checking every minute.
 set -euo pipefail
 [ "$(id -u)" = 0 ] || { echo "run with sudo"; exit 1; }
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$DIR"
+NAME="$(basename "$DIR")"      # skywave-website, skywave-website-beta, ...: names the containers and the timer
+BRANCH="$(git symbolic-ref --quiet --short HEAD || echo master)"
 command -v docker >/dev/null || { echo "Docker is not installed"; exit 1; }
 docker compose version >/dev/null || { echo "docker compose is missing"; exit 1; }
 
@@ -16,7 +22,8 @@ if [ ! -f "$ENV" ]; then
   umask 077
   cat > "$ENV" <<CONF
 # Skywave website, server-only settings (not in git). Change, then: sudo bash deploy/update.sh --force
-WEB_PORT=80
+COMPOSE_PROJECT_NAME=$NAME
+WEB_PORT=${WEB_PORT:-80}
 DB_PASS=$(gen 24)
 DB_ROOT_PASS=$(gen 24)
 ADMIN_EMAIL=support@skywavetech.co.zm
@@ -35,11 +42,12 @@ echo "==> Building and starting the website (first time takes a few minutes)"
 docker compose -f deploy/compose.yaml --env-file "$ENV" build --pull
 docker compose -f deploy/compose.yaml --env-file "$ENV" up -d --remove-orphans
 
-echo "==> Following GitHub: checking every minute"
-install -m 644 deploy/skywave-website-update.service deploy/skywave-website-update.timer /etc/systemd/system/
-sed -i "s|/opt/skywave-website|$DIR|g" /etc/systemd/system/skywave-website-update.service
+echo "==> Following GitHub ($BRANCH): checking every minute"
+install -m 644 deploy/skywave-website-update.service "/etc/systemd/system/$NAME-update.service"
+install -m 644 deploy/skywave-website-update.timer "/etc/systemd/system/$NAME-update.timer"
+sed -i "s|/opt/skywave-website/|$DIR/|g" "/etc/systemd/system/$NAME-update.service"
 systemctl daemon-reload
-systemctl enable --now skywave-website-update.timer >/dev/null
+systemctl enable --now "$NAME-update.timer" >/dev/null
 
 # Is the website container up? (Apache stops at once on a settings error)
 dc() { docker compose -f deploy/compose.yaml --env-file "$ENV" "$@"; }
@@ -63,5 +71,5 @@ port=$(grep '^WEB_PORT=' "$ENV" | cut -d= -f2)
 ip=$(hostname -I | awk '{print $1}')
 echo
 echo "Done. The website is at http://$ip${port:+$( [ "$port" = 80 ] || echo ":$port")}/"
-echo "Updates: push to GitHub (master); the server picks them up within a minute."
-echo "Log of updates: journalctl -u skywave-website-update -n 50"
+echo "Updates: push to GitHub ($BRANCH); the server picks them up within a minute."
+echo "Log of updates: journalctl -u $NAME-update -n 50"

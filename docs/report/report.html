@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Skywave Website Improvement Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 14mm 14mm 16mm; }
+  :root { --navy:#10285a; --teal:#0f8a7c; --ink:#1d2433; --muted:#5b6475; --line:#dfe4ec; --soft:#f3f6fa; --red:#c2412d; --green:#1d7a46; }
+  * { box-sizing:border-box; }
+  html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body { margin:0; font-family:Inter, system-ui, sans-serif; font-size:9.8pt; line-height:1.48; color:var(--ink); background:#fff; }
+  h1,h2,h3 { font-family:Outfit, Inter, sans-serif; color:var(--navy); line-height:1.15; margin:0; }
+  h2 { font-size:19pt; font-weight:700; margin-bottom:3mm; }
+  h3 { font-size:12pt; font-weight:600; margin:4mm 0 2mm; }
+  p { margin:0 0 2.2mm; }
+  ul { margin:0 0 2mm; padding-left:4.5mm; }
+  li { margin-bottom:1mm; }
+  .page { page-break-after:always; break-after:page; }
+  .page:last-child { page-break-after:auto; break-after:auto; }
+  .kicker { font-family:Outfit, sans-serif; font-size:8.6pt; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); margin-bottom:1.5mm; }
+  .lead { font-size:10.6pt; color:var(--muted); margin-bottom:4mm; }
+  .muted { color:var(--muted); }
+  .small { font-size:8.4pt; }
+
+  .cover { height:283mm; display:flex; flex-direction:column; justify-content:space-between; background:var(--navy); color:#fff; margin:-14mm -14mm -16mm; padding:24mm 20mm; }
+  .cover h1 { color:#fff; font-size:36pt; font-weight:800; margin:8mm 0 6mm; max-width:150mm; }
+  .cover .sub { font-size:12.5pt; color:#c9d5ec; max-width:140mm; }
+  .cover .brand { font-family:Outfit, sans-serif; font-weight:700; font-size:16pt; }
+  .cover .brand span { color:#4fd1c0; }
+  .cover .meta { font-size:10pt; color:#c9d5ec; border-top:1px solid rgba(255,255,255,.25); padding-top:5mm; display:flex; justify-content:space-between; }
+  .cover .tag { display:inline-block; border:1px solid rgba(255,255,255,.35); border-radius:20px; padding:1.5mm 4mm; font-size:9pt; color:#e3ebf8; }
+
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+  figure { margin:0; }
+  figure img { width:100%; display:block; border:1px solid var(--line); border-radius:1.5mm; }
+  figcaption { font-size:8.2pt; color:var(--muted); margin-top:1.2mm; }
+  .tagline { display:inline-block; font-family:Outfit, sans-serif; font-size:7.8pt; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.7mm 2.4mm; border-radius:1.3mm; margin-bottom:1.3mm; }
+  .t-now { background:#fde4df; color:var(--red); }
+  .t-them { background:#dcf1ec; color:#0b6b60; }
+
+  /* the three blocks used for every change */
+  .blk { border-radius:2.5mm; padding:3.2mm 4.2mm; margin:0 0 3mm; break-inside:avoid; }
+  .blk h4 { font-family:Outfit, sans-serif; font-size:10.5pt; margin:0 0 1.5mm; display:flex; align-items:center; gap:2mm; }
+  .blk h4 i { font-style:normal; display:inline-flex; width:5.5mm; height:5.5mm; border-radius:50%; align-items:center; justify-content:center; color:#fff; font-size:8.5pt; }
+  .now { background:#fdf3f1; border-left:1.1mm solid var(--red); }
+  .now h4 { color:var(--red); } .now h4 i { background:var(--red); }
+  .chg { background:#eef7f6; border-left:1.1mm solid var(--teal); }
+  .chg h4 { color:var(--teal); } .chg h4 i { background:var(--teal); }
+  .why { background:#eef6f0; border-left:1.1mm solid var(--green); }
+  .why h4 { color:var(--green); } .why h4 i { background:var(--green); }
+  .blk ul { margin-bottom:0; }
+
+  table { width:100%; border-collapse:collapse; margin:1mm 0 3mm; font-size:8.9pt; }
+  th, td { text-align:left; vertical-align:top; padding:2mm 2.2mm; border-bottom:1px solid var(--line); }
+  th { font-family:Outfit, sans-serif; font-weight:600; color:var(--navy); background:var(--soft); }
+  td.n { font-family:Outfit, sans-serif; font-weight:800; color:var(--teal); font-size:11pt; }
+  .box { background:var(--soft); border-radius:2.5mm; padding:3.2mm 4.2mm; margin:2mm 0 3mm; break-inside:avoid; }
+  .box h4 { font-family:Outfit, sans-serif; margin:0 0 1.2mm; font-size:10.5pt; color:var(--navy); }
+  .rec-head { display:flex; align-items:baseline; gap:3mm; margin-bottom:1.5mm; }
+  .rec-no { font-family:Outfit, sans-serif; font-weight:800; font-size:24pt; color:var(--teal); line-height:1; }
+  .flow { display:flex; gap:1.6mm; margin:2mm 0 3mm; }
+  .flow div { flex:1; background:#fff; border:1px solid #cfe7e3; border-radius:2mm; padding:2.4mm; font-size:8.5pt; text-align:center; }
+  .flow div b { display:block; font-family:Outfit, sans-serif; color:var(--navy); font-size:9.4pt; margin-bottom:.6mm; }
+  .stat { background:var(--soft); border-radius:2.5mm; padding:3.5mm; }
+  .num { font-family:Outfit, sans-serif; font-weight:800; font-size:22pt; color:var(--red); line-height:1; }
+  .grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:4mm; }
+  .footer-note { margin-top:4mm; font-size:8pt; color:var(--muted); border-top:1px solid var(--line); padding-top:2.5mm; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="page">
+  <div class="cover">
+    <div class="brand">Sky<span>wave</span> Technologies</div>
+    <div>
+      <span class="tag">For management review</span>
+      <h1>Website Improvement Report</h1>
+      <p class="sub">What our website has today, what we want to change, and why, with examples from four leading telecoms companies.</p>
+    </div>
+    <div class="meta"><span>skywavetech.co.zm</span><span>December 2026</span></div>
+  </div>
+</section>
+
+<!-- SUMMARY -->
+<section class="page">
+  <div class="kicker">Summary</div>
+  <h2>Our website describes Skywave, but it doesn't sell for us</h2>
+  <p class="lead">The site looks clean, but a visitor can't see any product we sell, sees almost no real photos, and is sent to a different website for the blog and support. Below are the 8 changes we propose. Each one is explained on its own page in the same way: <b>what's there now</b>, <b>what we want to change</b>, and <b>why</b>.</p>
+
+  <div class="grid3" style="margin-bottom:4mm">
+    <div class="stat"><div class="num">0</div><b>products visible</b><div class="muted small">Every "See products" button opens a login page.</div></div>
+    <div class="stat"><div class="num">0</div><b>photos on 3 of 6 pages</b><div class="muted small">Services, Solutions and About show only icons and text.</div></div>
+    <div class="stat"><div class="num">5</div><b>blog posts in 18 months</b><div class="muted small">On a separate website with no Skywave logo.</div></div>
+  </div>
+
+  <table>
+    <tr><th style="width:7mm">#</th><th style="width:30%">What's there now</th><th style="width:33%">What we want to change</th><th>Why</th></tr>
+    <tr><td class="n">1</td><td>5 category cards. "See products" leads to a login page. No product, model or photo.</td><td><b>A real product catalogue</b>: by brand and by need, with a page for every product.</td><td>Customers and Google can finally find what we sell.</td></tr>
+    <tr><td class="n">2</td><td>Only "Book a Consultation", WhatsApp and Call. No way to ask for a quote on a product.</td><td><b>A quote basket</b>: "Add to quote", a few questions, request sent to sales. No public prices.</td><td>Sales gets complete requests; customers get a fast, tracked answer.</td></tr>
+    <tr><td class="n">3</td><td>No photos on Services, Solutions, About. No team, office or installation photos.</td><td><b>Real photos everywhere</b> and one consistent font and style.</td><td>Photos build trust and make us look as serious as we are.</td></tr>
+    <tr><td class="n">4</td><td>"Expertise, Customization, Reliable Support, Proven Track Record" on 3 pages.</td><td><b>One clear headline and concrete promises.</b></td><td>Visitors understand in seconds why to choose Skywave.</td></tr>
+    <tr><td class="n">5</td><td>No page explains our installation and configuration work.</td><td><b>An "Installation &amp; Setup" page.</b></td><td>It's what makes us different from box sellers, so it should be visible.</td></tr>
+    <tr><td class="n">6</td><td>Blog on skywavetech.cloud, 5 posts in 18 months, hidden under "Resources".</td><td><b>A blog on the main site</b>, 2 posts a month, each linked to products.</td><td>Brings free visitors from Google. Our old posts already reached 1,001 views.</td></tr>
+    <tr><td class="n">7</td><td>"Submit Ticket" only on the separate portal. "Support" isn't in our menu.</td><td><b>A public Support Centre</b> on the main site.</td><td>Customers get help faster; new buyers see we support what we sell.</td></tr>
+    <tr><td class="n">8</td><td>The About page is two paragraphs of text and four cards. No story, no people.</td><td><b>Our story, with photos</b> of the team and real work.</td><td>People trust people. A story is remembered; a list isn't.</td></tr>
+  </table>
+
+  <div class="box"><h4>How management will see it</h4>All 8 changes are being built on a separate <b>beta</b> copy of the website, on our own server, so you can click through the new version before anything changes on the live site.</div>
+</section>
+
+<!-- METHOD -->
+<section class="page">
+  <div class="kicker">How we did this</div>
+  <h2>Four company websites reviewed</h2>
+  <p class="lead">We picked companies that sell what we sell, opened their real websites, and noted what works and what doesn't. Each one taught us something different. Their screenshots appear next to ours throughout the report.</p>
+  <table>
+    <tr><th>Company</th><th>Country</th><th>Why we looked at them</th><th>What we learned from them</th></tr>
+    <tr><td><b>Redstar Africa Networks</b><br><span class="small muted">redstarafrica.com</span></td><td>Kenya</td><td>An African distributor of almost the same brands as us (Yeastar, Yealink, 3CX)</td><td>How to show products, photo quality, the blog</td></tr>
+    <tr><td><b>Pinnacle ICT</b><br><span class="small muted">pinnacle.co.za</span></td><td>South Africa</td><td>A large ICT distributor with a strong visual style</td><td>Font and section style</td></tr>
+    <tr><td><b>TeleDynamics</b><br><span class="small muted">teledynamics.com</span></td><td>USA</td><td>A phone distributor for over 40 years, with a very well-organised catalogue</td><td>Catalogue layout, Installation page, company story, blog habits</td></tr>
+    <tr><td><b>X2 Communications</b><br><span class="small muted">x2comms.co.uk</span></td><td>UK</td><td>A Yeastar distributor, the closest business to ours</td><td>Marketing: clear message, promises, how support works</td></tr>
+  </table>
+
+  <h3>What we already do well and will keep</h3>
+  <div class="blk why">
+    <ul>
+      <li><b>Our customer list:</b> 31 well-known Zambian customer logos (Proflight, Ecobank, Simba, JLR…). Redstar shows none.</li>
+      <li><b>Our numbers:</b> 200+ customers, 2,000+ users, 300+ projects delivered.</li>
+      <li><b>Easy contact:</b> WhatsApp, phone and live chat are already on every page.</li>
+      <li><b>"Authorized Yeastar Distributor"</b> is on the homepage. We'll repeat it on every Yeastar product.</li>
+    </ul>
+  </div>
+  <p class="small muted">Screenshots were taken from the live websites between 24 November and 8 December 2026.</p>
+</section>
+
+<!-- CHANGE 1 -->
+<section class="page">
+  <div class="kicker">Change 1 of 8</div>
+  <div class="rec-head"><span class="rec-no">1</span><h2 style="margin:0">A real product catalogue</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-now">Skywave today: Products page</span><img src="img/sky-products.jpg"><figcaption>Five category cards with icons. No product photo, no model name.</figcaption></figure>
+    <figure><span class="tagline t-now">Skywave today: after "See products"</span><img src="img/sky-login.jpg"><figcaption>All four "See products" buttons open this login page on skywavetech.cloud.</figcaption></figure>
+  </div>
+
+  <div class="blk now" style="margin-top:3mm"><h4><i>1</i>What's there now</h4>
+    <ul>
+      <li>The Products page has 5 category cards (VoIP PBX, Call Center, Gateways, Video Conferencing, IP Phones) with a short description and icons.</li>
+      <li><b>Every "See products" button opens a login page</b>, so a new customer can't see a single product.</li>
+      <li>The brand logos (Yeastar, Yealink, Grandstream, Sangoma, Fanvil, Dell, HP) don't link anywhere.</li>
+      <li>We sell meeting-room and video equipment, but it has no products shown.</li>
+    </ul>
+  </div>
+
+  <div class="blk chg"><h4><i>2</i>What we want to change</h4>
+    <ul>
+      <li>Let customers browse <b>by brand</b> (Yeastar, Yealink, Grandstream, Fanvil…) or <b>by need</b> (phone system, call centre, meeting rooms, gateways).</li>
+      <li>Give each brand its own page saying our status, e.g. "Authorized Yeastar Distributor in Zambia".</li>
+      <li>List every model we sell with a <b>real photo</b>, and give each one its own page (next page).</li>
+    </ul>
+    <div class="flow"><div><b>Products</b>by brand or need</div><div><b>Brand page</b>who they are, product lines</div><div><b>Category</b>models in a grid</div><div><b>Product page</b>photos, benefits, quote</div></div>
+  </div>
+
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>Customers can't buy what they can't see.</b> Today they leave to find the products elsewhere, maybe from a competitor.</li>
+      <li><b>Google can't show products that aren't on our site.</b> Searches like "Yeastar PBX Zambia" or "Yealink phones Lusaka" currently don't lead to us.</li>
+      <li>Every competitor we reviewed shows its full product range. Redstar has 56 pages of products; TeleDynamics shows 1,316 VoIP products.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page">
+  <div class="kicker">Change 1 of 8: examples</div>
+  <h2>How others show their products</h2>
+  <div class="grid2">
+    <figure><span class="tagline t-them">Redstar: brand page</span><img src="img/rs-brand-top.jpg"><figcaption>"Yealink Collaborative Devices in Kenya": picture cards for each product line, then tabs and a grid of models. Writing "in Kenya" also helps local Google searches.</figcaption></figure>
+    <figure><span class="tagline t-them">TeleDynamics: catalogue</span><img src="img/td-catalog.jpg"><figcaption>Brand logos at the top to filter, the number of products, and a tidy grid of real product photos.</figcaption></figure>
+  </div>
+  <div class="grid2" style="margin-top:4mm">
+    <figure><span class="tagline t-them">Redstar: product page</span><img src="img/rs-p550-top.jpg"><figcaption>Photos on the left. On the right, <b>business benefits first</b> (productivity, lower costs, flexibility…), a "Contact Us" button instead of a price, and a datasheet to download.</figcaption></figure>
+    <div>
+      <div class="blk chg"><h4>Each Skywave product page will have</h4>
+        <ul>
+          <li>3–4 real photos</li>
+          <li>"Why it's good for your business" in plain words</li>
+          <li>Who it's for ("offices up to 50 users")</li>
+          <li>Grouped specifications and a datasheet download</li>
+          <li>What's in the box, and related models</li>
+          <li>An <b>"Add to quote"</b> button (Change 2)</li>
+        </ul>
+      </div>
+      <div class="blk why"><h4>Why this layout</h4>
+        A manager buying a phone system cares about results (lower costs, happier customers) before technical details. Leading with benefits speaks to the person who signs the order; the specs are still there for the IT person.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHANGE 2 -->
+<section class="page">
+  <div class="kicker">Change 2 of 8</div>
+  <div class="rec-head"><span class="rec-no">2</span><h2 style="margin:0">A quote basket instead of a shopping cart</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-now">Skywave today: end of Products page</span><img src="img/sky-cta.jpg"><figcaption>The only next steps are a consultation, WhatsApp or a phone call.</figcaption></figure>
+    <div>
+      <div class="blk now"><h4><i>1</i>What's there now</h4>
+        <ul>
+          <li>A customer who knows what they want (e.g. "10 Yealink phones and a Yeastar PBX") has no way to ask for a price on the site.</li>
+          <li>They must book a consultation, call or WhatsApp, and explain everything from the beginning.</li>
+          <li>Sales then has to call back to collect the details: how many users, which site, installation or not.</li>
+        </ul>
+      </div>
+      <div class="blk now"><h4>What competitors do</h4>
+        Redstar has a full shopping cart, but shows no prices and every button says "Contact Us", so the cart goes unused. TeleDynamics hides prices behind a dealer login.
+      </div>
+    </div>
+  </div>
+
+  <div class="blk chg" style="margin-top:3mm"><h4><i>2</i>What we want to change</h4>
+    <div class="flow"><div><b>1. Pick</b>"Add to quote" on any product, with quantity</div><div><b>2. Answer</b>users, sites, cloud or on-site, installation?</div><div><b>3. Send</b>customer gets a reference number at once</div><div><b>4. Sales</b>receives the full request, checks a draft quote, sends it</div></div>
+    <ul>
+      <li><b>No prices on the website</b> (agreed). Customers get a quotation checked by sales.</li>
+      <li>Later: the system prepares a <b>priced draft automatically</b> from our price list, and <b>sales approves it</b> before it's sent.</li>
+    </ul>
+  </div>
+
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>Business buyers ask for quotes, they don't pay online.</b> A quote basket fits how our customers actually buy.</li>
+      <li><b>Sales gets everything needed in one request</b> instead of a "please call me", so quotes go out faster.</li>
+      <li>Every request gets a number and is tracked, so none are forgotten.</li>
+      <li>Accessories and installation can be added to the basket, so orders get bigger.</li>
+      <li>No public prices protects us from exchange-rate changes, stock changes and wrong prices.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CHANGE 3 -->
+<section class="page">
+  <div class="kicker">Change 3 of 8</div>
+  <div class="rec-head"><span class="rec-no">3</span><h2 style="margin:0">Real photos and one consistent look</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-now">Skywave today: Services page</span><img src="img/sky-services.jpg"><figcaption>Icons and text only. The Solutions and About pages look the same.</figcaption></figure>
+    <figure><span class="tagline t-them">Redstar: real product photos</span><img src="img/rs-brand-top.jpg"><figcaption>Sharp, official product photos on a light background make the page feel professional at a glance.</figcaption></figure>
+  </div>
+
+  <div class="blk now" style="margin-top:3mm"><h4><i>1</i>What's there now</h4>
+    <ul>
+      <li><b>Services, Solutions and About have no photos at all</b>, only small icons and text.</li>
+      <li>There are no pictures of our team, office, or the systems we've installed for customers.</li>
+      <li>The homepage uses a generic photo of a person in a Yeastar T-shirt.</li>
+    </ul>
+  </div>
+  <div class="blk chg"><h4><i>2</i>What we want to change</h4>
+    <ul>
+      <li><b>Official manufacturer photos</b> for every product (free from Yeastar, Yealink and others).</li>
+      <li><b>Our own photos</b>: the team, the office, real installations and call centres we've built (with customer permission).</li>
+      <li><b>One font everywhere</b>, with bold titles. We liked Pinnacle's font (Univia Pro), but it's paid, so we'll use a <b>free font with a similar feel</b> and compare four options on the beta.</li>
+      <li>A clean corporate style: navy, white, one accent colour, dark easy-to-read text. To be tried on the beta.</li>
+      <li>Optional: short videos (testimonial, installation), <b>click to play, never autoplay</b>.</li>
+    </ul>
+  </div>
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>Photos build trust.</b> A page with no pictures looks unfinished, and visitors judge a company in seconds.</li>
+      <li><b>Real photos of our work prove what we say.</b> Anyone can write "Proven Track Record"; a photo of a call centre we installed shows it.</li>
+      <li>X2 Communications uses only logos and free stock photos, and its site feels empty because of it. We don't want to repeat that.</li>
+      <li>Video helps, but costs effort, goes out of date and can slow the site, so we'd use it carefully.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CHANGE 4 -->
+<section class="page">
+  <div class="kicker">Change 4 of 8</div>
+  <div class="rec-head"><span class="rec-no">4</span><h2 style="margin:0">A clear message and concrete promises</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-now">Skywave today: homepage</span><img src="img/sky-home.jpg"><figcaption>A slider: the message changes every few seconds, and "Authorized Yeastar Distributor" is only one slide of three.</figcaption></figure>
+    <figure><span class="tagline t-them">X2 Communications: homepage</span><img src="img/x2-hero.jpg"><figcaption>One badge, one headline, one sentence. In three seconds you know who they serve and what they promise.</figcaption></figure>
+  </div>
+  <figure style="margin-top:3mm"><span class="tagline t-now">Skywave today: "Why Choose Skywave"</span><img src="img/sky-why.jpg"><figcaption>The same four general words appear on the Home, Services and About pages.</figcaption></figure>
+
+  <div class="blk now" style="margin-top:3mm"><h4><i>1</i>What's there now</h4>
+    Our "why choose us" is <b>Expertise, Customization, Reliable Support, Proven Track Record</b>, repeated on three pages. Any company in any industry could say the same words.
+  </div>
+  <div class="blk chg"><h4><i>2</i>What we want to change</h4>
+    <table style="margin:0 0 2mm">
+      <tr><th style="width:38%">Instead of</th><th>Say something concrete (examples, to be confirmed)</th></tr>
+      <tr><td>"Expertise"</td><td>"Authorized Yeastar partner with trained engineers in Zambia"</td></tr>
+      <tr><td>"Customization"</td><td>"Delivered ready to work: configured, installed and tested"</td></tr>
+      <tr><td>"Reliable Support"</td><td>"Local support, with a response time we commit to"</td></tr>
+      <tr><td>"Proven Track Record"</td><td>"200+ customers including Proflight and Ecobank", plus real customer quotes</td></tr>
+    </table>
+    <ul><li>One fixed headline instead of a slider, and a short FAQ at the bottom of each page.</li></ul>
+  </div>
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    Visitors decide in a few seconds whether to stay. A clear promise tells them they're in the right place and why we're different. Concrete facts are believed; general words are skipped. FAQs answer doubts before a call, and Google shows them in search results.
+  </div>
+</section>
+
+<!-- CHANGE 5 -->
+<section class="page">
+  <div class="kicker">Change 5 of 8</div>
+  <div class="rec-head"><span class="rec-no">5</span><h2 style="margin:0">An "Installation &amp; Setup" page</h2></div>
+
+  <div class="grid2">
+    <div>
+      <div class="blk now"><h4><i>1</i>What's there now</h4>
+        <ul>
+          <li>We configure, install and test every system we sell, but <b>no page explains this work</b>.</li>
+          <li>It's only mentioned in one line on the Services page ("Installation, monitoring, troubleshooting…").</li>
+          <li>A visitor can't tell us apart from someone who just sells boxes.</li>
+        </ul>
+      </div>
+      <div class="blk chg"><h4><i>2</i>What we want to change</h4>
+        A page that answers simple questions in plain language, like TeleDynamics does:
+        <ul>
+          <li><b>What</b> we set up: extensions, voicemail, IVR menus, phone labels, firmware, network settings.</li>
+          <li><b>How</b> we test everything before handover.</li>
+          <li><b>When</b>: how long it takes.</li>
+          <li>A short <b>setup questionnaire</b> linked to the quote basket.</li>
+        </ul>
+      </div>
+    </div>
+    <figure><span class="tagline t-them">TeleDynamics: "Provisioning" page</span><img src="img/td-prov.jpg"><figcaption>Plain questions (What? How? Why?) and friendly language: "Do you really want to open each box, plug them in… put it back in the box? We have it down to a science."</figcaption></figure>
+  </div>
+
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>Installation and support are what make Skywave different</b> from cheaper online sellers. If we don't explain them, customers compare us on hardware price only.</li>
+      <li>A customer who reads exactly what we set up trusts us more and understands why our quote includes installation.</li>
+      <li>The questionnaire collects the setup details in advance, which saves our engineers time.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CHANGE 6 -->
+<section class="page">
+  <div class="kicker">Change 6 of 8</div>
+  <div class="rec-head"><span class="rec-no">6</span><h2 style="margin:0">A blog that brings customers from Google</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-now">Skywave today: blog on skywavetech.cloud</span><img src="img/sky-blog.jpg"><figcaption>5 posts, 4 without a cover image, no Skywave logo. Still: 1,001, 646 and 610 views on the top three.</figcaption></figure>
+    <figure><span class="tagline t-them">Redstar: blog</span><img src="img/rs-blog.jpg"><figcaption>About 24 posts, 1–3 a month, each answering a buyer's question "… in Kenya" and linking to products.</figcaption></figure>
+  </div>
+
+  <div class="blk now" style="margin-top:3mm"><h4><i>1</i>What's there now</h4>
+    <ul>
+      <li>The blog is on a <b>separate website</b> (skywavetech.cloud) behind a menu item called "Resources", with no Skywave logo.</li>
+      <li><b>5 posts in 18 months</b>, with a gap of over a year. Posts don't link to our products.</li>
+      <li>The site's Google information names skywave.com instead of skywavetech.co.zm.</li>
+    </ul>
+  </div>
+  <div class="blk chg"><h4><i>2</i>What we want to change</h4>
+    <ul>
+      <li>Move the blog to <b>skywavetech.co.zm/blog</b>, keeping the old posts' Google ranking with redirects.</li>
+      <li><b>2 good posts a month</b> on a fixed day, each with a named author and a cover photo.</li>
+      <li>Topics from real customer questions: "Moving from analogue lines to VoIP in Zambia", "3CX vs Yeastar for Zambian businesses", "Phone systems for hotels and schools".</li>
+      <li>Every post ends with the matching products and a "Talk to an expert" button.</li>
+      <li>Connect the site to Google Search Console and fix the site's Google information.</li>
+    </ul>
+  </div>
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>Free customers from Google.</b> People search for answers before they buy. If our article answers them, we're the first company they meet.</li>
+      <li><b>The demand is proven:</b> with no promotion, our hotel post reached 1,001 views.</li>
+      <li>One website gets all the Google credit; two websites split it.</li>
+      <li>Realistic: Google takes <b>3–6 months</b> to rank new posts. Few Zambian companies write about these topics, so our chances are good.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CHANGE 7 -->
+<section class="page">
+  <div class="kicker">Change 7 of 8</div>
+  <div class="rec-head"><span class="rec-no">7</span><h2 style="margin:0">A public Support Centre on the main site</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-them">X2 Communications: "who does what"</span><img src="img/x2-support.jpg"><figcaption>Support split into what the customer can do (add users, reset passwords) and what X2 handles (complex faults, broken hardware).</figcaption></figure>
+    <figure><span class="tagline t-them">Redstar: Helpdesk</span><img src="img/rs-helpdesk.jpg"><figcaption>Helpdesk is in the main menu (good), but it's a bare form with no hours, response times or FAQ (we'll do better).</figcaption></figure>
+  </div>
+
+  <div class="blk now" style="margin-top:3mm"><h4><i>1</i>What's there now</h4>
+    <ul>
+      <li><b>"Support" isn't in our main menu.</b> The only way to open a ticket is the "Submit Ticket" button on the separate skywavetech.cloud portal.</li>
+      <li>Nothing tells customers our support hours, how fast we respond, or what they can fix themselves.</li>
+    </ul>
+  </div>
+  <div class="blk chg"><h4><i>2</i>What we want to change</h4>
+    <div class="grid2">
+      <ul>
+        <li>"Support" in the main menu</li>
+        <li>Support hours, response times, urgent WhatsApp and phone</li>
+        <li><b>"What you can do yourself"</b> with short guides</li>
+      </ul>
+      <ul>
+        <li><b>"What Skywave handles"</b>, with response times by priority</li>
+        <li>FAQs by product</li>
+        <li>A better ticket form that gives a ticket number</li>
+      </ul>
+    </div>
+  </div>
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>Existing customers get help faster</b>, and many small questions are answered by the guides, which frees our engineers.</li>
+      <li><b>New buyers see that we support what we sell</b>, which is a strong reason to choose a local company.</li>
+      <li>Clear response times set expectations and reduce frustrated follow-up calls.</li>
+    </ul>
+    <p class="small muted" style="margin:1.5mm 0 0">The workflow behind the form (who receives tickets, priorities, follow-up) is being designed with marketing.</p>
+  </div>
+</section>
+
+<!-- CHANGE 8 -->
+<section class="page">
+  <div class="kicker">Change 8 of 8</div>
+  <div class="rec-head"><span class="rec-no">8</span><h2 style="margin:0">An About page that tells our story</h2></div>
+
+  <div class="grid2">
+    <figure><span class="tagline t-now">Skywave today: About page</span><img src="img/sky-about.jpg"><figcaption>Two paragraphs and four service cards. No founder, no team, no photos.</figcaption></figure>
+    <div>
+      <div class="blk now"><h4><i>1</i>What's there now</h4>
+        The About page repeats what the Services page says. It doesn't say who started Skywave, why, or what we've achieved, and there isn't a single photo.
+      </div>
+      <div class="blk now"><h4>What competitors do</h4>
+        TeleDynamics tells a memorable story: a telephone engineer who left the Bell System in 1981 to start selling phones. Its weakness is a wall of text with no photos.
+      </div>
+    </div>
+  </div>
+
+  <div class="blk chg" style="margin-top:3mm"><h4><i>2</i>What we want to change</h4>
+    <ul>
+      <li>Who founded Skywave, why, and the key milestones (first big customer, Yeastar partnership, expansion to Malawi…).</li>
+      <li><b>Photos</b> of the team, the office and real installations.</li>
+      <li>Our customer logos and numbers, which already work well.</li>
+    </ul>
+  </div>
+  <div class="blk why"><h4><i>3</i>Why</h4>
+    <ul>
+      <li><b>People buy from people.</b> Faces and a real story make a company trustworthy, especially for a long-term service like a phone system.</li>
+      <li>A story is remembered and repeated; a list of services is forgotten.</li>
+      <li>The About page is one of the most visited pages on business websites. Today ours adds nothing new.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- DECISIONS + NEXT -->
+<section class="page">
+  <div class="kicker">Next steps</div>
+  <h2>Decisions needed and what happens next</h2>
+
+  <h3>Decisions needed from management</h3>
+  <table>
+    <tr><th style="width:7mm">#</th><th>Question</th><th style="width:58mm">Our suggestion</th></tr>
+    <tr><td class="n">1</td><td>Where should quote requests go?</td><td>Straight into Odoo (CRM / Sales), so they're tracked</td></tr>
+    <tr><td class="n">2</td><td>Who keeps the price list up to date for automatic draft quotes?</td><td>Sales, reviewed monthly</td></tr>
+    <tr><td class="n">3</td><td>What quote response time do we promise customers?</td><td>Within 1 working day</td></tr>
+    <tr><td class="n">4</td><td>Who writes and publishes the 2 blog posts a month?</td><td>Marketing, with input from engineers</td></tr>
+    <tr><td class="n">5</td><td>Support: who receives tickets, priorities, response times?</td><td>Being designed with marketing</td></tr>
+    <tr><td class="n">6</td><td>Can we photograph the team, office and customer installations?</td><td>Yes, with customer permission</td></tr>
+  </table>
+
+  <h3>What happens next</h3>
+  <div class="flow">
+    <div><b>1. Beta demo</b>Build the 8 changes on the beta site</div>
+    <div><b>2. Review</b>Management clicks through it and gives feedback</div>
+    <div><b>3. Content</b>Photos, product list, first blog posts, support guides</div>
+    <div><b>4. Go live</b>Replace the current site, move the blog, connect Google</div>
+  </div>
+
+  <div class="box"><h4>In one sentence</h4>Show our products with real photos, make asking for a quote effortless, say clearly why Skywave is different, and bring the blog and support onto one website that Google can find.</div>
+
+  <p class="footer-note">Sources: redstarafrica.com, pinnacle.co.za, teledynamics.com, x2comms.co.uk, skywavetech.co.zm and skywavetech.cloud, all reviewed in a web browser between 24 November and 8 December 2026. Detailed working notes: docs/redesign-notes.md in the website project.</p>
+</section>
+
+</body>
+</html>

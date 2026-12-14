@@ -1,6 +1,7 @@
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+OpenCode sessions read `AGENTS.md`, which mirrors this guidance; keep the two files in sync.
 
 ## Overview
 
@@ -37,7 +38,7 @@ There are two separate sites in one repo:
 - Each checkout follows the branch it was cloned on and takes its names (compose project, systemd timer, lock) from its folder name. The `beta` branch runs this way as a demo site at `/opt/skywave-website-beta` on its own port (see `deploy/README.md`).
 - The web container is rebuilt only when something under `deploy/` changes, or with `update.sh --force`.
 - Mail is sent through msmtp, configured from the `SMTP_*` variables in `deploy/.env`. Without `SMTP_HOST`, `mail()` does nothing, but bookings are still saved.
-- `deploy/apache-site.conf` returns 404 for `docs/`, `graphify-out/`, `.playwright-mcp/`, `deploy/`, `app/database/`, `app/config*`, dotfiles and `README.md`/`SECURITY.md`. If you add another non-public directory, add it to this block too.
+- `deploy/apache-site.conf` returns 404 for `docs/`, `tools/`, `graphify-out/`, `.playwright-mcp/`, `deploy/`, `app/database/`, `app/config*`, dotfiles and `README.md`/`SECURITY.md`. If you add another non-public directory, add it to this block too.
 - `docs/.htaccess` denies web access to `docs/` on Apache/cPanel hosting. `docs/` holds internal planning files; never publish them.
 - `.htaccess` also matters for shared/cPanel hosting. It sets the extensionless rewrite, security headers and `LimitRequestBody 1048576`, an interim mitigation for a PHP CVE (see `SECURITY.md`). PHP must be 8.2.35+, 8.3.36+, 8.4.27+ or 8.5.12+.
 

@@ -16,6 +16,23 @@ sudo bash /opt/skywave-website/deploy/setup.sh
 It creates `deploy/.env` (database passwords, port, email settings; not in git), builds and
 starts the containers, and installs `skywave-website-update.timer`, which checks GitHub every minute.
 
+## Beta site (demo of the redesign)
+
+The `beta` branch runs next to the main site on the same server, on its own port, with its own
+containers and its own (empty) bookings database. It follows the `beta` branch the same way the main
+site follows `master`:
+
+```bash
+sudo git clone -b beta https://github.com/skywave/skywave-website.git /opt/skywave-website-beta
+sudo WEB_PORT=8080 bash /opt/skywave-website-beta/deploy/setup.sh
+```
+
+The folder name decides the names: containers `skywave-website-beta-*`, timer
+`skywave-website-beta-update.timer`, log `journalctl -u skywave-website-beta-update -n 50`.
+For the other commands below, use `/opt/skywave-website-beta` instead of `/opt/skywave-website`.
+To remove it: `sudo systemctl disable --now skywave-website-beta-update.timer`, then
+`sudo docker compose -f /opt/skywave-website-beta/deploy/compose.yaml --env-file /opt/skywave-website-beta/deploy/.env down -v`.
+
 ## Day to day
 
 - **Change the site:** commit and push to `master`. The server updates itself within a minute.
@@ -35,4 +52,4 @@ Fill in `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM` in `d
 ## Not served
 
 `docs/`, `graphify-out/`, `.playwright-mcp/`, `deploy/`, `app/database/`, `app/config.php`, `.git`
-and the Markdown files are refused by the web server (404).
+and `README.md`, `SECURITY.md`, `AGENTS.md`, `CLAUDE.md` are refused by the web server (404).

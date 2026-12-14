@@ -1,4 +1,6 @@
 # Skywave website on a local server. Run deploy/setup.sh once; updates then arrive from GitHub by themselves.
+# A second copy (e.g. the beta site) sets COMPOSE_PROJECT_NAME in its deploy/.env, which overrides this
+# name, so its containers, image and database volume are separate from the main site's.
 name: skywave-website
 
 services:
@@ -6,7 +8,6 @@ services:
     build:
       context: ..
       dockerfile: deploy/Dockerfile
-    image: skywave-website-web
     restart: unless-stopped
     ports:
       - "${WEB_PORT:-80}:80"

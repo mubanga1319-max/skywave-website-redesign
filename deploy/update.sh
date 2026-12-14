@@ -1,13 +1,14 @@
 #!/bin/bash
 # Bring the website up to date with GitHub (run every minute by skywave-website-update.timer).
-#   Pulls the branch (default master). If the Docker files changed, rebuilds the website container.
+#   Pulls the branch this checkout is on (master for the main site, beta for the beta site).
+#   If the Docker files changed, rebuilds the website container.
 #   Files edited by hand on the server are overwritten: change things in GitHub instead.
 #   deploy/.env and app/config.php are not in git, so they are kept.
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
-BRANCH="${BRANCH:-master}"
 cd "$DIR"
-exec 9>/run/skywave-website-update.lock
+BRANCH="${BRANCH:-$(git symbolic-ref --quiet --short HEAD || echo master)}"
+exec 9>"/run/$(basename "$DIR")-update.lock"
 flock -n 9 || exit 0
 
 git fetch --quiet origin "$BRANCH"
