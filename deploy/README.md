@@ -52,4 +52,4 @@ Fill in `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM` in `d
 ## Not served
 
 `docs/`, `graphify-out/`, `.playwright-mcp/`, `deploy/`, `app/database/`, `app/config.php`, `.git`
-and the Markdown files are refused by the web server (404).
+and `README.md`, `SECURITY.md`, `AGENTS.md`, `CLAUDE.md` are refused by the web server (404).
