@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Planning meeting agenda</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:13mm 14mm 15mm}
+:root{--navy:#10285a;--teal:#0f8a7c;--ink:#1d2433;--muted:#5b6475;--line:#d5dbe6;--soft:#f4f6fa}
+*{box-sizing:border-box}html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:Inter,sans-serif;font-size:8.8pt;line-height:1.4;color:var(--ink)}
+h1,h2{font-family:Outfit,sans-serif;color:var(--navy);margin:0}
+h1{font-size:18pt;font-weight:800;margin-bottom:1mm} h2{font-size:11pt;margin:4mm 0 1.5mm;padding-bottom:1mm;border-bottom:1.4px solid var(--navy)}
+.sub{color:var(--muted);margin-bottom:3mm}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;background:var(--soft);border-left:1.4mm solid var(--teal);padding:2mm 3mm;margin-bottom:2mm}
+.meta b{display:block;font-family:Outfit,sans-serif;color:var(--navy);font-size:8pt;text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;font-size:8.2pt;margin:1mm 0 2mm}
+th,td{text-align:left;vertical-align:top;padding:1.4mm 1.8mm;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font-family:Outfit,sans-serif;font-weight:600;font-size:7.9pt}
+td.id{font-family:Outfit,sans-serif;font-weight:700;color:var(--navy)}
+td.w{background:#fffdf5}
+ul{margin:0;padding-left:4.5mm} li{margin-bottom:.6mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+</style></head><body>
+<h1>Planning meeting: build approach, branches, testing and schedule</h1>
+<div class="sub">Agenda and pre-read. Website Improvement programme, Skywave Technologies.</div>
+<div class="meta"><div><b>When</b>Tonight, 10 December 2026</div><div><b>Length</b>About 60 minutes</div><div><b>Who</b>Sage and the people who run the scheduled tasks</div><div><b>Pre-read</b>WBS and Task Batches PDFs</div></div>
+
+<h2>Purpose</h2>
+<p>Agree how the 88 tasks are run, merged and tested, so the demo build can start on Monday 14 December.</p>
+
+<h2>Items to decide</h2>
+<table>
+<tr><th style="width:3%">#</th><th style="width:19%">Topic</th><th style="width:27%">Decision needed</th><th style="width:30%">Recommendation</th><th style="width:5%">Min</th><th>Decision recorded</th></tr>
+<tr><td class="id">1</td><td><b>Demo date and scope</b></td><td>The build estimate is about 48.5 hours; the plan allows 5 days (3 build, 2 buffer). Pick one: keep Wed 16 with fewer brands, move the demo to Fri 18, keep the dates and accept the risk, or cut scope.</td><td>Keep Wed 16 and fill one or two brands fully (with real photos). Add the other brands after the demo. Moves the largest tasks (1.3, 1.5) down to a size that fits.</td><td>10</td><td class="w"></td></tr>
+<tr><td class="id">2</td><td><b>Branch layout and who merges</b></td><td>Milestone branches off <i>beta</i>, one branch per scheduled run, tags m0 to m5. Who merges into <i>beta</i>?</td><td>Runs push only to their own branch. Claude merges into <i>beta</i> after the audit passes and you approve. Rollback = previous tag.</td><td>10</td><td class="w"></td></tr>
+<tr><td class="id">3</td><td><b>Release path</b></td><td>Does <i>deploy/</i> (second-checkout setup on <i>beta</i>) go into <i>master</i>?</td><td>No. Cut a release branch from <i>beta</i> without <i>deploy/</i>. Decide again at release.</td><td>5</td><td class="w"></td></tr>
+<tr><td class="id">4</td><td><b>Testing</b></td><td>Add the test scripts as their own group (about 3 to 4 hours) and fix the merge gate.</td><td>Yes. Gate = syntax check, route list, link crawl, form tests, screenshots. Email tests use a test address, never the real mailboxes.</td><td>10</td><td class="w"></td></tr>
+<tr><td class="id">5</td><td><b>Scheduling and audit</b></td><td>What each scheduled run may do; what the audit checks; how you are notified.</td><td>Own branch only; no pushes to <i>beta</i> or <i>master</i>; audit checks each task's "done when" and saves evidence; you review at the three sittings.</td><td>10</td><td class="w"></td></tr>
+<tr><td class="id">6</td><td><b>Open inputs (Gate 1)</b></td><td>Product list approach; sales mailbox address; quote fields; support option A or B; who gives the Odoo CRM address.</td><td>Start from the manufacturer ranges (Yeastar, Yealink first). Support option B, A as fallback.</td><td>10</td><td class="w"></td></tr>
+<tr><td class="id">7</td><td><b>Next steps</b></td><td>Who does what before Monday; when the first runs start.</td><td>Update the WBS and Task Batches with branches and tests; schedule Groups B and C first.</td><td>5</td><td class="w"></td></tr>
+</table>
+
+<div class="cols">
+<div><h2>Before the meeting</h2><ul><li>Read the WBS summary page and the Task Batches order of work.</li><li>Have the sales mailbox address and a test address ready.</li><li>Know your hours available Mon to Fri.</li></ul></div>
+<div><h2>Expected outcome</h2><ul><li>Demo date and scope settled</li><li>Branch rules and merge owner agreed</li><li>Test gate defined</li><li>Gate 1 answers given</li><li>First scheduled runs listed</li></ul></div>
+</div>
+</body></html>

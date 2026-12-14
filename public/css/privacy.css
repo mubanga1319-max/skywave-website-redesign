@@ -1,0 +1,62 @@
+/* Privacy Policy page: uses about.css for the header, footer and colours; these rules lay out the policy text. */
+
+.hero.hero-short {
+  height: auto;
+  min-height: 0;
+  padding: 150px 5% 70px;
+}
+
+.hero.hero-short h1 { font-size: 2.6rem; }
+.hero.hero-short p { margin-bottom: 0; }
+
+.policy {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 50px 5% 20px;
+}
+
+.policy .effective {
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.policy h2 {
+  font-size: 1.4rem;
+  color: var(--dark-blue);
+  margin: 40px 0 12px;
+  scroll-margin-top: 100px; /* keeps the heading clear of the fixed header when opened from a #link */
+}
+
+.policy p { margin-bottom: 14px; }
+
+.policy ul {
+  margin: 0 0 16px 22px;
+}
+
+.policy li { margin-bottom: 8px; }
+
+.policy a { color: var(--blue); }
+
+.policy .deletion-box {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid var(--blue);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 16px 0;
+}
+
+.policy .deletion-box h3 {
+  font-size: 1.05rem;
+  color: var(--dark-blue);
+  margin-bottom: 6px;
+}
+
+.policy .deletion-box p:last-child { margin-bottom: 0; }
+
+.policy address { font-style: normal; }
+
+@media (max-width: 640px) {
+  .hero.hero-short { padding: 120px 5% 50px; }
+  .hero.hero-short h1 { font-size: 2rem; }
+}

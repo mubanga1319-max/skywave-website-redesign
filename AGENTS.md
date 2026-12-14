@@ -36,13 +36,15 @@ php -S localhost:8000 router.php
 - `app/database/skywave_db.sql` runs only when the MariaDB volume is first created, so editing it
   does not migrate an existing database.
 
-## Deploy: pushing is deploying
+## Deploy: the live site is cPanel; pushing updates the staging server
 
-- Production is Docker (`php:8.3-apache` + MariaDB 11) with the checkout bind-mounted read-only as
-  the docroot. A systemd timer runs `deploy/update.sh` every minute: hard-reset to the branch the
-  checkout is on, then `git clean -fd`. Pushing to `master` updates the main site; the demo
-  checkout at `/opt/skywave-website-beta` follows `beta`. Never fix anything by editing files on
-  the server — only `deploy/.env` and `app/config.php` survive an update.
+- The live site (skywavetech.co.zm) is on cPanel. The technical team publishes the approved repo
+  version there by hand, so no push changes the live site by itself.
+- The staging server runs Docker (`php:8.3-apache` + MariaDB 11) with the checkout bind-mounted
+  read-only as the docroot. A systemd timer runs `deploy/update.sh` every minute: hard-reset to the
+  branch the checkout is on, then `git clean -fd`. Pushing to `master` updates the staging main
+  site; the demo checkout at `/opt/skywave-website-beta` follows `beta`. Never fix anything by
+  editing files on the server: only `deploy/.env` and `app/config.php` survive an update.
 - Check `git branch --show-current` before pushing: a push updates whichever site follows that
   branch (this also means unmerged work on `beta` never reaches production).
 - Any change under `deploy/` rebuilds the web container on the next update; `deploy/update.sh

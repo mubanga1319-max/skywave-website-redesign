@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Work Breakdown Structure</title><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+@page { size: A4 landscape; margin: 12mm 12mm 14mm;
+  @bottom-left { content: "Skywave Technologies · Website Improvement · Work Breakdown Structure"; font: 7.6pt Inter, sans-serif; color:#5b6475; }
+  @bottom-right { content: counter(page); font: 7.6pt Inter, sans-serif; color:#5b6475; } }
+:root{--navy:#10285a;--teal:#0f8a7c;--ink:#1d2433;--muted:#5b6475;--line:#d5dbe6;--soft:#f4f6fa;--amber:#a86d10;}
+*{box-sizing:border-box} html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:Inter,sans-serif;font-size:8.4pt;line-height:1.38;color:var(--ink)}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;color:var(--navy);margin:0;line-height:1.2}
+h1{font-size:20pt;font-weight:800;margin-bottom:1.5mm} h2{font-size:12.5pt;margin:0 0 1mm} 
+.sub{color:var(--muted);margin-bottom:4mm}
+p{margin:0 0 2mm}
+table{width:100%;border-collapse:collapse;margin:1mm 0 3mm;font-size:7.5pt}
+th,td{text-align:left;vertical-align:top;padding:1mm 1.5mm;border-bottom:1px solid var(--line)}
+th{font-family:Outfit,sans-serif;font-weight:600;color:#fff;background:var(--navy);font-size:7.7pt}
+tr{break-inside:avoid} tbody tr:nth-child(even) td{background:#fafbfd}
+td.id{font-family:Outfit,sans-serif;font-weight:700;color:var(--navy);white-space:nowrap}
+td.n{text-align:right;white-space:nowrap}
+.gh{background:var(--soft);border-left:1.4mm solid var(--teal);padding:2mm 3mm;margin:0 0 2mm;break-after:avoid}
+.gh b{font-family:Outfit,sans-serif;color:var(--navy);font-size:10.5pt} .gh span{color:var(--muted);margin-left:3mm}
+.gh div{color:var(--muted);font-size:8pt}
+.pg{break-before:page}
+.note{border-left:1.2mm solid var(--amber);background:#fdf8ec;padding:2mm 3mm;margin:2mm 0 3mm;font-size:8.2pt}
+.ext{color:var(--amber);font-weight:600}
+tfoot td{font-weight:700;background:var(--soft)}
+</style></head><body>
+<h1>Website Improvement: Work Breakdown Structure</h1><div class="sub">Working document for Website Development. Every task has an input, an output and a dependency. Tasks are listed in the order they are done. WBS numbers match the eight changes in the Improvement Report (0 is the foundation, 9 is the demo check, 10 is the release). Version 1.0, 10 December 2026.</div>
+<h2>Summary by milestone</h2><table><thead><tr><th style="width:6%">Milestone</th><th style="width:30%">Work</th><th style="width:15%">Planned window</th><th>Outcome</th><th style="width:6%">Tasks</th><th style="width:8%">Est. hours</th></tr></thead><tbody>
+<tr><td class="id">M0</td><td>Foundation (WBS 0)</td><td>Mon 14 Dec, morning</td><td>One shared menu, footer and look across every page; routes ready.</td><td class="n">12</td><td class="n">5.5</td></tr>
+<tr><td class="id">M1</td><td>Product catalogue (WBS 1)</td><td>Mon 14 Dec, afternoon</td><td>Browse by brand or need; brand and product pages with real photos; shop links removed.</td><td class="n">14</td><td class="n">12.75</td></tr>
+<tr><td class="id">M2</td><td>Quote request (WBS 2)</td><td>Tue 15 Dec, morning</td><td>From Add to quote to a confirmation with a reference number; request emailed to sales.</td><td class="n">12</td><td class="n">7.25</td></tr>
+<tr><td class="id">M3</td><td>Blog (WBS 6)</td><td>Tue 15 Dec, afternoon</td><td>Blog on the main website with the five existing posts.</td><td class="n">10</td><td class="n">6</td></tr>
+<tr><td class="id">M4</td><td>Pages and messaging (WBS 3, 4, 5, 7, 8)</td><td>Wed 16 Dec, morning</td><td>New homepage message, Installation, Support, About, FAQs and imagery.</td><td class="n">22</td><td class="n">12.25</td></tr>
+<tr><td class="id">M5</td><td>Demo ready (WBS 9)</td><td>Wed 16 Dec, afternoon</td><td>A manager can click from the homepage to a submitted quote without help.</td><td class="n">7</td><td class="n">4.75</td></tr>
+<tr><td class="id">M6</td><td>Release (WBS 10)</td><td>After approval</td><td>Approved version live on the website; Odoo settings in place.</td><td class="n">11</td><td class="n">2.25</td></tr>
+</tbody><tfoot><tr><td colspan="4">Total (Website Development effort only; waiting time on other people is not counted)</td><td class="n">88</td><td class="n">50.75</td></tr></tfoot></table>
+<div class="note"><b>Reading the estimate.</b> Building the demo (M0 to M5) adds to about 48.5 hours, roughly 6.1 working days at 8 hours. The plan allows three build days (Mon 14 to Wed 16 December) and two buffer days (Thu 17 and Fri 18), which is 5 days. The estimate assumes AI-assisted building, about 20 to 30 products and official manufacturer photos. Product photos and product content (1.3, 1.5, together 5 hours) are the largest tasks. These figures are first estimates and should be reviewed against the schedule before the demo date is confirmed. The release (M6) adds about 2.25 hours after approval.</div>
+<div class="pg"></div><h2>Tasks that depend on other people</h2><table><thead><tr><th style="width:6%">Task</th><th>What is needed</th><th style="width:18%">From</th><th style="width:16%">Needed by</th><th style="width:22%">If it is late</th></tr></thead><tbody>
+<tr><td class="id">1.1</td><td>Brand and model list (or confirmation to use the manufacturer ranges)</td><td>Sales</td><td>Mon 14 Dec, 09:00</td><td>Start from manufacturer ranges</td></tr>
+<tr><td class="id">10.8</td><td>CRM email address for quote requests</td><td>Odoo administrator</td><td>Tue 15 Dec, 09:00</td><td>Quotes go to a sales mailbox</td></tr>
+<tr><td class="id">5.1</td><td>Installation description confirmed</td><td>Engineers</td><td>Tue 15 Dec, 09:00</td><td>Installation page waits; nothing else is blocked</td></tr>
+<tr><td class="id">4.2</td><td>Homepage copy approved</td><td>Management</td><td>Wed 16 Dec, 09:00</td><td>Homepage keeps current text in the demo</td></tr>
+<tr><td class="id">7.1</td><td>Support hours and response targets</td><td>Support</td><td>Wed 16 Dec, 09:00</td><td>Support page shows the layout with values to confirm</td></tr>
+<tr><td class="id">7.5</td><td>Helpdesk email address (only if D5 is B)</td><td>Odoo administrator</td><td>Wed 16 Dec, 09:00</td><td>Use option A</td></tr>
+<tr><td class="id">10.9</td><td>Five blog redirects in Odoo</td><td>Odoo administrator</td><td>After the posts are live</td><td>Old posts stay online with a link to the new ones</td></tr>
+<tr><td class="id">10.3 to 10.6</td><td>Backup, publish, settings, PHP and email check on cPanel</td><td>Technical team</td><td>On approval</td><td>Go-live waits</td></tr>
+</tbody></table>
+<div class="pg"></div><div class="gh"><b>M0 · Foundation (WBS 0)</b><span>Mon 14 Dec, morning</span><div>One shared menu, footer and look across every page; routes ready.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">0.1</td><td>Confirm the beta branch is current and set the checkpoint</td><td>beta and master branches</td><td>Branch ready; checkpoint m0-start saved</td><td>-</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">0.2</td><td>Audit the six root pages: what is shared and what differs</td><td>index, about, products, services, solutions, fishafrica</td><td>List of shared parts (head, menu, footer, structured data, chat scripts) and page-specific parts</td><td>0.1</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">0.3</td><td>Build the shared head part (title, description, structured data as variables)</td><td>Audit (0.2)</td><td>Head part that every page includes</td><td>0.2</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">0.4</td><td>Build the shared header and menu: Home, About, Products, Solutions, Services, Blog, Support, Fish Africa</td><td>Audit (0.2); menu in the plan</td><td>Header part; active-page highlight still works with nav.js</td><td>0.2</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">0.5</td><td>Build the shared footer, including the chat scripts</td><td>Audit (0.2)</td><td>Footer part</td><td>0.2</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">0.6</td><td>Convert the homepage to the shared parts and compare with the current page</td><td>0.3 to 0.5</td><td>Homepage identical to today; before and after screenshots</td><td>0.3, 0.4, 0.5</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">0.7</td><td>Convert the other five pages (menu and footer updated; Fish Africa content unchanged)</td><td>0.6</td><td>All six pages use the shared parts</td><td>0.6</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">0.8</td><td>Compare the four typeface options on a test page and choose one</td><td>Shortlist: Exo 2, Outfit, Urbanist, Lexend</td><td>One typeface chosen and recorded</td><td>0.6</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">0.9</td><td>Set the shared look in one stylesheet: typeface, colours, spacing, button, card, grid, form</td><td>Chosen typeface (0.8)</td><td>Site stylesheet used by all pages</td><td>0.8</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">0.10</td><td>Correct the company address in the structured data (18 places)</td><td>Every skywave.com occurrence</td><td>Structured data names skywavetech.co.zm; none left</td><td>0.3</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">0.11</td><td>Add address rules for /products, /blog, /quote, /support to .htaccess and router.php</td><td>0.7</td><td>Rules in both files; a list of routes to test</td><td>0.7</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">0.12</td><td>Check all six pages and save checkpoint m0</td><td>0.1 to 0.11</td><td>Checkpoint m0; regression screenshots</td><td>0.1 to 0.11</td><td>Dev</td><td class="n">0.25</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M0</td><td class="n">5.5</td></tr></tfoot></table>
+<div class="pg"></div><div class="gh"><b>M1 · Product catalogue (WBS 1)</b><span>Mon 14 Dec, afternoon</span><div>Browse by brand or need; brand and product pages with real photos; shop links removed.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">1.1</td><td>Confirm the brand and model list</td><td>Sales list, or the Yeastar, Yealink, Grandstream, Fanvil and Sangoma ranges</td><td>Approved list: brand, category, model</td><td>-</td><td class="ext">Sales</td><td class="n">-</td></tr>
+<tr><td class="id">1.2</td><td>Define the product data fields</td><td>1.1</td><td>Field list: brand, category, need tags, slug, summary, benefits, who it is for, grouped specifications, photos, datasheet link</td><td>1.1</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">1.3</td><td>Collect official manufacturer photos (3 to 4 per product)</td><td>Approved list (1.1); manufacturer websites</td><td>Raw photo folder with the source of each photo</td><td>1.1</td><td>Dev</td><td class="n">3</td></tr>
+<tr><td class="id">1.4</td><td>Optimise the photos (WebP, sizes, file names)</td><td>1.3</td><td>Product images in the images folder by brand</td><td>1.3</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">1.5</td><td>Write the product content: one-line summary, three business benefits, who it is for, grouped specifications, datasheet link</td><td>Manufacturer datasheets (1.3)</td><td>Content for every product</td><td>1.2, 1.3</td><td>Dev</td><td class="n">2</td></tr>
+<tr><td class="id">1.6</td><td>Create the product data file (brands, categories, need tags, products)</td><td>1.2, 1.5</td><td>Data file the pages are built from</td><td>1.5</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">1.7</td><td>Build the Products page: browse by brand and by business need</td><td>1.6</td><td>Products page with both ways of browsing</td><td>1.6</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">1.8</td><td>Build the brand page: status line (for example Authorized Yeastar Distributor in Zambia), product lines, model grid</td><td>1.6</td><td>Brand page template</td><td>1.6</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">1.9</td><td>Build the product tile (photo, name, one-line benefit) and the category grid</td><td>0.9, 1.6</td><td>Tile and grid used by brand and category pages</td><td>1.6</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">1.10</td><td>Build the product page: gallery, benefits, specifications, datasheet, related models, Add to quote button</td><td>1.4, 1.6</td><td>Product page template</td><td>1.9</td><td>Dev</td><td class="n">1.5</td></tr>
+<tr><td class="id">1.11</td><td>Add breadcrumbs and product structured data</td><td>1.8, 1.10</td><td>Breadcrumbs on all catalogue pages; valid product data</td><td>1.10</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">1.12</td><td>Wire the routes /products, /products/{brand}, /products/{product}</td><td>0.11</td><td>Routes work locally and in .htaccess</td><td>1.7, 1.8, 1.10</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">1.13</td><td>Replace every shop link and &quot;See products&quot; button; link the brand logos</td><td>1.12</td><td>No link to skywavetech.cloud/shop remains</td><td>1.12</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">1.14</td><td>Check the catalogue and save checkpoint m1</td><td>1.1 to 1.13</td><td>Every product has a photo and a benefit; no shop link; mobile checked; checkpoint m1</td><td>1.13</td><td>Dev</td><td class="n">0.5</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M1</td><td class="n">12.75</td></tr></tfoot></table>
+<div class="pg"></div><div class="gh"><b>M2 · Quote request (WBS 2)</b><span>Tue 15 Dec, morning</span><div>From Add to quote to a confirmation with a reference number; request emailed to sales.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">2.1</td><td>Define the quote fields and the sizing questions</td><td>Sales: what a quote needs</td><td>Approved list: users, sites, cloud or on-site, installation, contact details</td><td>-</td><td class="ext">Sales, Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">2.2</td><td>Build the basket: add, remove, change quantity, kept while browsing</td><td>Product pages (M1)</td><td>Basket that works across pages</td><td>1.10</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">2.3</td><td>Connect Add to quote on tiles and product pages</td><td>2.2</td><td>Button adds the product with quantity</td><td>2.2</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">2.4</td><td>Build the quote basket page</td><td>2.2</td><td>Basket page listing items</td><td>2.2</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">2.5</td><td>Build the details page: sizing questions and contact fields, with checks on the entries</td><td>2.1</td><td>Form with clear error messages</td><td>2.4</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">2.6</td><td>Build the quote handler: validate, spam trap, limit on repeated sends, form token</td><td>2.5</td><td>Handler that accepts good requests and rejects bad ones</td><td>2.5</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">2.7</td><td>Generate the reference number (date plus a short code)</td><td>2.6</td><td>Unique reference such as SWQ-20261215-K7F3</td><td>2.6</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">2.8</td><td>Send the emails: to the sales mailbox and the Odoo CRM address, and an acknowledgement to the customer</td><td>Recipient addresses; Odoo CRM address from the Odoo administrator</td><td>Three emails sent; addresses kept in the settings file, not in the code</td><td>2.7</td><td>Dev; Odoo administrator (address)</td><td class="n">0.75</td></tr>
+<tr><td class="id">2.9</td><td>Build the confirmation page with the reference number</td><td>2.7</td><td>Confirmation shown after sending</td><td>2.6</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">2.10</td><td>Handle a failed send: ask the visitor to use WhatsApp</td><td>2.8</td><td>Clear message; nothing shown as success</td><td>2.8</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">2.11</td><td>Test end to end: good request, bad entries, spam, email arrival</td><td>2.1 to 2.10</td><td>Test log; email received with every field</td><td>2.10</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">2.12</td><td>Remove the raw database error from the booking handler</td><td>booking_process.php</td><td>Generic error message only</td><td>-</td><td>Dev</td><td class="n">0.25</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M2</td><td class="n">7.25</td></tr></tfoot></table>
+<div class="pg"></div><div class="gh"><b>M3 · Blog (WBS 6)</b><span>Tue 15 Dec, afternoon</span><div>Blog on the main website with the five existing posts.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">6.1</td><td>Collect the five posts: text, images, dates, authors, old addresses</td><td>Public pages on skywavetech.cloud</td><td>Content folder with the five posts and a list of the five old addresses</td><td>-</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">6.2</td><td>Define the post file format: title, address name, date, author, cover image, summary, related products</td><td>6.1</td><td>Format used by every post</td><td>6.1</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">6.3</td><td>Build the loader that reads the posts and sorts them by date</td><td>6.2</td><td>Posts available to the pages</td><td>6.2</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">6.4</td><td>Build the blog page: card grid</td><td>6.3; 0.9</td><td>/blog listing</td><td>6.3</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">6.5</td><td>Build the post page: author, cover, text, related products, Talk to an expert button, share links</td><td>6.3; 1.9</td><td>Post template</td><td>6.3</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">6.6</td><td>Add article data and page description for each post</td><td>6.5</td><td>Valid article data on every post</td><td>6.5</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">6.7</td><td>Move the five posts into the new format with optimised images and product links</td><td>6.1, 6.5</td><td>Five posts live on the main website</td><td>6.5</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">6.8</td><td>Generate the sitemap (pages, products, posts)</td><td>1.12, 6.7</td><td>sitemap.xml that updates itself</td><td>6.7</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">6.9</td><td>Prepare the redirect list: five old addresses to five new addresses</td><td>6.1, 6.7</td><td>List the Odoo administrator can enter</td><td>6.7</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">6.10</td><td>Check the posts on phone and desktop; save checkpoint m3</td><td>6.1 to 6.9</td><td>Checkpoint m3</td><td>6.9</td><td>Dev</td><td class="n">0.5</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M3</td><td class="n">6</td></tr></tfoot></table>
+<div class="pg"></div><div class="gh"><b>M4 · Pages and messaging (WBS 3, 4, 5, 7, 8)</b><span>Wed 16 Dec, morning</span><div>New homepage message, Installation, Support, About, FAQs and imagery.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">3.1</td><td>Use product or solution imagery in the homepage hero instead of the stock photo</td><td>Product photos (1.4); existing hero image</td><td>Homepage hero with relevant imagery</td><td>1.4</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">3.2</td><td>Add product or solution imagery to the Services and Solutions pages</td><td>Product photos (1.4)</td><td>Each page carries real content imagery</td><td>1.4</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">3.3</td><td>Apply the image rules everywhere: WebP, sizes, lazy loading, descriptive alt text</td><td>All pages</td><td>Rules applied; image size per page within budget</td><td>3.1, 3.2</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">4.1</td><td>Draft the homepage headline and three or four specific promise statements</td><td>Examples in the report</td><td>Draft copy</td><td>-</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">4.2</td><td>Get the copy approved</td><td>4.1</td><td>Approved copy</td><td>4.1</td><td class="ext">Management</td><td class="n">-</td></tr>
+<tr><td class="id">4.3</td><td>Replace the slider with one fixed headline section</td><td>4.2; 3.1</td><td>New homepage hero</td><td>4.2</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">4.4</td><td>Replace the generic value blocks on the homepage, Services and About</td><td>4.2</td><td>No page shows only Expertise, Customization, Reliable Support, Proven Track Record</td><td>4.2</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">4.5</td><td>Write five or six FAQs for the homepage, Products and Services</td><td>Sales and Support common questions</td><td>FAQ content</td><td>-</td><td>Dev; Sales, Support (questions)</td><td class="n">1</td></tr>
+<tr><td class="id">4.6</td><td>Build the FAQ block with its page data</td><td>4.5</td><td>FAQ on the homepage, Products and Services</td><td>4.5</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">5.1</td><td>Get the six-step installation description confirmed</td><td>Draft steps in the plan</td><td>Approved text</td><td>-</td><td class="ext">Engineers</td><td class="n">-</td></tr>
+<tr><td class="id">5.2</td><td>Build the Installation &amp; Setup page and add it to the menu</td><td>5.1; 0.9</td><td>Page live in the menu</td><td>5.1</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">5.3</td><td>Link the page from product pages and the quote confirmation</td><td>5.2; 1.10; 2.9</td><td>Links in place</td><td>5.2</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">7.1</td><td>Get the support hours and response targets approved</td><td>Draft values</td><td>Approved hours and targets</td><td>-</td><td class="ext">Support</td><td class="n">-</td></tr>
+<tr><td class="id">7.2</td><td>Build the Support page: issue-type tiles, hours and targets, what the customer does and what Skywave handles, FAQs by product</td><td>7.1; 0.9</td><td>Support page live in the menu and footer</td><td>7.1</td><td>Dev</td><td class="n">1.5</td></tr>
+<tr><td class="id">7.3</td><td>Add the urgent route: phone and WhatsApp buttons</td><td>7.2</td><td>Urgent issues go to phone or WhatsApp</td><td>7.2</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">7.4</td><td>Option A: button to the Odoo ticket page (if D5 is A)</td><td>Odoo ticket page address</td><td>Button opens the ticket page</td><td>7.2</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">7.5</td><td>Option B: ticket form and handler, emailed to the Odoo helpdesk address (if D5 is B)</td><td>Helpdesk address from the Odoo administrator</td><td>Ticket created in Odoo from a test submission</td><td>7.2</td><td>Dev; Odoo administrator (address)</td><td class="n">1.25</td></tr>
+<tr><td class="id">7.6</td><td>Show a confirmation with the expected response time</td><td>7.5 or 7.4</td><td>Confirmation message</td><td>7.5</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">8.1</td><td>Review and lightly edit the existing About text</td><td>Current About page</td><td>Approved text</td><td>-</td><td>Dev; Management (approval)</td><td class="n">0.5</td></tr>
+<tr><td class="id">8.2</td><td>Add the customer logos and key figures from the homepage</td><td>Homepage content</td><td>Logos and figures on About</td><td>8.1</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">8.3</td><td>Refresh the About layout with the shared look</td><td>0.9</td><td>About page in the new style</td><td>8.2</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">M4.x</td><td>Check the pages and save checkpoint m4</td><td>3.1 to 8.3</td><td>Checkpoint m4</td><td>all above</td><td>Dev</td><td class="n">0.25</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M4</td><td class="n">12.25</td></tr></tfoot></table>
+<div class="pg"></div><div class="gh"><b>M5 · Demo ready (WBS 9)</b><span>Wed 16 Dec, afternoon</span><div>A manager can click from the homepage to a submitted quote without help.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">9.1</td><td>Run the route list on local and on the demo site</td><td>Route list (0.11)</td><td>Every route opens</td><td>M4</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">9.2</td><td>Audit every link: none broken, none to the Odoo shop</td><td>All pages</td><td>Clean link report</td><td>M4</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">9.3</td><td>Check key pages on phone and desktop</td><td>All new pages</td><td>Visual check log; fixes made</td><td>M4</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">9.4</td><td>Test all forms: quote, support, booking, spam and bad entries</td><td>Forms</td><td>Test log</td><td>M4</td><td>Dev</td><td class="n">0.75</td></tr>
+<tr><td class="id">9.5</td><td>Check speed on mobile and fix the slowest pages (target: main image shows in under 2.5 s)</td><td>All pages</td><td>Speed report; fixes made</td><td>M4</td><td>Dev</td><td class="n">1</td></tr>
+<tr><td class="id">9.6</td><td>Publish to the demo site (beta) and verify it</td><td>Beta branch</td><td>Demo site shows the new version</td><td>9.1 to 9.5</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">9.7</td><td>Write the walkthrough: one journey from homepage to a submitted quote, one support journey; save checkpoint m5</td><td>9.6</td><td>Walkthrough notes; checkpoint m5</td><td>9.6</td><td>Dev</td><td class="n">0.5</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M5</td><td class="n">4.75</td></tr></tfoot></table>
+<div class="pg"></div><div class="gh"><b>M6 · Release (WBS 10)</b><span>After approval</span><div>Approved version live on the website; Odoo settings in place.</div></div>
+<table><thead><tr><th style="width:4.5%">ID</th><th style="width:25%">Task</th><th style="width:17%">Input</th><th style="width:23%">Output (done when)</th><th style="width:7%">Depends on</th><th style="width:14%">Owner</th><th style="width:4%">Est. h</th></tr></thead><tbody>
+<tr><td class="id">10.1</td><td>Prepare the release: list of changed files and new settings (recipient addresses)</td><td>Approved demo</td><td>Release list and updated settings template</td><td>Approval</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">10.2</td><td>Write the release checklist and rollback steps for the technical team</td><td>10.1</td><td>One-page checklist</td><td>10.1</td><td>Dev</td><td class="n">0.5</td></tr>
+<tr><td class="id">10.3</td><td>Back up the live site files</td><td>Live site</td><td>Backup saved</td><td>10.2</td><td class="ext">Technical team</td><td class="n">-</td></tr>
+<tr><td class="id">10.4</td><td>Publish the approved version to cPanel</td><td>Release from GitHub</td><td>New version on the live host</td><td>10.3</td><td class="ext">Technical team</td><td class="n">-</td></tr>
+<tr><td class="id">10.5</td><td>Fill in the settings file on the live host (recipient addresses)</td><td>10.1</td><td>Settings in place</td><td>10.4</td><td class="ext">Technical team</td><td class="n">-</td></tr>
+<tr><td class="id">10.6</td><td>Confirm the PHP version and email sending on the live host</td><td>Live host</td><td>Version is a patched one; test email arrives</td><td>10.4</td><td class="ext">Technical team</td><td class="n">-</td></tr>
+<tr><td class="id">10.7</td><td>Test a quote and a support request on the live site</td><td>10.5, 10.6</td><td>Both reach their destination</td><td>10.6</td><td>Dev, Technical team</td><td class="n">0.5</td></tr>
+<tr><td class="id">10.8</td><td>Create the CRM email address (before M2 testing)</td><td>-</td><td>Address in the settings file</td><td>-</td><td class="ext">Odoo administrator</td><td class="n">-</td></tr>
+<tr><td class="id">10.9</td><td>Enter the five blog redirects in Odoo (any time after the posts are live)</td><td>Redirect list (6.9)</td><td>Old addresses open the new posts</td><td>10.4</td><td class="ext">Odoo administrator</td><td class="n">-</td></tr>
+<tr><td class="id">10.10</td><td>Send the new sitemap to Google Search Console</td><td>sitemap.xml</td><td>Sitemap accepted</td><td>10.4</td><td>Dev</td><td class="n">0.25</td></tr>
+<tr><td class="id">10.11</td><td>Check that analytics events are recorded</td><td>Analytics access</td><td>Events for quote, support and WhatsApp clicks visible</td><td>10.4</td><td>Dev, Technical team</td><td class="n">0.5</td></tr>
+</tbody><tfoot><tr><td colspan="6">Subtotal, M6</td><td class="n">2.25</td></tr></tfoot></table>
+</body></html>
