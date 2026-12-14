@@ -15,8 +15,9 @@
 .cyber-card { background: white; border: 1px solid #e5e7eb; border-top: 4px solid var(--blue); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
 .cyber-card h3 { color: var(--dark-blue); margin-bottom: 8px; font-size: 1.15rem; }
 
-.cyber-list { list-style: none; max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
-.cyber-list li { background: white; border: 1px solid #e5e7eb; border-left: 4px solid var(--blue); border-radius: var(--radius); padding: 14px 18px; }
+.cyber-reasons { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 34px 48px; max-width: 920px; margin: 26px auto 0; }
+.cyber-reason h3 { font-size: 1.1rem; color: var(--dark-blue); margin-bottom: 6px; }
+.cyber-reason p { color: #3d4652; }
 
 .cyber-cta { text-align: center; background: var(--dark-blue); color: white; border-radius: var(--radius); padding: 44px 6%; margin: 50px 0 10px; }
 .cyber-cta h2 { color: white; }

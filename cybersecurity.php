@@ -90,13 +90,28 @@
 
       <section class="cyber-block">
         <h2>Why businesses do it</h2>
-        <ul class="cyber-list">
-          <li><strong>Audits and compliance:</strong> show regulators and auditors that your systems have been tested.</li>
-          <li><strong>Tenders and clients:</strong> many tenders and large clients ask for a recent security test.</li>
-          <li><strong>Customer trust:</strong> protect your customers&rsquo; data and your reputation.</li>
-          <li><strong>New systems:</strong> check new systems, websites and applications before they go live.</li>
-          <li><strong>Act first:</strong> fix weaknesses before they are found by someone else.</li>
-        </ul>
+        <div class="cyber-reasons">
+          <div class="cyber-reason">
+            <h3>Audits and compliance</h3>
+            <p>Show regulators and auditors that your systems have been tested.</p>
+          </div>
+          <div class="cyber-reason">
+            <h3>Tenders and clients</h3>
+            <p>Many tenders and large clients ask for a recent security test.</p>
+          </div>
+          <div class="cyber-reason">
+            <h3>Customer trust</h3>
+            <p>Protect your customers&rsquo; data and your reputation.</p>
+          </div>
+          <div class="cyber-reason">
+            <h3>New systems</h3>
+            <p>Check new systems, websites and applications before they go live.</p>
+          </div>
+          <div class="cyber-reason">
+            <h3>Act first</h3>
+            <p>Fix weaknesses before someone else finds them.</p>
+          </div>
+        </div>
       </section>
 
       <section class="cyber-cta">
