@@ -61,9 +61,10 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero hero-short">
-      <div class="hero-content">
-        <h1>Our Solutions</h1>
+    <section class="sol-hero">
+      <div class="sol-hero-content">
+        <div class="sol-badge">Solutions</div>
+        <h1>Technology that helps your business connect and stay secure.</h1>
         <p>Choose the solution that fits your business.</p>
       </div>
     </section>

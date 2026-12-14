@@ -1,8 +1,20 @@
 /* Solutions overview page: uses about.css for the header, footer and colours. */
 
-.hero.hero-short { height: auto; min-height: 0; padding: 150px 5% 70px; }
-.hero.hero-short h1 { font-size: 2.6rem; }
-.hero.hero-short p { margin-bottom: 0; }
+/* Photo header in the same style as the VoIP and Services pages */
+.sol-hero {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 70vh; padding: 140px 5% 80px; color: white; position: relative;
+  background: linear-gradient(135deg, rgba(15, 22, 34, 0.82) 0%, rgba(31, 77, 143, 0.7) 55%, rgba(13, 148, 136, 0.55) 100%),
+    url("../images/heroslide/hero1.jpg") center/cover no-repeat;
+}
+.sol-hero-content { max-width: 860px; animation: fadeInUp 1s ease forwards; }
+.sol-badge {
+  display: inline-block; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3); padding: 6px 16px; border-radius: 50px;
+  font-size: 0.85rem; font-weight: 500; margin-bottom: 20px; letter-spacing: 0.5px;
+}
+.sol-hero h1 { font-size: clamp(2.2rem, 5vw, 3.3rem); font-weight: 700; line-height: 1.2; margin-bottom: 1.1rem; text-shadow: 0 4px 20px rgba(0, 0, 0, 0.15); }
+.sol-hero p { font-size: clamp(1.05rem, 2.4vw, 1.3rem); opacity: 0.95; }
 
 .sol { max-width: 900px; margin: 0 auto; padding: 50px 5% 20px; }
 .sol-options { display: grid; gap: 18px; }
@@ -29,8 +41,7 @@
 .sol-option:hover .sol-arrow { transform: translateX(4px); }
 
 @media (max-width: 640px) {
-  .hero.hero-short { padding: 120px 5% 50px; }
-  .hero.hero-short h1 { font-size: 2rem; }
+  .sol-hero { min-height: 60vh; padding: 120px 5% 60px; }
   .sol-option { padding: 20px; gap: 16px; }
   .sol-icon { width: 48px; height: 48px; }
   .sol-arrow { display: none; }
