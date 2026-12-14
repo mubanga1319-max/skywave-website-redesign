@@ -13,3 +13,6 @@ support response target: 30 minutes (first response; confirm whether it applies 
 support hours: not confirmed yet (the user is confirming)
 support option (D5): not decided yet; recommendation B, A as fallback
 merging: runs merge into claude/demo-build only; the user approves merging into beta
+menu addition (14 Dec, on master as 7f1874f): a 'Cybersecurity' tab after Fish Africa, linking to /cybersecurity
+  (cybersecurity.php + public/css/cybersecurity.css). Merge master into the build and add the tab to the shared menu.
+  Do not change Fish Africa's content (marketing's request).
