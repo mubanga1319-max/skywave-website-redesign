@@ -5,7 +5,7 @@
   display: flex; align-items: center; justify-content: center; text-align: center;
   min-height: 70vh; padding: 140px 5% 80px; color: white; position: relative;
   background: linear-gradient(135deg, rgba(15, 22, 34, 0.82) 0%, rgba(31, 77, 143, 0.7) 55%, rgba(13, 148, 136, 0.55) 100%),
-    url("../images/heroslide/hero1.jpg") center/cover no-repeat;
+    url("../images/heroslide/solutions.jpg") center 30%/cover no-repeat;
 }
 .sol-hero-content { max-width: 860px; animation: fadeInUp 1s ease forwards; }
 .sol-badge {

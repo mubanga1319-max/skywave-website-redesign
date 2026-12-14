@@ -61,8 +61,9 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero hero-short">
-      <div class="hero-content">
+    <section class="cyber-hero">
+      <div class="cyber-hero-content">
+        <div class="cyber-badge">Cybersecurity</div>
         <h1>Find your security gaps before attackers do</h1>
         <p>Vulnerability Assessment and Penetration Testing (VAPT) for businesses in Zambia.</p>
         <a class="hero-btn" href="https://forms.monday.com/forms/cc4a4cf99833d5baceff5301edec277d?r=use1&amp;Lead+Origin=Website-Cybersecurity-Page" target="_blank" rel="noopener">Request a VAPT assessment</a>

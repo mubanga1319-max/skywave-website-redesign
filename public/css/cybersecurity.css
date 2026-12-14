@@ -1,10 +1,22 @@
 /* Cybersecurity (VAPT) page: uses about.css for the header, footer, hero button and colours. */
 
-.hero.hero-short { height: auto; min-height: 0; padding: 150px 5% 80px; }
-.hero.hero-short h1 { font-size: 2.6rem; }
-.hero.hero-short p { margin-bottom: 1.6rem; }
-.hero.hero-short .hero-btn { background: white; color: var(--dark-blue); border-radius: 8px; }
-.hero.hero-short .hero-btn:hover { background: #e8eef8; }
+/* Photo header in the same style as the other Solutions pages */
+.cyber-hero {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 70vh; padding: 140px 5% 80px; color: white;
+  background: linear-gradient(135deg, rgba(15, 22, 34, 0.85) 0%, rgba(31, 77, 143, 0.7) 55%, rgba(13, 148, 136, 0.5) 100%),
+    url("../images/cybersecurity/hero.jpg") center/cover no-repeat;
+}
+.cyber-hero-content { max-width: 860px; animation: fadeInUp 1s ease forwards; }
+.cyber-badge {
+  display: inline-block; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3); padding: 6px 16px; border-radius: 50px;
+  font-size: 0.85rem; font-weight: 500; margin-bottom: 20px; letter-spacing: 0.5px;
+}
+.cyber-hero h1 { font-size: clamp(2.2rem, 5vw, 3.3rem); font-weight: 700; line-height: 1.2; margin-bottom: 1.1rem; text-shadow: 0 4px 20px rgba(0, 0, 0, 0.15); }
+.cyber-hero p { font-size: clamp(1.05rem, 2.4vw, 1.3rem); opacity: 0.95; margin-bottom: 1.6rem; }
+.cyber-hero .hero-btn { background: white; color: var(--dark-blue); border-radius: 8px; }
+.cyber-hero .hero-btn:hover { background: #e8eef8; }
 
 .cyber { max-width: 1000px; margin: 0 auto; padding: 30px 5% 10px; }
 .cyber-block { padding: 40px 0 10px; }
@@ -33,6 +45,5 @@
 @media (max-width: 720px) {
   .cyber-why.has-img { grid-template-columns: 1fr; gap: 26px; }
   .cyber-cards { grid-template-columns: 1fr; }
-  .hero.hero-short { padding: 120px 5% 60px; }
-  .hero.hero-short h1 { font-size: 2rem; }
+  .cyber-hero { min-height: 60vh; padding: 120px 5% 60px; }
 }
