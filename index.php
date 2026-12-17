@@ -471,5 +471,6 @@
   
     <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/loader/1"></script>        
     <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/assets_embed.js"></script>
+    <script defer="defer" src="public/js/click-to-call.js"></script>
 </body>
 </html>
