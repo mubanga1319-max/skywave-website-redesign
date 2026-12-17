@@ -12,6 +12,11 @@ RewriteRule ^(.*)$ $1.php [NC,L]
 # directory browsing
 Options -Indexes
 
+# Internal files and folders are never served (answer 404 as if they did not exist):
+# notes, settings, development tools and the server setup.
+RedirectMatch 404 (?i)/(\.git|\.github|\.gitignore|\.playwright-mcp|graphify-out|docs|deploy|app/database|app/config\.php|README\.md|SECURITY\.md|router\.php)(/|$)
+RedirectMatch 404 (?i)\.(bak|sql|md|log)$
+
 # Interim mitigation for CVE-2026-109618 ("php2shell" OOM RCE).
 # Caps request bodies at 1 MB to reduce the OOM-trigger surface until the
 # server is upgraded to a patched PHP release. See SECURITY.md.

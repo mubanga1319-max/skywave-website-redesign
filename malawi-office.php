@@ -54,7 +54,6 @@
         <a href="services">Services</a>
         <a href="index#why">Why Us</a>
         <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-        <a href="fishafrica">Fish Africa</a>
       </nav>
       <button class="hamburger" id="menuBtn" aria-label="Open menu">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -192,6 +191,7 @@
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
           <a href="fishafrica">Fish Africa</a>
           <a href="malawi-office">Malawi Office</a>
+          <a href="privacy-policy">Privacy Policy</a>
         </div>
         <div class="footer-right">
           <a href="index#contact">Contact Us</a>
