@@ -112,37 +112,6 @@ require __DIR__ . '/app/partials/header.php';
             </div>
         </section>
 
-        <!-- FISH AFRICA -->
-        <section class="section fish" id="fish-africa">
-            <div class="section-head center">
-                <span class="section-label">Also from Skywave</span>
-                <h2>Fish Africa customer messaging.</h2>
-                <p class="section-sub">
-                    Text messaging and voice messaging that help your organisation reach
-                    customers, share information and automate communication at scale.
-                </p>
-            </div>
-
-            <div class="fish-card">
-                <div class="fish-copy">
-                    <h2>Every customer conversation, in one place.</h2>
-                    <p>
-                        Fish Africa gives your business two powerful ways to connect with your
-                        audience: <strong>Text Messaging (SMS) and Voice Messaging</strong>, all
-                        managed from one easy-to-use platform.
-                    </p>
-                    <div class="fish-actions">
-                        <a class="btn primary" href="<?= $b ?>/fishafrica">Explore Fish Africa</a>
-                        <a class="btn alt" href="https://skywave.letsfish.africa/login" target="_blank" rel="noopener">Sign in</a>
-                    </div>
-                </div>
-
-                <div class="fish-media">
-                    <img src="<?= $b ?>/public/images/fishafrica/hero.jpg" alt="Fish Africa customer messaging">
-                </div>
-            </div>
-        </section>
-
         <!-- RESOURCES -->
         <section class="section bg-light" id="resources">
             <div class="section-head center">
@@ -163,7 +132,7 @@ require __DIR__ . '/app/partials/header.php';
 
                 <article class="card">
                     <h3>Frequently asked questions</h3>
-                    <p>VoIP, number porting, deployment times and how Fish Africa fits in.</p>
+                    <p>VoIP, number porting, deployment times and how to get a quote.</p>
                     <a href="<?= $b ?>/resources#faq">Read the FAQs →</a>
                 </article>
 
@@ -205,10 +174,6 @@ require __DIR__ . '/app/partials/header.php';
                         <div>
                             <span>Postal address</span>
                             <p>PO Box 30269, Lilongwe, Malawi</p>
-                        </div>
-                        <div>
-                            <span>Customer messaging</span>
-                            <a href="https://skywave.letsfish.africa/" target="_blank" rel="noopener">Fish Africa portal →</a>
                         </div>
                     </div>
                 </div>

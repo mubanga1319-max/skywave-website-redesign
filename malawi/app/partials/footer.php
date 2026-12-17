@@ -29,7 +29,6 @@ if (!isset($page) || !isset($b)) {
                 <a href="<?= $b ?>/products">Products</a>
                 <a href="<?= $b ?>/services">Services</a>
                 <a href="<?= $b ?>/solutions">Solutions</a>
-                <a href="<?= $b ?>/fishafrica">Fish Africa</a>
                 <a href="<?= $b ?>/resources">Resources</a>
                 <a href="<?= $b ?>/#contact">Contact</a>
             </div>

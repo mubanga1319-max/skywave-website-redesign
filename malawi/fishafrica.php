@@ -2,6 +2,9 @@
 /**
  * Skywave Technologies Malawi — Fish Africa page.
  */
+// Hidden temporarily: visitors are sent to Solutions. Delete these two lines to bring it back.
+header('Location: solutions', true, 302);
+exit;
 $page = 'fishafrica';
 require __DIR__ . '/app/partials/header.php';
 ?>

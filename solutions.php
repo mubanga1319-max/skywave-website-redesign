@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Skywave Solutions | VoIP, Fish Africa and Cybersecurity</title>
-  <meta name="description" content="Skywave solutions for business: VoIP communication systems, Fish Africa SMS and voice messaging, and cybersecurity testing (VAPT).">
+  <title>Skywave Solutions | VoIP and Cybersecurity</title>
+  <meta name="description" content="Skywave solutions for business: VoIP communication systems and cybersecurity testing (VAPT).">
   <link rel="canonical" href="https://skywavetech.co.zm/solutions">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,14 +79,6 @@
           </span>
           <svg class="sol-arrow" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="sol-option" href="fishafrica">
-          <span class="sol-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></span>
-          <span class="sol-text">
-            <span class="sol-title">Fish Africa</span>
-            <span class="sol-desc">Reach your customers with SMS and voice messaging campaigns, managed from one platform.</span>
-          </span>
-          <svg class="sol-arrow" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
         <a class="sol-option" href="cybersecurity">
           <span class="sol-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
           <span class="sol-text">
@@ -109,7 +101,6 @@
           <a href="services">Services</a>
           <a href="index#why">Why Us</a>
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="fishafrica">Fish Africa</a>
           <a href="malawi-office">Malawi Office</a>
           <a href="privacy-policy">Privacy Policy</a>
         </div>

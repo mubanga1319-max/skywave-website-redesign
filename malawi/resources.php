@@ -47,10 +47,6 @@ require __DIR__ . '/app/partials/header.php';
                         <dt>How we work</dt>
                         <dd>Assessment, design, deployment and ongoing support under one team</dd>
                     </div>
-                    <div>
-                        <dt>Customer messaging</dt>
-                        <dd>Fish Africa text messaging and voice messaging, including Chichewa and Tumbuka</dd>
-                    </div>
                 </dl>
             </div>
 
@@ -59,11 +55,6 @@ require __DIR__ . '/app/partials/header.php';
                     <h3>Products &amp; solutions guide</h3>
                     <p>Browse the platforms, endpoints and systems we supply and support.</p>
                     <span>View products →</span>
-                </a>
-                <a class="resource-card" href="<?= $b ?>/fishafrica">
-                    <h3>Fish Africa overview</h3>
-                    <p>How text messaging and voice messaging work, and who they are built for.</p>
-                    <span>Explore Fish Africa →</span>
                 </a>
                 <a class="resource-card" href="<?= $b ?>/services">
                     <h3>Support &amp; maintenance</h3>
@@ -113,15 +104,6 @@ require __DIR__ . '/app/partials/header.php';
                     <p>
                         Yes. Softphones, mobile apps and IP phones let staff make and receive calls
                         on the same system whether they are in the office, at home or travelling.
-                    </p>
-                </details>
-
-                <details>
-                    <summary>What does Fish Africa do?</summary>
-                    <p>
-                        Fish Africa is our customer messaging platform. It sends text messages and
-                        pre-recorded voice messages to large audiences, tracks delivery, and can be
-                        connected to your existing systems through APIs.
                     </p>
                 </details>
 

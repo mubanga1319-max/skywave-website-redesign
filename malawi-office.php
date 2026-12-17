@@ -153,13 +153,6 @@
             <h3>Support</h3>
             <p>Installation, maintenance and remote support from our local team.</p>
           </div>
-          <div class="fa-feature-card">
-            <div class="fa-feature-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-            </div>
-            <h3>Fish Africa</h3>
-            <p>Text messaging (SMS) and voice messaging for your customers.</p>
-          </div>
         </div>
       </section>
 
@@ -189,7 +182,6 @@
           <a href="services">Services</a>
           <a href="index#why">Why Us</a>
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="fishafrica">Fish Africa</a>
           <a href="malawi-office">Malawi Office</a>
           <a href="privacy-policy">Privacy Policy</a>
         </div>

@@ -1,3 +1,9 @@
+<?php
+// Fish Africa is hidden temporarily: visitors are sent to Solutions.
+// To bring the page back, delete these lines (and restore its links).
+header('Location: solutions', true, 302);
+exit;
+?>
 <!doctype html>
 <html lang="en">
 <head>

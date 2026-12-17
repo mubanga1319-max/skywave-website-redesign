@@ -33,9 +33,7 @@ require __DIR__ . '/app/partials/header.php';
                 </p>
                 <p>
                     Our services cover unified communications, hosted and cloud telephony,
-                    equipment and network maintenance, and full IT outsourcing. Alongside that,
-                    our Fish Africa platform gives organisations a simple way to reach customers
-                    through text messaging and voice messaging.
+                    equipment and network maintenance, and full IT outsourcing.
                 </p>
 
                 <a class="btn primary" href="<?= $b ?>/#contact">Talk to our team</a>
