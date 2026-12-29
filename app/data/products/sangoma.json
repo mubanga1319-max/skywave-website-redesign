@@ -1,0 +1,212 @@
+[
+ {
+  "slug": "sangoma-pbxact-25",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "PBXact 25",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "Supports up to 25 licensed extensions and 15 simultaneous calls.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-pbxact-25-1.webp",
+   "/public/images/products/sangoma/sangoma-pbxact-25-2.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/pbxact-series-datasheet-1-22-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/pbxact-25/"
+ },
+ {
+  "slug": "sangoma-pbxact-100",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "PBXact 100",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "Supports up to 100 licensed extensions and 60 simultaneous calls.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-pbxact-100-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/pbxact-series-datasheet-1-22-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/pbxact-100/"
+ },
+ {
+  "slug": "sangoma-e510",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "Switchvox E510",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "Designed for small businesses needing to support up to 150 phones and up to 50 concurrent calls (does not include…",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-e510-1.webp",
+   "/public/images/products/sangoma/sangoma-e510-2.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/Sangoma_SVOX-On-Prem_DATA_0326.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/e510/"
+ },
+ {
+  "slug": "sangoma-starbox-2500",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "StarBox 2550",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "Supports up to 15 phones per Unicast Paging Group, handles up to 50 concurrent calls, supports up to 250 phones.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-starbox-2500-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/starbox-datasheet-2-2-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/starbox-2500/"
+ },
+ {
+  "slug": "sangoma-p315",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "P315",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Combines affordability with 1000 Mbps (Gigabit) capabilities to save network ports by connecting your workstation to…",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-p315-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/sangoma-p-series-phones-datasheet-3-31-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/p315/"
+ },
+ {
+  "slug": "sangoma-p325",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "P325",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "6-line buttons with a paging key and up to 20 pages for BLF and speed dial buttons.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-p325-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/sangoma-p-series-phones-datasheet-3-31-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/p325/"
+ },
+ {
+  "slug": "sangoma-p330",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "P330",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The ultimate mid-range Sangoma phone: 12 line buttons, WiFi and Bluetooth, supports the PM200 Expansion Module.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-p330-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/sangoma-p-series-phones-datasheet-3-31-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/p330/"
+ },
+ {
+  "slug": "sangoma-p370",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "P370",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Combines sleek design with high-definition audio; 7.0 inch touchscreen, Bluetooth and Wi-Fi.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-p370-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/sangoma-p-series-phones-datasheet-3-31-26.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/p370/"
+ },
+ {
+  "slug": "sangoma-h20",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "H20/H21/H22 wireless headset",
+  "type": "headset",
+  "cards": [
+   "call-center"
+  ],
+  "summary": "Takes advantage of Sangoma's desktop softphones; connect directly to your workstation via USB.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-h20-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/h10-h20-headsets-datasheet-v2.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/h20/"
+ },
+ {
+  "slug": "sangoma-hc120",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "HC120 wired headset",
+  "type": "headset",
+  "cards": [
+   "call-center"
+  ],
+  "summary": "Binaural headset with a touch controller and on-call and mute light indicators.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-hc120-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/hc100-hc120-headsets-datasheet.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/hc120/"
+ },
+ {
+  "slug": "sangoma-vega-60g",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "Vega 60G",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Analog VoIP gateway that connects VoIP and PSTN networks without changing infrastructure; T.38 fax, TLS and SRTP.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-vega-60g-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/Vega-60G-Gateway-Datasheet-10-1-25.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/vega-60g/"
+ },
+ {
+  "slug": "sangoma-vega-100g",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "Vega 100G",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Digital VoIP gateway, 1-Port T1/E1/PRI for up to 30 simultaneous calls.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-vega-100g-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/vega-100-200-gateway-datasheet.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/vega-100g/"
+ },
+ {
+  "slug": "sangoma-vega-400g",
+  "brand": "sangoma",
+  "brand_name": "Sangoma",
+  "name": "Vega 400G",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Connects legacy telephony (PRI T1/E1 or BRI lines) to IP networks, with bypass ports for failover.",
+  "photos": [
+   "/public/images/products/sangoma/sangoma-vega-400g-1.webp"
+  ],
+  "datasheet": "https://sangoma.com/wp-content/uploads/Vega-400G-final.pdf",
+  "page": "https://sangoma.com/phones-and-hardware/product/vega-400g/"
+ }
+]

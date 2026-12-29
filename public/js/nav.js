@@ -24,8 +24,9 @@
 
     if (!path) return "index";
 
+    // First part of the address, so /products/ip-phones still marks "Products"
     var parts = path.split("/");
-    return parts[parts.length - 1] || "index";
+    return parts[1] || "index";
   }
 
   var currentPage = pageKey(window.location.pathname);

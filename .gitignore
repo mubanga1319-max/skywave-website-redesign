@@ -13,3 +13,9 @@ graphify-out/
 =======
 malawi/app/config.php
 >>>>>>> a7a83bc (Let the Malawi site run from its own folder on a subdomain)
+
+# Raw downloads (photos, datasheets): kept on this machine only; their SOURCES.md and MODELS.md are committed
+docs/plan/raw/**/*
+!docs/plan/raw/**/
+!docs/plan/raw/**/*.md
+__pycache__/

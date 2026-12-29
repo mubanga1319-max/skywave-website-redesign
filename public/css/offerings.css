@@ -104,40 +104,9 @@
     background: var(--light-bg);
 }
 
-.sw-brand-grid {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 16px;
-    max-width: 1100px;
-    margin: 0 auto;
-}
 
-.sw-brand-grid li {
-    flex: 0 1 140px;
-    background: white;
-    border: 1px solid #e5e7eb;
-    border-radius: var(--radius);
-    height: 110px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-}
 
-.sw-brand-grid li:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow);
-    border-color: var(--fa-teal);
-}
 
-.sw-brand-grid img {
-    max-width: 100%;
-    max-height: 56px;
-    object-fit: contain;
-}
 
 /* ---------- Process steps (Solutions) ---------- */
 .sw-process {
@@ -227,10 +196,6 @@
 @media (max-width: 600px) {
     .sw-grid-3 > .fa-card {
         max-width: none;
-    }
-
-    .sw-brand-grid li {
-        flex-basis: calc(50% - 8px);
     }
 
     .fa-grid {

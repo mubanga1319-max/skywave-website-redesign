@@ -1,71 +1,33 @@
 <?php
 // Fish Africa is hidden temporarily: visitors are sent to Solutions.
 // To bring the page back, delete these lines (and restore its links).
-header('Location: solutions', true, 302);
+header('Location: /solutions', true, 302);
 exit;
+
+$title = 'Skywave — Fish Africa Partner';
+$description = 'Fish Africa by Skywave Technologies — Every customer conversation in one place. Text messaging (SMS) and voice messaging for meaningful customer connections.';
+$canonical = '/fishafrica';
+$css = [
+    '/public/css/fishafrica.css',
+];
+$schema = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'WebPage',
+        'name' => 'Fish Africa Partner – Skywave Technologies',
+        'url' => 'https://skywavetech.co.zm/fishafrica',
+        'description' => 'Fish Africa by Skywave Technologies — Messaging platform for text messaging (SMS) and voice messaging across supported mobile networks.',
+    ],
+];
+$headerClass = 'transparent';
+$js = [
+    '/public/js/fishafrica.js',
+];
+$clickToCall = false;
+require __DIR__ . '/app/partials/head.php';
+require __DIR__ . '/app/partials/header.php';
 ?>
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Skywave — Fish Africa Partner</title>
-  <meta name="description" content="Fish Africa by Skywave Technologies — Every customer conversation in one place. Text messaging (SMS) and voice messaging for meaningful customer connections.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="public/css/fishafrica.css" type="text/css" media="all">
-  <link rel="icon" type="image/png" href="public/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-  <!-- Organization Schema -->
-  <script type="application/ld+json">
-      {
-          "@context": "https://schema.org",
-          "@type": "Company",
-          "name": "Skywave Technologies",
-          "url": "https://skywavetech.co.zm",
-          "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp",
-          "sameAs": [
-              "https://www.facebook.com/profile.php?id="
-          ]
-      }
-  </script>
-
-  <!-- Partner Page Schema -->
-  <script type="application/ld+json">
-      {
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          "name": "Fish Africa Partner – Skywave Technologies",
-          "url": "https://skywavetech.co.zm/fishafrica.php",
-          "description": "Fish Africa by Skywave Technologies — Messaging platform for text messaging (SMS) and voice messaging across supported mobile networks."
-      }
-  </script>
-</head>
-
-<body>
-    <!-- Navbar -->
-    <header class="transparent" id="navbar">
-      <div class="logo">
-        <img class="logo-dark" src="public/images/logo/skywave-tech-logo.webp" alt="Skywave Technologies">
-        <img class="logo-white" src="public/images/logo/skywave-logo-white.png" alt="Skywave Technologies">
-      </div>
-      <nav id="navMenu">
-        <a href="index">Home</a>
-        <a href="about">About</a>
-        <a href="products">Products</a>
-        <a href="solutions">Solutions</a>
-        <a href="services">Services</a>
-        <a href="index#why">Why Us</a>
-        <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-      </nav>
-      <button class="hamburger" id="menuBtn">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-      </button>
-    </header>
 
     <!-- Hero Section -->
     <section class="hero fa-hero">
@@ -240,30 +202,5 @@ exit;
     </main>
 
     <!-- FOOTER -->
-    <footer>
-      <div class="footer-grid">
-        <div style="font-weight:700;">SKYWAVE</div>
-        <div class="footer-links">
-          <a href="about">About</a>
-          <a href="products">Products</a>
-          <a href="solutions">Solutions</a>
-          <a href="services">Services</a>
-          <a href="index#why">Why Us</a>
-          <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="fishafrica">Fish Africa</a>
-          <a href="malawi-office">Malawi Office</a>
-          <a href="privacy-policy">Privacy Policy</a>
-        </div>
-        <div class="footer-right">
-          <a href="index#contact">Contact Us</a>
-          <div>&copy; <?php echo date('Y'); ?> Skywave Technologies</div>
-        </div>
-      </div>
-    </footer>
 
-    <script src="public/js/fishafrica.js" type="text/javascript"></script>
-    <script src="public/js/nav.js" type="text/javascript"></script>
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/loader/1"></script>        
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/assets_embed.js"></script>
-</body>
-</html>
+<?php require __DIR__ . '/app/partials/footer.php'; ?>

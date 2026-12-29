@@ -1,0 +1,341 @@
+[
+ {
+  "slug": "yealink-t31p",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T31P",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "As a very fashionable and friendly entry-level IP phone, Yealink SIP-T31P has an extra-large 132x64-pixel graphical LCD…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t31p-1.webp",
+   "/public/images/products/yealink/yealink-t31p-2.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20231017/2023101708562445621175df34eb7aad517a516b34070.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t31p"
+ },
+ {
+  "slug": "yealink-t33g",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T33G",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "An entry-level color screen IP phone with high performance, Yealink SIP-T33G offers support for 4 lines and includes…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t33g-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231123/20231123024408796954f9a7e4af886ccfb9eb87871fd.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t33g"
+ },
+ {
+  "slug": "yealink-t43u",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T43U",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The SIP-T43U IP phone is a feature-rich business tool for excellent communications and extended functionality.User…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t43u-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231122/20231122031405305f97d755e42b18b58c8f80f36f808.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t43u"
+ },
+ {
+  "slug": "yealink-t46u",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T46U",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Designed for busy executives and professional, the SIP-T46U IP phone is an ultimate communication tool that has the…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t46u-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231122/20231122031518532f604545a46c2baed67ea1301c3f4.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t46u"
+ },
+ {
+  "slug": "yealink-t54w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T54W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Especially designed for busy executives and professionals, Yealink SIP-T54W is an easy-to-use Prime Business Phone with…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t54w-1.webp",
+   "/public/images/products/yealink/yealink-t54w-2.webp",
+   "/public/images/products/yealink/yealink-t54w-3.webp",
+   "/public/images/products/yealink/yealink-t54w-4.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240627/202406270807105591aaf.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t54w"
+ },
+ {
+  "slug": "yealink-t57w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T57W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Especially designed for busy executives and professionals, Yealink SIP-T57W is an easy-to-use Prime Business Phone with…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t57w-1.webp",
+   "/public/images/products/yealink/yealink-t57w-2.webp",
+   "/public/images/products/yealink/yealink-t57w-3.webp",
+   "/public/images/products/yealink/yealink-t57w-4.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240627/202406270729152336221.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t57w"
+ },
+ {
+  "slug": "yealink-t74u",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T74U",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Multifunctional SIP Phone for executives and professionals",
+  "photos": [
+   "/public/images/products/yealink/yealink-t74u-1.webp",
+   "/public/images/products/yealink/yealink-t74u-2.webp",
+   "/public/images/products/yealink/yealink-t74u-3.webp"
+  ],
+  "datasheet": null,
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t74u"
+ },
+ {
+  "slug": "yealink-t88w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T88W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Smart business phone for business professionals",
+  "photos": [
+   "/public/images/products/yealink/yealink-t88w-1.webp",
+   "/public/images/products/yealink/yealink-t88w-2.webp",
+   "/public/images/products/yealink/yealink-t88w-3.webp"
+  ],
+  "datasheet": null,
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t88w"
+ },
+ {
+  "slug": "yealink-w73p",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "W73P",
+  "type": "cordless",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The Yealink W73H dect phone is the new-generation of stylish modern wireless handset designed for business use with a…",
+  "photos": [
+   "/public/images/products/yealink/yealink-w73p-1.webp",
+   "/public/images/products/yealink/yealink-w73p-2.webp",
+   "/public/images/products/yealink/yealink-w73p-3.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231122/20231122030205438227d1b0746d08d63ab92df540202.pdf",
+  "page": "https://www.yealink.com/en/product-detail/dect-phone-w73p"
+ },
+ {
+  "slug": "yealink-w79p",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "W79P",
+  "type": "cordless",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The Yealink W79P, being a high-performance SIP cordless phone system, which can register 10 Yealink ruggedized DECT…",
+  "photos": [
+   "/public/images/products/yealink/yealink-w79p-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231114/202311140300411753de7214146edaee3f59219929149.pdf",
+  "page": "https://www.yealink.com/en/product-detail/dect-phone-w79p"
+ },
+ {
+  "slug": "yealink-cp925",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "CP925",
+  "type": "conference",
+  "cards": [
+   "conferencing"
+  ],
+  "summary": "Yealink CP925 is a touch-sensitive HD conference phone designed for small to medium conference room.",
+  "photos": [
+   "/public/images/products/yealink/yealink-cp925-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231115/202311151229066757f6405b949038b27186138d634e8.pdf",
+  "page": "https://www.yealink.com/en/product-detail/conference-phone-cp925"
+ },
+ {
+  "slug": "yealink-cp965",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "CP965",
+  "type": "conference",
+  "cards": [
+   "conferencing"
+  ],
+  "summary": "Yealink CP965 is designed for medium and large-sized conference rooms.",
+  "photos": [
+   "/public/images/products/yealink/yealink-cp965-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231115/202311151017456185bb4d991442eb9a94293c54559ba.pdf",
+  "page": "https://www.yealink.com/en/product-detail/conference-phone-cp965"
+ },
+ {
+  "slug": "yealink-t30p",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T30P",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "A classic IP phone for small business users, the SIP-T30P delivers a fashionable and user-friendly dialing experience.",
+  "photos": [
+   "/public/images/products/yealink/yealink-t30p-1.webp",
+   "/public/images/products/yealink/yealink-t30p-2.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20231017/20231017091206150186ec5a94debba2bf139989e6702.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t30p"
+ },
+ {
+  "slug": "yealink-t31g",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T31G",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "As a very fashionable and friendly entry-level Gigabit IP phone, Yealink SIP-T31G has an extra-large 132x64-pixel…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t31g-1.webp",
+   "/public/images/products/yealink/yealink-t31g-2.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20231017/202310170843143280f3799324d999702394a00b6a961.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t31g"
+ },
+ {
+  "slug": "yealink-t31w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T31W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "WIFI,Business Phone System,IP phone system,business desk phone",
+  "photos": [
+   "/public/images/products/yealink/yealink-t31w-1.webp",
+   "/public/images/products/yealink/yealink-t31w-2.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240515/20240515025913292565d38244e4c8ca7230f1bc54e66.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t31w"
+ },
+ {
+  "slug": "yealink-t34w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T34W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "olor screen IP phone,work phone,Business Phone",
+  "photos": [
+   "/public/images/products/yealink/yealink-t34w-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240515/20240515030002503a86044c14e2bbad18421e69012d0.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t34w"
+ },
+ {
+  "slug": "yealink-t42u",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T42U",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The SIP-T42U Voice IP phone is a feature-rich business tool for excellent communications and extended functionality.",
+  "photos": [
+   "/public/images/products/yealink/yealink-t42u-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product_resource/documents/20231122/20231122031119602644986244b2ea391064cf9b0a28e.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t42u"
+ },
+ {
+  "slug": "yealink-t44u",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T44U",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The SIP-T44U IP phone is a feature-rich business tool for excellent communications and extended functionality.",
+  "photos": [
+   "/public/images/products/yealink/yealink-t44u-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240204/20240204085711327c6891f6f489aac6f0b90d732c40f.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t44u"
+ },
+ {
+  "slug": "yealink-t44w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T44W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The SIP-T44W IP phone is a feature-rich business tool for excellent communications and extended functionality.",
+  "photos": [
+   "/public/images/products/yealink/yealink-t44w-1.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240204/2024020408591250473542dbd4184871d0a592869b100.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t44w"
+ },
+ {
+  "slug": "yealink-t53w",
+  "brand": "yealink",
+  "brand_name": "Yealink",
+  "name": "T53W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Especially designed for busy executives and professionals, Yealink SIP-T53W is an easy-to-use Prime Business Phone with…",
+  "photos": [
+   "/public/images/products/yealink/yealink-t53w-1.webp",
+   "/public/images/products/yealink/yealink-t53w-2.webp",
+   "/public/images/products/yealink/yealink-t53w-3.webp",
+   "/public/images/products/yealink/yealink-t53w-4.webp"
+  ],
+  "datasheet": "https://www.yealink.com/website-service/attachment/product/documents/20240627/20240627082710175892d.pdf",
+  "page": "https://www.yealink.com/en/product-detail/ip-phone-t53w"
+ }
+]

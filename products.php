@@ -1,62 +1,31 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Skywave — Products</title>
-  <meta name="description" content="Business communication products from Skywave Technologies: VoIP PBX, call center systems, gateways, conferencing systems and IP phones from trusted brands.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="public/css/fishafrica.css" type="text/css" media="all">
-  <link rel="stylesheet" href="public/css/offerings.css" type="text/css" media="all">
-  <link rel="icon" type="image/png" href="public/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<?php
+require_once __DIR__ . '/app/lib/products.php';
+$products = sw_products();
+$cardCounts = sw_card_counts();
+$title = 'Skywave — Products';
+$description = 'Business communication products from Skywave Technologies: VoIP PBX, call center systems, gateways, conferencing systems and IP phones from trusted brands.';
+$canonical = '/products';
+$css = [
+    '/public/css/fishafrica.css',
+    '/public/css/offerings.css',
+];
+$schema = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'WebPage',
+        'name' => 'Products – Skywave Technologies',
+        'url' => 'https://skywavetech.co.zm/products',
+    ],
+];
+$bodyClass = 'sw-page';
+$headerClass = 'transparent';
+$js = [
+    '/public/js/fishafrica.js',
+];
+require __DIR__ . '/app/partials/head.php';
+require __DIR__ . '/app/partials/header.php';
+?>
 
-  <!-- Organization Schema -->
-  <script type="application/ld+json">
-      {
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "name": "Skywave Technologies",
-          "url": "https://skywavetech.co.zm",
-          "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp"
-      }
-  </script>
-
-  <!-- Products Page Schema -->
-  <script type="application/ld+json">
-      {
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          "name": "Products – Skywave Technologies",
-          "url": "https://skywavetech.co.zm/products.php"
-      }
-  </script>
-</head>
-
-<body class="sw-page">
-    <!-- Navbar -->
-    <header class="transparent" id="navbar">
-      <div class="logo">
-        <img class="logo-dark" src="public/images/logo/skywave-tech-logo.webp" alt="Skywave Technologies">
-        <img class="logo-white" src="public/images/logo/skywave-logo-white.png" alt="Skywave Technologies">
-      </div>
-      <nav id="navMenu">
-        <a href="index">Home</a>
-        <a href="about">About</a>
-        <a href="products">Products</a>
-        <a href="solutions">Solutions</a>
-        <a href="services">Services</a>
-        <a href="index#why">Why Us</a>
-        <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-      </nav>
-      <button class="hamburger" id="menuBtn" aria-label="Open menu">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-      </button>
-    </header>
 
     <!-- Hero -->
     <section class="hero fa-hero sw-hero--split">
@@ -66,12 +35,12 @@
           <h1>Quality products to power your business.</h1>
           <p class="fa-subheadline">IP PBX systems, call center platforms, gateways, conferencing and IP phones from the brands we partner with, supplied and set up by our team.</p>
           <div class="hero-ctas">
-            <a href="https://www.skywavetech.cloud/shop" class="btn primary fa-cta-primary" target="_blank" rel="noopener">Visit Our Shop</a>
+            <a href="/products/all" class="btn primary fa-cta-primary">Browse products</a>
             <a href="https://www.skywavetech.cloud/appointment" class="btn alt fa-cta-secondary" target="_blank" rel="noopener">Talk to Sales</a>
           </div>
         </div>
         <div class="sw-hero-media">
-          <img src="public/images/heroslide/hero2.png" alt="IP desk phone, headset, mobile softphone and laptop running a Yeastar phone system" width="500" height="500">
+          <img src="/public/images/heroslide/hero2.png" alt="IP desk phone, headset, mobile softphone and laptop running a Yeastar phone system" width="500" height="500">
         </div>
       </div>
     </section>
@@ -86,9 +55,7 @@
 
         <div class="fa-grid sw-grid-3">
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path stroke-linecap="round" d="M7 7.5h.01M7 16.5h.01"/></svg>
-            </div>
+            <a class="sw-cat-img" href="/products/pbx" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yeastar/yeastar-p560-1.webp" alt="Yeastar P-Series phone system" width="1000" height="750" loading="lazy"></a>
             <h3>VoIP PBX</h3>
             <p>A modern, internet-based phone system that cuts costs and reduces your reliance on traditional phone lines.</p>
             <ul class="fa-features">
@@ -97,13 +64,11 @@
               <li>Remote and mobile extensions</li>
               <li>Scales as your team grows</li>
             </ul>
-            <a href="https://www.skywavetech.cloud/shop" class="fa-card-link" target="_blank" rel="noopener">See products</a>
+            <a href="/products/pbx" class="fa-card-link"><?= $cardCounts['pbx'] ?> products</a>
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 14v-2a8 8 0 0116 0v2"/><rect x="2" y="14" width="5" height="6" rx="2"/><rect x="17" y="14" width="5" height="6" rx="2"/><path stroke-linecap="round" d="M20 20a3 3 0 01-3 3h-3"/></svg>
-            </div>
+            <a class="sw-cat-img" href="/products/call-center" tabindex="-1" aria-hidden="true"><img src="/public/images/products/sangoma/sangoma-hc120-1.webp" alt="Call centre headset" width="1000" height="750" loading="lazy"></a>
             <h3>Call Center Systems</h3>
             <p>Call center platforms that streamline customer interactions and help your agents handle high call volumes with ease.</p>
             <ul class="fa-features">
@@ -112,13 +77,11 @@
               <li>Call monitoring</li>
               <li>CRM integration</li>
             </ul>
-            <a href="https://www.skywavetech.cloud/shop" class="fa-card-link" target="_blank" rel="noopener">See products</a>
+            <a href="/products/call-center" class="fa-card-link"><?= $cardCounts['call-center'] ?> products</a>
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"/></svg>
-            </div>
+            <a class="sw-cat-img" href="/products/gateways" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yeastar/yeastar-ta1600-1.webp" alt="Yeastar analog gateway" width="1000" height="750" loading="lazy"></a>
             <h3>Analog / GSM / ISDN Gateways</h3>
             <p>Bridge traditional telephony and modern IP communication by connecting legacy lines and mobile networks to your VoIP system.</p>
             <ul class="fa-features">
@@ -127,13 +90,11 @@
               <li>Backup routes for reliability</li>
               <li>Works with your existing lines</li>
             </ul>
-            <a href="https://www.skywavetech.cloud/shop" class="fa-card-link" target="_blank" rel="noopener">See products</a>
+            <a href="/products/gateways" class="fa-card-link"><?= $cardCounts['gateways'] ?> products</a>
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-            </div>
+            <a class="sw-cat-img" href="/products/conferencing" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yealink/yealink-cp965-1.webp" alt="Yealink conference phone" width="1000" height="750" loading="lazy"></a>
             <h3>Video &amp; Audio Conferencing</h3>
             <p>Conferencing systems for clear, secure virtual meetings, presentations and training sessions from any location.</p>
             <ul class="fa-features">
@@ -142,13 +103,11 @@
               <li>Easy-to-use meeting tools</li>
               <li>Meeting rooms to remote teams</li>
             </ul>
-            <a href="https://www.skywavetech.cloud/appointment" class="fa-card-link" target="_blank" rel="noopener">Schedule a call</a>
+            <a href="/products/conferencing" class="fa-card-link"><?= $cardCounts['conferencing'] ?> products</a>
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-            </div>
+            <a class="sw-cat-img" href="/products/ip-phones" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yealink/yealink-t54w-1.webp" alt="Yealink IP desk phone" width="1000" height="750" loading="lazy"></a>
             <h3>IP Phones</h3>
             <p>Professional desk phones with high-definition voice that work seamlessly with your VoIP PBX.</p>
             <ul class="fa-features">
@@ -157,9 +116,10 @@
               <li>Multi-line support</li>
               <li>Integrates with your PBX</li>
             </ul>
-            <a href="https://www.skywavetech.cloud/shop" class="fa-card-link" target="_blank" rel="noopener">See products</a>
+            <a href="/products/ip-phones" class="fa-card-link"><?= $cardCounts['ip-phones'] ?> products</a>
           </article>
         </div>
+        <p class="sw-showall"><a href="/products/all" class="sw-btn sw-btn--alt">Show all <?= count($products) ?> products &rarr;</a></p>
       </section>
 
       <!-- Brands -->
@@ -169,13 +129,11 @@
           <p>We work with leading manufacturers, so you get dependable hardware backed by local support.</p>
         </div>
         <ul class="sw-brand-grid">
-          <li><img src="public/images/brands/yeast.png" alt="Yeastar" loading="lazy"></li>
-          <li><img src="public/images/brands/yealink.png" alt="Yealink" loading="lazy"></li>
-          <li><img src="public/images/brands/grand.png" alt="Grandstream" loading="lazy"></li>
-          <li><img src="public/images/brands/sang.png" alt="Sangoma" loading="lazy"></li>
-          <li><img src="public/images/brands/Fanvil.jpeg" alt="Fanvil" loading="lazy"></li>
-          <li><img src="public/images/brands/dell-logo.jpg" alt="Dell" loading="lazy"></li>
-          <li><img src="public/images/brands/hp-logo.png" alt="HP" loading="lazy"></li>
+          <li><a href="/products/all#yealink"><img src="/public/images/brands/yealink.png" alt="Yealink" loading="lazy"></a></li>
+          <li><a href="/products/all#yeastar"><img src="/public/images/brands/yeast.png" alt="Yeastar" loading="lazy"></a></li>
+          <li><a href="/products/all#fanvil"><img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil" loading="lazy"></a></li>
+          <li><a href="/products/all#grandstream"><img src="/public/images/brands/grand.png" alt="Grandstream" loading="lazy"></a></li>
+          <li><a href="/products/all#sangoma"><img src="/public/images/brands/sang.png" alt="Sangoma" loading="lazy"></a></li>
         </ul>
       </section>
 
@@ -194,30 +152,5 @@
     </main>
 
     <!-- FOOTER -->
-    <footer>
-      <div class="footer-grid">
-        <div style="font-weight:700;">SKYWAVE</div>
-        <div class="footer-links">
-          <a href="about">About</a>
-          <a href="products">Products</a>
-          <a href="solutions">Solutions</a>
-          <a href="services">Services</a>
-          <a href="index#why">Why Us</a>
-          <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="malawi-office">Malawi Office</a>
-          <a href="privacy-policy">Privacy Policy</a>
-        </div>
-        <div class="footer-right">
-          <a href="index#contact">Contact Us</a>
-          <div>&copy; <?php echo date('Y'); ?> Skywave Technologies</div>
-        </div>
-      </div>
-    </footer>
 
-    <script src="public/js/fishafrica.js" type="text/javascript"></script>
-    <script src="public/js/nav.js" type="text/javascript"></script>
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/loader/1"></script>
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/assets_embed.js"></script>
-    <script defer="defer" src="public/js/click-to-call.js"></script>
-</body>
-</html>
+<?php require __DIR__ . '/app/partials/footer.php'; ?>

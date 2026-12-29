@@ -1,0 +1,578 @@
+{
+ "yealink-t31p": {
+  "summary": "A low-cost desk phone with a clear screen and two lines.",
+  "benefits": [
+   "Take a second call while on the first: hold one caller, answer the other",
+   "Cuts out background noise, so customers hear your staff, not the office",
+   "Works with a wireless headset, so staff can talk hands-free and move around"
+  ],
+  "for": "general office staff"
+ },
+ "yealink-t33g": {
+  "summary": "An affordable colour-screen phone for staff who handle several calls at once.",
+  "benefits": [
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Hold a 5-way conference call straight from the phone",
+   "Colour screen that is easy to read"
+  ],
+  "for": "busy staff and small teams"
+ },
+ "yealink-t43u": {
+  "summary": "An office phone for busy desks, with up to 21 one-touch buttons.",
+  "benefits": [
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer",
+   "Add side panels with up to 180 more buttons for a receptionist",
+   "Records calls to a USB stick when needed"
+  ],
+  "for": "receptionists and busy desks"
+ },
+ "yealink-t46u": {
+  "summary": "A colour-screen phone for managers and receptionists who handle many calls.",
+  "benefits": [
+   "Up to 27 one-touch buttons for colleagues and departments",
+   "Large 4.3\" colour screen",
+   "Plug in a headset or Wi-Fi/Bluetooth adapter by USB"
+  ],
+  "for": "managers and receptionists"
+ },
+ "yealink-t54w": {
+  "summary": "A premium colour-screen phone that blocks office noise.",
+  "benefits": [
+   "Acoustic Shield blocks nearby voices: callers hear only you",
+   "Screen tilts to a comfortable angle: easier on long days",
+   "Pairs with a mobile phone or Bluetooth headset"
+  ],
+  "for": "executives and busy professionals"
+ },
+ "yealink-t57w": {
+  "summary": "A premium phone with a 7\" touch screen that works like a smartphone.",
+  "benefits": [
+   "Touch screen: as easy to use as a smartphone",
+   "Acoustic Shield blocks nearby voices: callers hear only you",
+   "Pairs with a mobile phone or Bluetooth headset"
+  ],
+  "for": "executives and team leads"
+ },
+ "yealink-t74u": {
+  "summary": "A versatile business phone for executives and professionals.",
+  "benefits": [
+   "Cuts out background noise, so customers hear your staff, not the office",
+   "Works with a wireless headset, so staff can talk hands-free and move around",
+   "Set up and updated remotely by us, so no technician visit per desk"
+  ],
+  "for": "executives and professionals"
+ },
+ "yealink-t88w": {
+  "summary": "A smart business phone with a touch screen for professionals.",
+  "benefits": [
+   "Touch screen: as easy to use as a smartphone",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "Set up and updated remotely by us, so no technician visit per desk"
+  ],
+  "for": "executives and professionals"
+ },
+ "yealink-w73p": {
+  "summary": "A cordless office phone: staff answer calls anywhere in the building.",
+  "benefits": [
+   "Up to 35 hours of talk time on one charge",
+   "Never miss a call when away from the desk",
+   "Cuts out background noise, so customers hear your staff, not the office"
+  ],
+  "for": "staff on the move: shops, hotels, clinics"
+ },
+ "yealink-w79p": {
+  "summary": "A tough cordless phone system for dusty, wet or noisy workplaces.",
+  "benefits": [
+   "Waterproof, dustproof handsets (IP67) that survive drops",
+   "Up to 10 handsets and 20 calls at once on one base",
+   "10 minutes on charge gives 2 hours of talk"
+  ],
+  "for": "factories, warehouses, mines and farms"
+ },
+ "yealink-cp925": {
+  "summary": "A conference phone so everyone in a small or medium room is heard clearly.",
+  "benefits": [
+   "Remote people hear everyone in the room, not just whoever sits closest",
+   "Connect a laptop or mobile by Bluetooth to join online meetings",
+   "Simple touch screen: start a meeting in seconds"
+  ],
+  "for": "small and medium meeting rooms"
+ },
+ "yealink-cp965": {
+  "summary": "A flagship conference phone for boardrooms and large meeting rooms.",
+  "benefits": [
+   "Picks up voices across a large table",
+   "Connect a laptop or mobile by Bluetooth to join online meetings",
+   "Simple 5\" touch screen"
+  ],
+  "for": "boardrooms and large meeting rooms"
+ },
+ "yealink-t30p": {
+  "summary": "A low-cost, no-fuss desk phone for staff who make simple calls.",
+  "benefits": [
+   "Easy to use: no training needed",
+   "Cuts out background noise, so customers hear your staff, not the office",
+   "Saves cabling: the computer plugs into the phone, so one network point serves both"
+  ],
+  "for": "reception, shop floors and staff with light call volumes"
+ },
+ "yealink-t31g": {
+  "summary": "A low-cost desk phone that keeps the computer on the desk at full network speed.",
+  "benefits": [
+   "The computer plugs into the phone and keeps its full internet speed",
+   "Take a second call while on the first: hold one caller, answer the other",
+   "Cuts out background noise, so customers hear your staff, not the office"
+  ],
+  "for": "offices with fast networks"
+ },
+ "yealink-t31w": {
+  "summary": "A low-cost desk phone that works on Wi-Fi: no cable to the desk.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Take a second call while on the first: hold one caller, answer the other",
+   "Cuts out background noise, so customers hear your staff, not the office"
+  ],
+  "for": "desks where running a cable is hard or costly"
+ },
+ "yealink-t34w": {
+  "summary": "An affordable colour-screen phone on Wi-Fi, for several calls at once.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Plug in a headset by USB for hands-free calls"
+  ],
+  "for": "flexible desks and new offices"
+ },
+ "yealink-t42u": {
+  "summary": "A dependable office phone with buttons to reach colleagues in one touch.",
+  "benefits": [
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer",
+   "Works with Wi-Fi or Bluetooth adapters when you need them",
+   "Records calls to a USB stick when needed"
+  ],
+  "for": "office staff with regular call volumes"
+ },
+ "yealink-t44u": {
+  "summary": "A colour-screen office phone that grows into a full reception console.",
+  "benefits": [
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer",
+   "Add side panels with up to 180 more buttons",
+   "Colour screen that is easy to read"
+  ],
+  "for": "receptionists and team leads"
+ },
+ "yealink-t44w": {
+  "summary": "A colour-screen office phone with Wi-Fi and Bluetooth built in.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer"
+  ],
+  "for": "staff who need flexibility at their desk"
+ },
+ "yealink-t53w": {
+  "summary": "A premium phone that blocks office noise, with Wi-Fi and Bluetooth.",
+  "benefits": [
+   "Acoustic Shield blocks nearby voices: callers hear only you",
+   "Screen tilts to a comfortable angle: easier on long days",
+   "Pairs with a mobile phone or Bluetooth headset"
+  ],
+  "for": "busy professionals in open offices"
+ },
+ "yeastar-p520": {
+  "summary": "Your company phone system in one box, for up to 20 staff.",
+  "benefits": [
+   "Staff take office calls on their mobile with the app, in or out of the office",
+   "Answers out of hours with a menu and voicemail, so no customer call is lost",
+   "Free calls between offices and staff, wherever they are"
+  ],
+  "for": "small offices and branches"
+ },
+ "yeastar-p550": {
+  "summary": "Your company phone system in one box, for up to 50 staff.",
+  "benefits": [
+   "Staff take office calls on their mobile with the app, in or out of the office",
+   "Answers out of hours with a menu and voicemail, so no customer call is lost",
+   "Queues and reports show how many calls were answered, missed and how fast"
+  ],
+  "for": "growing small businesses"
+ },
+ "yeastar-p560": {
+  "summary": "Your company phone system for 100 staff, growing to 200.",
+  "benefits": [
+   "Staff take office calls on their mobile with the app, in or out of the office",
+   "Queues and reports show how many calls were answered, missed and how fast",
+   "Calls, video meetings and chat (WhatsApp, Facebook) in one place"
+  ],
+  "for": "mid-sized businesses"
+ },
+ "yeastar-p570": {
+  "summary": "Your company phone system for 300 staff, growing to 500.",
+  "benefits": [
+   "Staff take office calls on their mobile with the app, in or out of the office",
+   "Queues and reports show how many calls were answered, missed and how fast",
+   "Calls, video meetings and chat (WhatsApp, Facebook) in one place"
+  ],
+  "for": "large offices and multi-site companies"
+ },
+ "yeastar-ta400": {
+  "summary": "Lets up to 4 existing analog phones or fax machines work on a modern phone system.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Fax keeps working reliably",
+   "Small box, no rewiring"
+  ],
+  "for": "small offices with older phones"
+ },
+ "yeastar-ta1600": {
+  "summary": "Lets up to 16 existing analog phones work on a modern phone system.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Fax keeps working reliably",
+   "One box for a whole floor"
+  ],
+  "for": "offices and hotels with many analog phones"
+ },
+ "yeastar-ta2400": {
+  "summary": "Lets up to 24 existing analog phones work on a modern phone system.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Fax keeps working reliably",
+   "One box for a large site"
+  ],
+  "for": "hotels, schools and large sites"
+ },
+ "yeastar-ta810": {
+  "summary": "Brings your existing landlines into a modern phone system.",
+  "benefits": [
+   "Keep your current landline numbers",
+   "Customers still reach you on the number they know",
+   "A backup route: if the landline or internet line goes down, calls still go out"
+  ],
+  "for": "businesses keeping their landlines"
+ },
+ "yeastar-tg200": {
+  "summary": "Turns 2 mobile SIM cards into phone lines for your office.",
+  "benefits": [
+   "Calls to mobile numbers go out over a SIM: often cheaper than a landline",
+   "A backup route: if the landline or internet line goes down, calls still go out",
+   "Send SMS from the system"
+  ],
+  "for": "small offices"
+ },
+ "yeastar-tg400": {
+  "summary": "Turns 4 mobile SIM cards into phone lines for your office.",
+  "benefits": [
+   "Calls to mobile numbers go out over a SIM: often cheaper than a landline",
+   "A backup route: if the landline or internet line goes down, calls still go out",
+   "Send bulk SMS from the system"
+  ],
+  "for": "medium offices"
+ },
+ "yeastar-tg1600": {
+  "summary": "Turns up to 16 mobile SIM cards into phone lines for busy teams.",
+  "benefits": [
+   "Calls to mobile numbers go out over a SIM: often cheaper than a landline",
+   "Many outgoing calls at once for sales and call centres",
+   "Send bulk SMS from the system"
+  ],
+  "for": "call centres and large offices"
+ },
+ "yeastar-te200": {
+  "summary": "Connects a digital (E1) phone line with up to 60 calls at once to a modern system.",
+  "benefits": [
+   "Keep your existing digital lines and numbers",
+   "Up to 60 calls at the same time",
+   "Spread calls between the old line and cheaper internet calling"
+  ],
+  "for": "larger businesses with E1 lines"
+ },
+ "yeastar-tb400": {
+  "summary": "Connects ISDN phone lines to a modern phone system.",
+  "benefits": [
+   "Keep your ISDN lines and numbers",
+   "Up to 8 calls at the same time",
+   "Small box, no rewiring"
+  ],
+  "for": "businesses with ISDN lines"
+ },
+ "yeastar-s20": {
+  "summary": "A small phone system that mixes landlines, internet calls and SIM cards.",
+  "benefits": [
+   "Records calls for training, quality checks and disputes",
+   "A backup route: if the landline or internet line goes down, calls still go out",
+   "Answers out of hours with a menu and voicemail, so no customer call is lost"
+  ],
+  "for": "small offices up to 20 staff"
+ },
+ "yeastar-s50": {
+  "summary": "A compact phone system for up to 50 staff, with landlines, SIM and internet calls.",
+  "benefits": [
+   "Records calls for training, quality checks and disputes",
+   "A backup route: if the landline or internet line goes down, calls still go out",
+   "Answers out of hours with a menu and voicemail, so no customer call is lost"
+  ],
+  "for": "small businesses up to 50 staff"
+ },
+ "yeastar-s412": {
+  "summary": "A phone system that keeps your analog phones while moving to modern calling.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Records calls for training, quality checks and disputes",
+   "Answers out of hours with a menu and voicemail, so no customer call is lost"
+  ],
+  "for": "small businesses moving from an old switchboard"
+ },
+ "grandstream-ucm6300": {
+  "summary": "A phone and meetings system that scales up to 3,000 staff.",
+  "benefits": [
+   "Calls, video meetings and chat in one free app for desktop and mobile",
+   "Up to 450 calls at the same time",
+   "Answers out of hours with a menu and voicemail, so no customer call is lost"
+  ],
+  "for": "growing and large businesses"
+ },
+ "grandstream-ucm6300-audio": {
+  "summary": "A phone system for up to 1,500 staff, focused on reliable voice.",
+  "benefits": [
+   "Free app for desktop and mobile calls",
+   "A standby unit can take over if one fails",
+   "Analog ports keep working in a power cut"
+  ],
+  "for": "businesses that mainly need voice"
+ },
+ "grandstream-grp2603p": {
+  "summary": "A low-cost, sturdy desk phone that is quick to roll out to many desks.",
+  "benefits": [
+   "Cuts out background noise, so customers hear your staff, not the office",
+   "Set up and updated remotely by us, so no technician visit per desk",
+   "Hold a 5-way conference call from the phone"
+  ],
+  "for": "large roll-outs and general staff"
+ },
+ "grandstream-grp2614": {
+  "summary": "A professional desk phone with Wi-Fi and Bluetooth built in.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "40 one-touch buttons for colleagues and departments"
+  ],
+  "for": "office staff and team leads"
+ },
+ "grandstream-grp2616": {
+  "summary": "A high-end desk phone with a large colour screen for busy users.",
+  "benefits": [
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Large 4.3\" colour screen plus a second screen for buttons",
+   "Set up and updated remotely by us, so no technician visit per desk"
+  ],
+  "for": "team leads and busy users"
+ },
+ "grandstream-gxp1630": {
+  "summary": "A simple, budget desk phone for everyday calling.",
+  "benefits": [
+   "8 one-touch buttons to reach colleagues",
+   "Hold a 4-way conference call from the phone",
+   "Saves cabling: the computer plugs into the phone, so one network point serves both"
+  ],
+  "for": "general staff"
+ },
+ "grandstream-gxp2170": {
+  "summary": "A high-end phone for people who are on calls all day.",
+  "benefits": [
+   "Add side panels for up to 160 one-touch contacts",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "Saves cabling: the computer plugs into the phone, so one network point serves both"
+  ],
+  "for": "receptionists and busy users"
+ },
+ "grandstream-gxv3480": {
+  "summary": "A video phone for the desk: face-to-face calls and online meetings.",
+  "benefits": [
+   "Video calls and online meetings from the desk",
+   "Large 8\" touch screen",
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed"
+  ],
+  "for": "managers and remote teams"
+ },
+ "grandstream-dp750": {
+  "summary": "A cordless phone base: staff move around and keep talking.",
+  "benefits": [
+   "Range up to 50 m indoors and 300 m outdoors",
+   "Up to 5 handsets and 5 calls at once",
+   "Never miss a call when away from the desk"
+  ],
+  "for": "small offices, shops and farms"
+ },
+ "grandstream-wp826": {
+  "summary": "A cordless Wi-Fi phone for staff who never sit at a desk.",
+  "benefits": [
+   "12 hours of talk time on one charge",
+   "Works anywhere your Wi-Fi reaches",
+   "Hold a 5-way conference call from the handset"
+  ],
+  "for": "retail, logistics, healthcare and security"
+ },
+ "grandstream-gac2570": {
+  "summary": "A conference phone that hears everyone in the meeting room.",
+  "benefits": [
+   "Picks up voices up to 5 m away",
+   "Add 2 wireless microphones for big rooms",
+   "Natural conversation: both sides can talk at once"
+  ],
+  "for": "meeting rooms and boardrooms"
+ },
+ "grandstream-gvc3220": {
+  "summary": "A video meeting system for the boardroom.",
+  "benefits": [
+   "Joins meetings on most video platforms",
+   "Teams in different towns meet face to face",
+   "Saves travel time and cost"
+  ],
+  "for": "boardrooms and multi-site teams"
+ },
+ "grandstream-gxw4200": {
+  "summary": "Lets 16 to 48 existing analog phones work on a modern phone system.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Fax keeps working reliably",
+   "One box for a whole building"
+  ],
+  "for": "hotels, schools and large sites"
+ },
+ "grandstream-ht812v2": {
+  "summary": "A small adapter that connects 2 analog phones or a fax to modern calling.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Fax keeps working reliably",
+   "Low cost, fits anywhere"
+  ],
+  "for": "small offices and home workers"
+ },
+ "grandstream-guv3000": {
+  "summary": "Headsets that block background noise for clear calls from a computer.",
+  "benefits": [
+   "Noise-cancelling microphone: callers hear only the agent",
+   "Works with Teams, Zoom and other apps",
+   "Plug in by USB: no setup"
+  ],
+  "for": "call centre agents and remote workers"
+ },
+ "sangoma-pbxact-25": {
+  "summary": "Your company phone system in one box, for up to 25 staff.",
+  "benefits": [
+   "Answers out of hours with a menu and voicemail, so no customer call is lost",
+   "Queues and reports show how many calls were answered, missed and how fast",
+   "Can switch to a standby system automatically if it fails"
+  ],
+  "for": "small businesses"
+ },
+ "sangoma-pbxact-100": {
+  "summary": "Your company phone system in one box, for up to 100 staff.",
+  "benefits": [
+   "Answers out of hours with a menu and voicemail, so no customer call is lost",
+   "Queues and reports show how many calls were answered, missed and how fast",
+   "Can switch to a standby system automatically if it fails"
+  ],
+  "for": "mid-sized businesses and branches"
+ },
+ "sangoma-e510": {
+  "summary": "An all-inclusive phone system for up to 150 phones, no hidden extras.",
+  "benefits": [
+   "Voice, video, chat, call queues and reports all included",
+   "Works with Microsoft Teams",
+   "Faxes arrive as emails"
+  ],
+  "for": "small and growing businesses"
+ },
+ "sangoma-starbox-2500": {
+  "summary": "A phone system for up to 250 phones that records every call.",
+  "benefits": [
+   "Always-on call recording for quality and disputes",
+   "Two internet lines: if one fails, calls move to the other",
+   "Announcements to groups of phones"
+  ],
+  "for": "medium businesses"
+ },
+ "sangoma-p315": {
+  "summary": "An affordable desk phone for everyday calling.",
+  "benefits": [
+   "Saves cabling: the computer plugs into the phone, so one network point serves both",
+   "Call park and pickup: answer a colleague's ringing phone",
+   "Set up and updated remotely by us, so no technician visit per desk"
+  ],
+  "for": "general office staff"
+ },
+ "sangoma-p325": {
+  "summary": "A desk phone with one-touch buttons and a paging key.",
+  "benefits": [
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer",
+   "Make an announcement to the office at the touch of a button",
+   "See your voicemails on screen"
+  ],
+  "for": "office staff and reception"
+ },
+ "sangoma-p330": {
+  "summary": "A mid-range phone with Wi-Fi, Bluetooth and 12 one-touch buttons.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer"
+  ],
+  "for": "receptionists and team leads"
+ },
+ "sangoma-p370": {
+  "summary": "A premium phone with a 7\" touch screen, Wi-Fi and Bluetooth.",
+  "benefits": [
+   "Touch screen: as easy to use as a smartphone",
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Pairs with a mobile phone or Bluetooth headset"
+  ],
+  "for": "executives and managers"
+ },
+ "sangoma-h20": {
+  "summary": "A wireless headset: staff take calls up to about 100 m from the desk.",
+  "benefits": [
+   "Range up to about 100 m (325 ft)",
+   "All-day battery",
+   "Cuts out background noise, so customers hear your staff, not the office"
+  ],
+  "for": "call centre agents and busy staff"
+ },
+ "sangoma-hc120": {
+  "summary": "A comfortable two-ear headset for long shifts on calls.",
+  "benefits": [
+   "Noise-cancelling microphone: callers hear only the agent",
+   "Protects hearing from sudden loud sounds",
+   "Light shows when someone is on a call, so they are not interrupted"
+  ],
+  "for": "call centre agents"
+ },
+ "sangoma-vega-60g": {
+  "summary": "Connects existing analog phones, lines or ISDN to a modern phone system.",
+  "benefits": [
+   "Keep the analog phones and fax machines you already own: no need to replace them",
+   "Fax keeps working reliably",
+   "Fits in without rewiring"
+  ],
+  "for": "businesses keeping analog lines"
+ },
+ "sangoma-vega-100g": {
+  "summary": "Connects a digital (E1) line with up to 30 calls at once to a modern system.",
+  "benefits": [
+   "Keep your digital lines and numbers",
+   "Up to 30 calls at the same time",
+   "If the internet fails, phones can still call out"
+  ],
+  "for": "larger businesses with E1 lines"
+ },
+ "sangoma-vega-400g": {
+  "summary": "Connects up to 4 digital lines with up to 120 calls at once, with failover.",
+  "benefits": [
+   "Up to 120 calls at the same time",
+   "If the hardware fails, calls pass straight through to the lines",
+   "If the internet fails, phones can still call out"
+  ],
+  "for": "businesses that cannot afford downtime"
+ }
+}

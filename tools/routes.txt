@@ -1,0 +1,31 @@
+# path expected-status  (later runs update the expectations)
+/ 200
+/about 200
+/products 200
+/solutions 200
+/services 200
+/voip 200
+/fishafrica 302
+/cybersecurity 200
+/privacy-policy 200
+/privacy-policy#data-deletion 200
+/malawi-office 200
+/malawi/ 200
+# runbook routes, 404 until their pages exist
+/products/brand/yeastar 404
+/products/yeastar-sample 404
+/blog/sample-post 302
+/quote/details 404
+/quote/sent 302
+/support 200
+/installation 404
+/products/yealink-t54w 200
+/products/brand-new-unknown 404
+/products-preview 200
+/products/ip-phones 200
+/products/all 200
+/blog 200
+/blog/what-is-sip-trunking 200
+/quote 200
+/app/data/products/yealink.json 404
+/app/lib/products.php 404

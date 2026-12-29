@@ -1,5 +1,15 @@
 RewriteEngine On
 
+# Redesign routes (keep in step with router.php). A route whose page file does not exist yet gives 404.
+RewriteRule ^products/brand/([a-z0-9-]+)/?$ brand.php?brand=$1 [NC,QSA,L]
+RewriteRule ^products/(all|pbx|call-center|gateways|conferencing|ip-phones)/?$ catalogue.php?cat=$1 [NC,QSA,L]
+RewriteRule ^products/([a-z0-9-]+)/?$ product.php?slug=$1 [NC,QSA,L]
+RewriteRule ^blog/([a-z0-9-]+)/?$ post.php?slug=$1 [NC,QSA,L]
+RewriteRule ^quote/details/?$ quote-details.php [NC,QSA,L]
+RewriteRule ^quote/sent/?$ quote-sent.php [NC,QSA,L]
+RewriteCond %{DOCUMENT_ROOT}/sitemap.php -f
+RewriteRule ^sitemap\.xml$ sitemap.php [NC,L]
+
 # dose not apply to existing directories, meaning that if the folder exists on the server then don't change anything and don't run the rule.
 RewriteCond %{REQUEST_FILENAME} !-d
 
@@ -14,7 +24,7 @@ Options -Indexes
 
 # Internal files and folders are never served (answer 404 as if they did not exist):
 # notes, settings, development tools and the server setup.
-RedirectMatch 404 (?i)/(\.git|\.github|\.gitignore|\.playwright-mcp|graphify-out|docs|deploy|app/database|app/config\.php|README\.md|SECURITY\.md|router\.php)(/|$)
+RedirectMatch 404 (?i)/(\.git|\.github|\.gitignore|\.playwright-mcp|graphify-out|docs|deploy|app/database|app/partials|app/lib|app/data|app/config\.php|README\.md|SECURITY\.md|router\.php)(/|$)
 RedirectMatch 404 (?i)\.(bak|sql|md|log)$
 
 # Interim mitigation for CVE-2026-109618 ("php2shell" OOM RCE).

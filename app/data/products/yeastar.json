@@ -1,0 +1,274 @@
+[
+ {
+  "slug": "yeastar-p520",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "P520",
+  "type": "pbx",
+  "cards": [
+   "pbx",
+   "call-center"
+  ],
+  "summary": "A reliable, secure, and feature-rich IP PBX system for SMBs.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-p520-1.webp",
+   "/public/images/products/yeastar/yeastar-p520-2.webp",
+   "/public/images/products/yeastar/yeastar-p520-3.webp",
+   "/public/images/products/yeastar/yeastar-p520-4.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/P_Series/Yeastar_P-Series_PBX_System_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/ip-pbx/"
+ },
+ {
+  "slug": "yeastar-p550",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "P550",
+  "type": "pbx",
+  "cards": [
+   "pbx",
+   "call-center"
+  ],
+  "summary": "A reliable, secure, and feature-rich IP PBX system for SMBs.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-p550-1.webp",
+   "/public/images/products/yeastar/yeastar-p550-2.webp",
+   "/public/images/products/yeastar/yeastar-p550-3.webp",
+   "/public/images/products/yeastar/yeastar-p550-4.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/P_Series/Yeastar_P-Series_PBX_System_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/ip-pbx/"
+ },
+ {
+  "slug": "yeastar-p560",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "P560",
+  "type": "pbx",
+  "cards": [
+   "pbx",
+   "call-center"
+  ],
+  "summary": "A reliable, secure, and feature-rich IP PBX system for SMBs.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-p560-1.webp",
+   "/public/images/products/yeastar/yeastar-p560-2.webp",
+   "/public/images/products/yeastar/yeastar-p560-3.webp",
+   "/public/images/products/yeastar/yeastar-p560-4.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/P_Series/Yeastar_P-Series_PBX_System_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/ip-pbx/"
+ },
+ {
+  "slug": "yeastar-p570",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "P570",
+  "type": "pbx",
+  "cards": [
+   "pbx",
+   "call-center"
+  ],
+  "summary": "A reliable, secure, and feature-rich IP PBX system for SMBs.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-p570-1.webp",
+   "/public/images/products/yeastar/yeastar-p570-2.webp",
+   "/public/images/products/yeastar/yeastar-p570-3.webp",
+   "/public/images/products/yeastar/yeastar-p570-4.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/P_Series/Yeastar_P-Series_PBX_System_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/ip-pbx/"
+ },
+ {
+  "slug": "yeastar-ta400",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TA400",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "TA Series analog VoIP gateway (FXS); see page.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-ta400-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TA_Series_Analog_VoIP_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/fxs-voip-gateways/"
+ },
+ {
+  "slug": "yeastar-ta1600",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TA1600",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "TA Series FXS VoIP gateway, larger port count.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-ta1600-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TA_Series_Analog_VoIP_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/fxs-voip-gateways/"
+ },
+ {
+  "slug": "yeastar-ta2400",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TA2400",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "TA Series FXS VoIP gateway; used on the site to \"bridge the gap between VoIP and analog network\".",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-ta2400-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TA_Series_Analog_VoIP_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/fxs-voip-gateways/"
+ },
+ {
+  "slug": "yeastar-ta810",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TA810",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "TA Series FXO VoIP gateway (PSTN trunking for IP PBX).",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-ta810-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TA_Series_Analog_VoIP_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/fxo-voip-gateways/"
+ },
+ {
+  "slug": "yeastar-tg200",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TG200",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Connect 3G or 4G LTE to VoIP networks to provide two-way communication.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-tg200-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TG_Series_VoIP_GSM_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/voip-gsm-gateway/"
+ },
+ {
+  "slug": "yeastar-tg400",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TG400",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Connect 3G or 4G LTE to VoIP networks to provide two-way communication.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-tg400-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TG_Series_VoIP_GSM_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/voip-gsm-gateway/"
+ },
+ {
+  "slug": "yeastar-tg1600",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TG1600",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Connect 3G or 4G LTE to VoIP networks to provide two-way communication.",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-tg1600-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TG_Series_VoIP_GSM_Gateway_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/voip-gsm-gateway/"
+ },
+ {
+  "slug": "yeastar-te200",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TE200",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "TE Series PRI VoIP gateway (E1/T1 lines for IP PBX).",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-te200-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TE_Series_PRI_VoIP_Gateways_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/pri-voip-gateway/"
+ },
+ {
+  "slug": "yeastar-tb400",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "TB400",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "Page title: \"Yeastar TB200 & TB400 - BRI VoIP Gateway \\",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-tb400-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_TB_Series_BRI_VoIP_Gateways_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/bri-voip-gateway/"
+ },
+ {
+  "slug": "yeastar-s20",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "S20",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "Yeastar S20 VoIP PBX creates effective business communication experience for small business, connecting to traditional…",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-s20-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_S_Series_VoIP_PBX_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/s20-voip-pbx/"
+ },
+ {
+  "slug": "yeastar-s50",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "S50",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "Yeastar S50 VoIP PBX is a compact and full-featured IP-PBX that supports ISDN, PSTN, and GSM connectivity, providing…",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-s50-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_S_Series_VoIP_PBX_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/s50-voip-pbx/"
+ },
+ {
+  "slug": "yeastar-s412",
+  "brand": "yeastar",
+  "brand_name": "Yeastar",
+  "name": "S412",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "S412 is a flexible and modular VoIP PBX that provides enhancing communication platform with a powerful analog and VoIP…",
+  "photos": [
+   "/public/images/products/yeastar/yeastar-s412-1.webp"
+  ],
+  "datasheet": "https://www.yeastar.com/download/Yeastar_S_Series_VoIP_PBX_Datasheet_en.pdf",
+  "page": "https://www.yeastar.com/s412-voip-pbx/"
+ }
+]

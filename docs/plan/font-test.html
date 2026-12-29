@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skywave font test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Exo+2:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Urbanist:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap">
+<style>
+:root{--blue:#1f4d8f;--dark-blue:#163b6c;--dark:#0e1622;--light-bg:#f8f9fb;--muted:#5f6c7b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--light-bg);color:var(--dark);line-height:1.6;font-family:sans-serif;padding:16px}
+h1.page{font-size:1.2rem;margin-bottom:4px}.note{color:var(--muted);font-size:.85rem;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:start}
+.col{background:#fff;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.06);padding:14px;min-width:0}
+.label{background:var(--dark);color:#fff;border-radius:8px;padding:8px 10px;margin-bottom:12px;font-family:sans-serif}
+.label b{display:block}.label span{font-size:.72rem;opacity:.8}
+.nav{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:.85rem;padding-bottom:10px;border-bottom:1px solid #e3e7ee;margin-bottom:12px}
+.nav .logo{font-weight:700;margin-right:auto}.nav a{font-weight:500}.nav a.on{color:var(--dark-blue);font-weight:600}
+.hero{background:linear-gradient(to right,var(--dark-blue),#1f4d8f);color:#fff;border-radius:10px;padding:16px;margin-bottom:16px}
+.tag{font-size:.75rem;margin-bottom:8px}.hero h1{font-size:1.5rem;line-height:1.2;margin-bottom:8px;font-weight:700}.hero p{font-size:.85rem}
+h2{font-size:1.25rem;color:var(--dark-blue);margin-bottom:10px;font-weight:600}h2.sm{margin-top:16px}
+.card{border:1px solid #e3e7ee;border-radius:12px;padding:16px}.card h3{color:var(--dark-blue);margin-bottom:8px}
+.card p{color:var(--muted);margin-bottom:12px;font-size:.9rem}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:2px solid var(--blue);color:var(--dark-blue);font-weight:600;font-size:.9rem}
+.body{font-size:.92rem}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<h1 class="page">Skywave font test: Poppins (current) vs Exo 2, Outfit, Urbanist, Lexend</h1>
+<p class="note">Same real text from the current homepage in each font. Weights 400 to 700. Needs internet for Google Fonts.</p>
+<div class="grid">
+<section class="col" style="font-family:'Poppins',sans-serif">
+<div class="label"><b>Poppins</b><span>Current site font (reference)</span></div>
+<div class="nav"><span class="logo">SKYWAVE</span><a>Home</a><a>About</a><a>Products</a><a class="on">Solutions</a><a>Services</a></div>
+<div class="hero"><div class="tag">Making business communication <strong>Simple</strong>, <strong>Easy</strong>, <strong>Relevant</strong></div>
+<h1>Connecting businesses with communication that just works.</h1>
+<p>Skywave Technologies provides secure, scalable and tailored communication solutions from VoIP and contact center platforms to end-to-end business telephony.</p></div>
+<h2>What We Do Best</h2>
+<div class="card"><h3>Products</h3><p>Hardware &amp; software products including IP PBX, gateways, and endpoints from trusted brands.</p><a class="btn">View Products</a></div>
+<h2 class="sm">About Skywave</h2>
+<p class="body">Skywave Technologies delivers bespoke business communication systems across Zambia and beyond. We specialise in VoIP deployments, contact center solutions, and managed communication services that help businesses communicate reliably and reduce costs.</p>
+</section>
+<section class="col" style="font-family:'Exo 2',sans-serif">
+<div class="label"><b>Exo 2</b><span>Candidate</span></div>
+<div class="nav"><span class="logo">SKYWAVE</span><a>Home</a><a>About</a><a>Products</a><a class="on">Solutions</a><a>Services</a></div>
+<div class="hero"><div class="tag">Making business communication <strong>Simple</strong>, <strong>Easy</strong>, <strong>Relevant</strong></div>
+<h1>Connecting businesses with communication that just works.</h1>
+<p>Skywave Technologies provides secure, scalable and tailored communication solutions from VoIP and contact center platforms to end-to-end business telephony.</p></div>
+<h2>What We Do Best</h2>
+<div class="card"><h3>Products</h3><p>Hardware &amp; software products including IP PBX, gateways, and endpoints from trusted brands.</p><a class="btn">View Products</a></div>
+<h2 class="sm">About Skywave</h2>
+<p class="body">Skywave Technologies delivers bespoke business communication systems across Zambia and beyond. We specialise in VoIP deployments, contact center solutions, and managed communication services that help businesses communicate reliably and reduce costs.</p>
+</section>
+<section class="col" style="font-family:'Outfit',sans-serif">
+<div class="label"><b>Outfit</b><span>Candidate (current default in decisions.md)</span></div>
+<div class="nav"><span class="logo">SKYWAVE</span><a>Home</a><a>About</a><a>Products</a><a class="on">Solutions</a><a>Services</a></div>
+<div class="hero"><div class="tag">Making business communication <strong>Simple</strong>, <strong>Easy</strong>, <strong>Relevant</strong></div>
+<h1>Connecting businesses with communication that just works.</h1>
+<p>Skywave Technologies provides secure, scalable and tailored communication solutions from VoIP and contact center platforms to end-to-end business telephony.</p></div>
+<h2>What We Do Best</h2>
+<div class="card"><h3>Products</h3><p>Hardware &amp; software products including IP PBX, gateways, and endpoints from trusted brands.</p><a class="btn">View Products</a></div>
+<h2 class="sm">About Skywave</h2>
+<p class="body">Skywave Technologies delivers bespoke business communication systems across Zambia and beyond. We specialise in VoIP deployments, contact center solutions, and managed communication services that help businesses communicate reliably and reduce costs.</p>
+</section>
+<section class="col" style="font-family:'Urbanist',sans-serif">
+<div class="label"><b>Urbanist</b><span>Candidate</span></div>
+<div class="nav"><span class="logo">SKYWAVE</span><a>Home</a><a>About</a><a>Products</a><a class="on">Solutions</a><a>Services</a></div>
+<div class="hero"><div class="tag">Making business communication <strong>Simple</strong>, <strong>Easy</strong>, <strong>Relevant</strong></div>
+<h1>Connecting businesses with communication that just works.</h1>
+<p>Skywave Technologies provides secure, scalable and tailored communication solutions from VoIP and contact center platforms to end-to-end business telephony.</p></div>
+<h2>What We Do Best</h2>
+<div class="card"><h3>Products</h3><p>Hardware &amp; software products including IP PBX, gateways, and endpoints from trusted brands.</p><a class="btn">View Products</a></div>
+<h2 class="sm">About Skywave</h2>
+<p class="body">Skywave Technologies delivers bespoke business communication systems across Zambia and beyond. We specialise in VoIP deployments, contact center solutions, and managed communication services that help businesses communicate reliably and reduce costs.</p>
+</section>
+<section class="col" style="font-family:'Lexend',sans-serif">
+<div class="label"><b>Lexend</b><span>Candidate</span></div>
+<div class="nav"><span class="logo">SKYWAVE</span><a>Home</a><a>About</a><a>Products</a><a class="on">Solutions</a><a>Services</a></div>
+<div class="hero"><div class="tag">Making business communication <strong>Simple</strong>, <strong>Easy</strong>, <strong>Relevant</strong></div>
+<h1>Connecting businesses with communication that just works.</h1>
+<p>Skywave Technologies provides secure, scalable and tailored communication solutions from VoIP and contact center platforms to end-to-end business telephony.</p></div>
+<h2>What We Do Best</h2>
+<div class="card"><h3>Products</h3><p>Hardware &amp; software products including IP PBX, gateways, and endpoints from trusted brands.</p><a class="btn">View Products</a></div>
+<h2 class="sm">About Skywave</h2>
+<p class="body">Skywave Technologies delivers bespoke business communication systems across Zambia and beyond. We specialise in VoIP deployments, contact center solutions, and managed communication services that help businesses communicate reliably and reduce costs.</p>
+</section>
+</div></body></html>

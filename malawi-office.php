@@ -1,66 +1,43 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Skywave Malawi Office | Lilongwe</title>
-  <meta name="description" content="Visit or contact Skywave Technologies in Malawi: Plot 526 Songwe Street, New Area 12, Lilongwe. Tel +265 992 350 210, operations@mw.skywavetech.co.zm.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="public/css/fishafrica.css" type="text/css" media="all">
-  <link rel="stylesheet" href="public/css/offerings.css" type="text/css" media="all">
-  <link rel="icon" type="image/png" href="public/images/logo/favicon.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<?php
+$title = 'Skywave Malawi Office | Lilongwe';
+$description = 'Visit or contact Skywave Technologies in Malawi: Plot 526 Songwe Street, New Area 12, Lilongwe. Tel +265 992 350 210, operations@mw.skywavetech.co.zm.';
+$canonical = '/malawi-office';
+$css = [
+    '/public/css/fishafrica.css',
+    '/public/css/offerings.css',
+];
+$schema = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'LocalBusiness',
+        'name' => 'Skywave Technologies Limited (Malawi)',
+        'url' => 'https://mw.skywavetech.co.zm/',
+        'logo' => 'https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp',
+        'telephone' => '+265992350210',
+        'email' => 'operations@mw.skywavetech.co.zm',
+        'contactPoint' => [
+            '@type' => 'ContactPoint',
+            'contactType' => 'customer support',
+            'email' => 'helpdesk@mw.skywavetech.co.zm',
+        ],
+        'address' => [
+            '@type' => 'PostalAddress',
+            'streetAddress' => 'Plot 526 Songwe Street, New Area 12',
+            'postOfficeBoxNumber' => '30269',
+            'addressLocality' => 'Lilongwe',
+            'addressCountry' => 'MW',
+        ],
+    ],
+];
+$bodyClass = 'sw-page';
+$headerClass = 'transparent';
+$js = [
+    '/public/js/fishafrica.js',
+];
+require __DIR__ . '/app/partials/head.php';
+require __DIR__ . '/app/partials/header.php';
+?>
 
-  <!-- Malawi office (LocalBusiness) Schema -->
-  <script type="application/ld+json">
-      {
-          "@context": "https://schema.org",
-          "@type": "LocalBusiness",
-          "name": "Skywave Technologies Limited (Malawi)",
-          "url": "https://mw.skywavetech.co.zm/",
-          "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp",
-          "telephone": "+265992350210",
-          "email": "operations@mw.skywavetech.co.zm",
-          "contactPoint": {
-              "@type": "ContactPoint",
-              "contactType": "customer support",
-              "email": "helpdesk@mw.skywavetech.co.zm"
-          },
-          "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Plot 526 Songwe Street, New Area 12",
-              "postOfficeBoxNumber": "30269",
-              "addressLocality": "Lilongwe",
-              "addressCountry": "MW"
-          }
-      }
-  </script>
-</head>
-
-<body class="sw-page">
-    <!-- Navbar -->
-    <header class="transparent" id="navbar">
-      <div class="logo">
-        <img class="logo-dark" src="public/images/logo/skywave-tech-logo.webp" alt="Skywave Technologies">
-        <img class="logo-white" src="public/images/logo/skywave-logo-white.png" alt="Skywave Technologies">
-      </div>
-      <nav id="navMenu">
-        <a href="index">Home</a>
-        <a href="about">About</a>
-        <a href="products">Products</a>
-        <a href="solutions">Solutions</a>
-        <a href="services">Services</a>
-        <a href="index#why">Why Us</a>
-        <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-      </nav>
-      <button class="hamburger" id="menuBtn" aria-label="Open menu">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-      </button>
-    </header>
 
     <!-- Hero -->
     <section class="hero fa-hero sw-hero--split">
@@ -172,30 +149,5 @@
     </main>
 
     <!-- FOOTER -->
-    <footer>
-      <div class="footer-grid">
-        <div style="font-weight:700;">SKYWAVE</div>
-        <div class="footer-links">
-          <a href="about">About</a>
-          <a href="products">Products</a>
-          <a href="solutions">Solutions</a>
-          <a href="services">Services</a>
-          <a href="index#why">Why Us</a>
-          <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="malawi-office">Malawi Office</a>
-          <a href="privacy-policy">Privacy Policy</a>
-        </div>
-        <div class="footer-right">
-          <a href="index#contact">Contact Us</a>
-          <div>&copy; <?php echo date('Y'); ?> Skywave Technologies</div>
-        </div>
-      </div>
-    </footer>
 
-    <script src="public/js/fishafrica.js" type="text/javascript"></script>
-    <script src="public/js/nav.js" type="text/javascript"></script>
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/loader/1"></script>
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/assets_embed.js"></script>
-    <script defer="defer" src="public/js/click-to-call.js"></script>
-</body>
-</html>
+<?php require __DIR__ . '/app/partials/footer.php'; ?>

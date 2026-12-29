@@ -1,0 +1,280 @@
+[
+ {
+  "slug": "grandstream-ucm6300",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "UCM6300 Series",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "The UCM6300 series allows businesses to build powerful and scalable unified communication and collaboration solutions.",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-ucm6300-1.webp",
+   "/public/images/products/grandstream/grandstream-ucm6300-2.webp",
+   "/public/images/products/grandstream/grandstream-ucm6300-3.webp",
+   "/public/images/products/grandstream/grandstream-ucm6300-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_UCM6300_Series_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-pbxs/ucm-series-ip-pbxs/product/ucm6300-series-ip-pbx"
+ },
+ {
+  "slug": "grandstream-ucm6300-audio",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "UCM6300 Audio Series",
+  "type": "pbx",
+  "cards": [
+   "pbx"
+  ],
+  "summary": "The UCM6300 Audio series provides a high-end unified communications solution packed with an ecosystem of mobility…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-ucm6300-audio-1.webp",
+   "/public/images/products/grandstream/grandstream-ucm6300-audio-2.webp",
+   "/public/images/products/grandstream/grandstream-ucm6300-audio-3.webp",
+   "/public/images/products/grandstream/grandstream-ucm6300-audio-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/UCM6300_Audio_Series/Datasheet_UCM6300_Audio_Series_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-pbxs/ucm-series-ip-pbxs/product/ucm6300-audio-series-ip-pbx"
+ },
+ {
+  "slug": "grandstream-grp2603p",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GRP2603(P)",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The GRP2603 is an essential carrier-grade 3-line ip phone designed with zero-touch provisioning for mass deployment and…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-grp2603p-1.webp",
+   "/public/images/products/grandstream/grandstream-grp2603p-2.webp",
+   "/public/images/products/grandstream/grandstream-grp2603p-3.webp",
+   "/public/images/products/grandstream/grandstream-grp2603p-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GRP2603_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-essential-ip-phones/product/grp2603p"
+ },
+ {
+  "slug": "grandstream-grp2614",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GRP2614",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The GRP2614 is a professional 4-line carrier-grade IP phone designed with zero-touch provisioning for mass deployment…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-grp2614-1.webp",
+   "/public/images/products/grandstream/grandstream-grp2614-2.webp",
+   "/public/images/products/grandstream/grandstream-grp2614-3.webp",
+   "/public/images/products/grandstream/grandstream-grp2614-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GRP2614_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-professional-ip-phones/product/grp2614"
+ },
+ {
+  "slug": "grandstream-grp2616",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GRP2616",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The GRP2616 is a professional 6-line carrier-grade IP phone designed with zero-touch provisioning for mass deployment…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-grp2616-1.webp",
+   "/public/images/products/grandstream/grandstream-grp2616-2.webp",
+   "/public/images/products/grandstream/grandstream-grp2616-3.webp",
+   "/public/images/products/grandstream/grandstream-grp2616-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GRP2616_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-professional-ip-phones/product/grp2616"
+ },
+ {
+  "slug": "grandstream-gxp1630",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GXP1630",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The GXP1630 is an easy-to-use, basic IP Phone used primarily for low to medium call volumes and is equipped with…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-gxp1630-1.webp",
+   "/public/images/products/grandstream/grandstream-gxp1630-2.webp",
+   "/public/images/products/grandstream/grandstream-gxp1630-3.webp",
+   "/public/images/products/grandstream/grandstream-gxp1630-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/datasheet_gxp1630_english.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/gxp-series-ip-phones/gxp-series-basic-ip-phones/product/gxp1630"
+ },
+ {
+  "slug": "grandstream-gxp2170",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GXP2170",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The GXP2170 is a powerful High-End IP phone that is ideal for busy users who handle high call volumes with a suite of…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-gxp2170-1.webp",
+   "/public/images/products/grandstream/grandstream-gxp2170-2.webp",
+   "/public/images/products/grandstream/grandstream-gxp2170-3.webp",
+   "/public/images/products/grandstream/grandstream-gxp2170-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/datasheet_gxp2170_english.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/gxp-series-ip-phones/gxp-series-high-end-ip-phones/product/gxp2170"
+ },
+ {
+  "slug": "grandstream-gxv3480",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GXV3480",
+  "type": "conference",
+  "cards": [
+   "conferencing"
+  ],
+  "summary": "The GXV3480 IP Video Phone for Android combines a 16-line IP video phone with a multi-platform video collaboration…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-gxv3480-1.webp",
+   "/public/images/products/grandstream/grandstream-gxv3480-2.webp",
+   "/public/images/products/grandstream/grandstream-gxv3480-3.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/GXV3480/Datasheet_GXV3480_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-video-telephony/ip-video-phones-android/product/gxv3480"
+ },
+ {
+  "slug": "grandstream-dp750",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "DP750",
+  "type": "cordless",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The DP750 is a powerful DECT VoIP base station that pairs with up to 5 of Grandstream's DECT handsets to offer mobility…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-dp750-1.webp",
+   "/public/images/products/grandstream/grandstream-dp750-2.webp",
+   "/public/images/products/grandstream/grandstream-dp750-3.webp",
+   "/public/images/products/grandstream/grandstream-dp750-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/datasheet_dp750_english.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp750"
+ },
+ {
+  "slug": "grandstream-wp826",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "WP826",
+  "type": "cordless",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The WP826 is a cordless Wi-Fi phone equipped with integrated dual-band Wi-Fi 6, 12-hour talk time, an advanced antenna…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-wp826-1.webp",
+   "/public/images/products/grandstream/grandstream-wp826-2.webp",
+   "/public/images/products/grandstream/grandstream-wp826-3.webp",
+   "/public/images/products/grandstream/grandstream-wp826-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/WP826/Datasheet_WP826_English.pdf",
+  "page": "https://www.grandstream.com/products/ip-voice-telephony/wifi-cordless/product/wp826"
+ },
+ {
+  "slug": "grandstream-gac2570",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GAC2570",
+  "type": "conference",
+  "cards": [
+   "conferencing"
+  ],
+  "summary": "The GAC2570 is a full-duplex conferencing device featuring high-quality voice communication for meeting rooms, huddle…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-gac2570-1.webp",
+   "/public/images/products/grandstream/grandstream-gac2570-2.webp",
+   "/public/images/products/grandstream/grandstream-gac2570-3.webp",
+   "/public/images/products/grandstream/grandstream-gac2570-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/GAC2570/Datasheet_GAC2570_English.pdf",
+  "page": "https://www.grandstream.com/products/business-conferencing/audio-conferencing/product/gac2570"
+ },
+ {
+  "slug": "grandstream-gvc3220",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GVC3220",
+  "type": "conference",
+  "cards": [
+   "conferencing"
+  ],
+  "summary": "The GVC3220 is a high-end video conferencing system that provides an immersive video conferencing environment to…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-gvc3220-1.webp",
+   "/public/images/products/grandstream/grandstream-gvc3220-2.webp",
+   "/public/images/products/grandstream/grandstream-gvc3220-3.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GVC3220_English.pdf",
+  "page": "https://www.grandstream.com/products/business-conferencing/full-hd-conferencing/product/gvc3220"
+ },
+ {
+  "slug": "grandstream-gxw4200",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GXW4200 v2 Series",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "The GXW4200 v2 series are high-density FXS gateways that enable businesses of all sizes to create an easy-to-deploy…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-gxw4200-1.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GXW4200_series_v2_English.pdf",
+  "page": "https://www.grandstream.com/products/gateways-and-atas/voip-gateways/product/gxw4200-series"
+ },
+ {
+  "slug": "grandstream-ht812v2",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "HT812 v2",
+  "type": "gateway",
+  "cards": [
+   "gateways"
+  ],
+  "summary": "The HT812 v2 is an advanced 2-port analog telephone adapter (ATA) with 2 FXS ports and an integrated Gigabit NAT router.",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-ht812v2-1.webp",
+   "/public/images/products/grandstream/grandstream-ht812v2-2.webp",
+   "/public/images/products/grandstream/grandstream-ht812v2-3.webp",
+   "/public/images/products/grandstream/grandstream-ht812v2-4.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/HT812%20v2/datasheet_ht812%20V2_english.pdf",
+  "page": "https://www.grandstream.com/products/gateways-and-atas/analog-telephone-adaptors/product/ht812v2"
+ },
+ {
+  "slug": "grandstream-guv3000",
+  "brand": "grandstream",
+  "brand_name": "Grandstream",
+  "name": "GUV3000 / GUV3005",
+  "type": "headset",
+  "cards": [
+   "call-center"
+  ],
+  "summary": "The GUV3000 and GUV3005 are HD USB Headsets that pair with laptops, computers, IP phones and other devices to offer…",
+  "photos": [
+   "/public/images/products/grandstream/grandstream-guv3000-1.webp",
+   "/public/images/products/grandstream/grandstream-guv3000-2.webp"
+  ],
+  "datasheet": "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GUV3000_GUV3005_English.pdf",
+  "page": "https://www.grandstream.com/products/personal-collaboration-devices/headsets/product/guv3000-guv3005"
+ }
+]

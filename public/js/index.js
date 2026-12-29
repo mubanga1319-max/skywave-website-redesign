@@ -36,7 +36,7 @@ function resetAutoSlide() {
   clearInterval(autoSlide);
   autoSlide = setInterval(() => {
     showSlide(slideIndex + 1);
-  }, 5000);
+  }, 7000);
 }
 document.querySelector('.next').onclick = () => {
   showSlide(slideIndex + 1);
@@ -71,7 +71,7 @@ showSlide(slideIndex);
 // Auto slide every 5 seconds
 let autoSlide = setInterval(() => {
   showSlide(slideIndex + 1);
-}, 5000);
+}, 7000);
 
 
 // ===============================
@@ -181,6 +181,8 @@ function animateCounters() {
 }
 
 window.addEventListener('scroll', animateCounters);
+animateCounters();
+// on load: start the numbers if they are already on screen
 
 // ===============================
 // WEBRTC PLACEHOLDER (optional link)

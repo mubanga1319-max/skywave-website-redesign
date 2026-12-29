@@ -23,10 +23,22 @@ $pass = $setting('db_pass', 'DB_PASS', '');
 // Where booking notifications go
 $adminEmail = $setting('admin_email', 'ADMIN_EMAIL', 'support@skywavetech.co.zm');
 
+header('Content-Type: application/json');
+
+// Never show database details to the visitor: log them and send a generic message.
+function booking_fail(string $detail): void {
+    error_log('booking_process: ' . $detail);
+    http_response_code(500);
+    echo json_encode(['status' => 'error', 'message' => 'Sorry, we could not save your booking. Please call or WhatsApp us.']);
+    exit;
+}
+
 // Connect to database
-$conn = new mysqli($host, $user, $pass, $db);
-if ($conn->connect_error) {
-    die("Database connection failed: " . $conn->connect_error);
+mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+try {
+    $conn = @new mysqli($host, $user, $pass, $db); // @: the warning would show the server name
+} catch (mysqli_sql_exception $e) {
+    booking_fail('connect: ' . $e->getMessage());
 }
 
 // Get POST data and sanitize
@@ -42,10 +54,15 @@ function clean_input($data) {
 
 if ($name && filter_var($email, FILTER_VALIDATE_EMAIL)) {
     // Insert into DB
-    $stmt = $conn->prepare("INSERT INTO bookings (name, email, phone, message) VALUES (?, ?, ?, ?)");
-    $stmt->bind_param("ssss", $name, $email, $phone, $message);
-    $stmt->execute();
-    $stmt->close();
+    try {
+        $stmt = $conn->prepare("INSERT INTO bookings (name, email, phone, message) VALUES (?, ?, ?, ?)");
+        $stmt->bind_param("ssss", $name, $email, $phone, $message);
+        $stmt->execute();
+        $stmt->close();
+    } catch (mysqli_sql_exception $e) {
+        $conn->close();
+        booking_fail('insert: ' . $e->getMessage());
+    }
 
     // Clean inputs for email usage
     $cleanName = clean_input($name);
