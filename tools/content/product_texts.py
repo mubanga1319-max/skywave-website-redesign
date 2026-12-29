@@ -161,10 +161,35 @@ T = {
    ["Keep your digital lines and numbers", "Up to 30 calls at the same time", "If the internet fails, phones can still call out"], "larger businesses with E1 lines"),
  "sangoma-vega-400g": ("Connects up to 4 digital lines with up to 120 calls at once, with failover.",
    ["Up to 120 calls at the same time", "If the hardware fails, calls pass straight through to the lines", "If the internet fails, phones can still call out"], "businesses that cannot afford downtime"),
+ # ---- Fanvil desk phones ----
+ "fanvil-v50p": ("A simple, low-cost desk phone for everyday calls.",
+   [LINES2, "Powered by the network cable: no separate charger", "Clear HD voice on every call"], "staff with light call use"),
+ "fanvil-v60p": ("An entry-level desk phone with a clear colour screen.",
+   [LINES4, "Easy to read colour screen", "Clear HD voice on every call"], "general office staff"),
+ "fanvil-v62g": ("A business desk phone with a larger colour screen and fast network ports.",
+   [LINES4, CABLE, "Clear HD voice on every call"], "busy office staff"),
+ "fanvil-v64": ("A colour-screen desk phone with Wi-Fi and Bluetooth built in.",
+   [WIFI, BT, LINES4], "managers and staff who move desks"),
+ "fanvil-v65": ("An executive desk phone with an adjustable screen, Wi-Fi and Bluetooth.",
+   [TILT, WIFI, BT], "executives and managers"),
+ "fanvil-v67": ("A flagship video phone with an adjustable touch screen.",
+   ["See the person you are talking to", TILT, "Touch screen that is quick to learn"], "executives, managers and remote workers"),
+ "fanvil-x3u-pro": ("An affordable colour-screen desk phone that works with a wireless headset.",
+   [LINES4, HEADSET, "Clear HD voice on every call"], "general office staff"),
+ "fanvil-x5u": ("A desk phone with two colour screens and lit one-touch line buttons.",
+   [KEYS, LINES4, "Clear HD voice on every call"], "reception and team leaders"),
+ "fanvil-x210": ("A high-volume desk phone with many one-touch buttons for colleagues.",
+   [KEYS, BT, "Handles a heavy flow of calls"], "reception and switchboard staff"),
+ "fanvil-x2p": ("A call centre phone designed for agents on calls all day.",
+   ["Large colour screen: agents see call details at a glance", "Powered by the network cable: no separate charger", "Clear HD voice on every call"], "call centre agents"),
+ "fanvil-h1": ("A compact hotel room phone with one-touch service buttons.",
+   ["Guests reach reception or room service with one button", "Powered by the network cable: no separate charger", "Keeps the cost of fitting many rooms down"], "hotel rooms"),
+ "fanvil-h3w": ("A Wi-Fi phone for places where running cables is difficult.",
+   [WIFI, "Clear HD voice on every call", "Suits shared areas and guest rooms"], "hotels, shops and hospitals"),
 }
 
 root = pathlib.Path(__file__).resolve().parents[2]
-slugs = [p["slug"] for b in ("yealink", "yeastar", "grandstream", "sangoma")
+slugs = [p["slug"] for b in ("yealink", "yeastar", "fanvil", "grandstream", "sangoma")
          for p in json.loads((root / f"app/data/products/{b}.json").read_text())]
 missing = [s for s in slugs if s not in T]
 extra = [s for s in T if s not in slugs]

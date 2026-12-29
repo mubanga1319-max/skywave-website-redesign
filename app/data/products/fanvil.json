@@ -1,0 +1,224 @@
+[
+ {
+  "slug": "fanvil-v50p",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "V50P",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Fanvil V50P is a stylish, high-performance basic-level IP phone with a 2.3-inch (132x64) dot-matrix screen.",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-v50p-1.webp",
+   "/public/images/products/fanvil/fanvil-v50p-2.webp",
+   "/public/images/products/fanvil/fanvil-v50p-3.webp",
+   "/public/images/products/fanvil/fanvil-v50p-4.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20261020/16296pj46b.pdf",
+  "page": "https://www.fanvil.com/products/p1/v%20series%20ip%20phone/20241231/9348.html"
+ },
+ {
+  "slug": "fanvil-v60p",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "V60P",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Fanvil V60P/V60W is a sleek and reliable basic-level IP phone.",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-v60p-1.webp",
+   "/public/images/products/fanvil/fanvil-v60p-2.webp",
+   "/public/images/products/fanvil/fanvil-v60p-3.webp",
+   "/public/images/products/fanvil/fanvil-v60p-4.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20261020/1630zpv2pd.pdf",
+  "page": "https://www.fanvil.com/products/p1/v%20series%20ip%20phone/20241231/9349.html"
+ },
+ {
+  "slug": "fanvil-v62g",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "V62G",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Fanvil V62G is a stylish and user-friendly business IP phone.",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-v62g-1.webp",
+   "/public/images/products/fanvil/fanvil-v62g-2.webp",
+   "/public/images/products/fanvil/fanvil-v62g-3.webp",
+   "/public/images/products/fanvil/fanvil-v62g-4.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20241231/161368x0jx.pdf",
+  "page": "https://www.fanvil.com/products/p1/v%20series%20ip%20phone/20240813/9015.html"
+ },
+ {
+  "slug": "fanvil-v64",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "V64",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "V64 is more than an efficient telephone but a delicate work of art, providing a smart and smooth business communication…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-v64-1.webp",
+   "/public/images/products/fanvil/fanvil-v64-2.webp",
+   "/public/images/products/fanvil/fanvil-v64-3.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20241231/161166p066.pdf",
+  "page": "https://www.fanvil.com/products/p1/v%20series%20ip%20phone/20220321/7301.html"
+ },
+ {
+  "slug": "fanvil-v65",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "V65",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "V65 is more than an efficient telephone but a delicate work of art, providing a smart and smooth business communication…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-v65-1.webp",
+   "/public/images/products/fanvil/fanvil-v65-2.webp",
+   "/public/images/products/fanvil/fanvil-v65-3.webp",
+   "/public/images/products/fanvil/fanvil-v65-4.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20260608/2009pztjvt.pdf",
+  "page": "https://www.fanvil.com/products/p1/v%20series%20ip%20phone/20220321/7300.html"
+ },
+ {
+  "slug": "fanvil-v67",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "V67",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "V67 is more than an efficient telephone but also a delicate work of art, which provides a more intelligent and elegant…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-v67-1.webp",
+   "/public/images/products/fanvil/fanvil-v67-2.webp",
+   "/public/images/products/fanvil/fanvil-v67-3.webp",
+   "/public/images/products/fanvil/fanvil-v67-4.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20260608/2010z4n42v.pdf",
+  "page": "https://www.fanvil.com/products/p1/v%20series%20ip%20phone/20220321/7299.html"
+ },
+ {
+  "slug": "fanvil-x3u-pro",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "X3U Pro",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "X3U Pro is an entry-level color screen IP Phone.",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-x3u-pro-1.webp",
+   "/public/images/products/fanvil/fanvil-x3u-pro-2.webp",
+   "/public/images/products/fanvil/fanvil-x3u-pro-3.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20230727/13412280h0.pdf",
+  "page": "https://www.fanvil.com/products/p1/xu/20220425/7489.html"
+ },
+ {
+  "slug": "fanvil-x5u",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "X5U",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Featuring two color displays and newly added line keys with LED light, Fanvil X5U provides the direct access to…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-x5u-1.webp",
+   "/public/images/products/fanvil/fanvil-x5u-2.webp",
+   "/public/images/products/fanvil/fanvil-x5u-3.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20241231/16154p6fxt.pdf",
+  "page": "https://www.fanvil.com/products/p1/xu/20210921/5048.html"
+ },
+ {
+  "slug": "fanvil-x210",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "X210",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "X210 is a high-end enterprise IP phone for users who need to get access to flexible and advanced features to handle…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-x210-1.webp",
+   "/public/images/products/fanvil/fanvil-x210-2.webp",
+   "/public/images/products/fanvil/fanvil-x210-3.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20220908/1537hhbpr4.pdf",
+  "page": "https://www.fanvil.com/products/p1/x/20210921/5040.html"
+ },
+ {
+  "slug": "fanvil-x2p",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "X2P",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "The X2P is a special design call center IP phone which offers high Ratio and Professional Design, provides unique foot…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-x2p-1.webp",
+   "/public/images/products/fanvil/fanvil-x2p-2.webp",
+   "/public/images/products/fanvil/fanvil-x2p-3.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20230727/111004hv0b.pdf",
+  "page": "https://www.fanvil.com/products/p1/x/20210921/5038.html"
+ },
+ {
+  "slug": "fanvil-h1",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "H1",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "Fanvil H1 is a hotel IP phone with a cost-effective, multi-function, and elegant appearance.",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-h1-1.webp",
+   "/public/images/products/fanvil/fanvil-h1-2.webp",
+   "/public/images/products/fanvil/fanvil-h1-3.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20240508/1339prfd28.pdf",
+  "page": "https://www.fanvil.com/products/p1/h%20xiliejiudianhuaji/20230214/8366.html"
+ },
+ {
+  "slug": "fanvil-h3w",
+  "brand": "fanvil",
+  "brand_name": "Fanvil",
+  "name": "H3W",
+  "type": "desk-phone",
+  "cards": [
+   "ip-phones"
+  ],
+  "summary": "As a Wi-Fi IP phone with HD audio, Fanvil H3W can deliver you a smoother communication experience without cabling…",
+  "photos": [
+   "/public/images/products/fanvil/fanvil-h3w-1.webp",
+   "/public/images/products/fanvil/fanvil-h3w-2.webp",
+   "/public/images/products/fanvil/fanvil-h3w-3.webp",
+   "/public/images/products/fanvil/fanvil-h3w-4.webp"
+  ],
+  "datasheet": "https://www.fanvil.com/upload/files/20250522/1649rpdlt4.pdf",
+  "page": "https://www.fanvil.com/products/p1/h%20xiliejiudianhuaji/20210921/5058.html"
+ }
+]
