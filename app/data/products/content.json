@@ -323,6 +323,114 @@
   ],
   "for": "small businesses moving from an old switchboard"
  },
+ "fanvil-v50p": {
+  "summary": "A simple, low-cost desk phone for everyday calls.",
+  "benefits": [
+   "Take a second call while on the first: hold one caller, answer the other",
+   "Powered by the network cable: no separate charger",
+   "Clear HD voice on every call"
+  ],
+  "for": "staff with light call use"
+ },
+ "fanvil-v60p": {
+  "summary": "An entry-level desk phone with a clear colour screen.",
+  "benefits": [
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Easy to read colour screen",
+   "Clear HD voice on every call"
+  ],
+  "for": "general office staff"
+ },
+ "fanvil-v62g": {
+  "summary": "A business desk phone with a larger colour screen and fast network ports.",
+  "benefits": [
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Saves cabling: the computer plugs into the phone, so one network point serves both",
+   "Clear HD voice on every call"
+  ],
+  "for": "busy office staff"
+ },
+ "fanvil-v64": {
+  "summary": "A colour-screen desk phone with Wi-Fi and Bluetooth built in.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone"
+  ],
+  "for": "managers and staff who move desks"
+ },
+ "fanvil-v65": {
+  "summary": "An executive desk phone with an adjustable screen, Wi-Fi and Bluetooth.",
+  "benefits": [
+   "Screen tilts to a comfortable angle: easier on long days",
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Pairs with a mobile phone or Bluetooth headset"
+  ],
+  "for": "executives and managers"
+ },
+ "fanvil-v67": {
+  "summary": "A flagship video phone with an adjustable touch screen.",
+  "benefits": [
+   "See the person you are talking to",
+   "Screen tilts to a comfortable angle: easier on long days",
+   "Touch screen that is quick to learn"
+  ],
+  "for": "executives, managers and remote workers"
+ },
+ "fanvil-x3u-pro": {
+  "summary": "An affordable colour-screen desk phone that works with a wireless headset.",
+  "benefits": [
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Works with a wireless headset, so staff can talk hands-free and move around",
+   "Clear HD voice on every call"
+  ],
+  "for": "general office staff"
+ },
+ "fanvil-x5u": {
+  "summary": "A desk phone with two colour screens and lit one-touch line buttons.",
+  "benefits": [
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer",
+   "One person can juggle several calls: hold, transfer and switch without dropping anyone",
+   "Clear HD voice on every call"
+  ],
+  "for": "reception and team leaders"
+ },
+ "fanvil-x210": {
+  "summary": "A high-volume desk phone with many one-touch buttons for colleagues.",
+  "benefits": [
+   "One-touch buttons to call or transfer to colleagues, and see who is busy before you transfer",
+   "Pairs with a mobile phone or Bluetooth headset",
+   "Handles a heavy flow of calls"
+  ],
+  "for": "reception and switchboard staff"
+ },
+ "fanvil-x2p": {
+  "summary": "A call centre phone designed for agents on calls all day.",
+  "benefits": [
+   "Large colour screen: agents see call details at a glance",
+   "Powered by the network cable: no separate charger",
+   "Clear HD voice on every call"
+  ],
+  "for": "call centre agents"
+ },
+ "fanvil-h1": {
+  "summary": "A compact hotel room phone with one-touch service buttons.",
+  "benefits": [
+   "Guests reach reception or room service with one button",
+   "Powered by the network cable: no separate charger",
+   "Keeps the cost of fitting many rooms down"
+  ],
+  "for": "hotel rooms"
+ },
+ "fanvil-h3w": {
+  "summary": "A Wi-Fi phone for places where running cables is difficult.",
+  "benefits": [
+   "Connects by Wi-Fi: put a desk anywhere, no new network cable needed",
+   "Clear HD voice on every call",
+   "Suits shared areas and guest rooms"
+  ],
+  "for": "hotels, shops and hospitals"
+ },
  "grandstream-ucm6300": {
   "summary": "A phone and meetings system that scales up to 3,000 staff.",
   "benefits": [
