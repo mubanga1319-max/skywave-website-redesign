@@ -4,7 +4,7 @@
  *   $headerClass  optional class for <header>; 'transparent' also shows the white logo
  *                 (used over a dark photo banner).
  * The ids navbar, navMenu and menuBtn are used by nav.js and the page scripts.
- * nav.js marks the current tab; /voip, /fishafrica and /cybersecurity highlight Solutions.
+ * nav.js marks the current tab; /voip, /fishafrica and /cybersecurity highlight Solutions; /call-insights highlights Services.
  */
 if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) { // opened directly: not a page
     http_response_code(404);

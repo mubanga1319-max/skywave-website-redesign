@@ -90,6 +90,21 @@ require __DIR__ . '/app/partials/header.php';
             </ul>
             <a href="https://www.skywavetech.cloud/appointment" class="fa-card-link" target="_blank" rel="noopener">Schedule a call</a>
           </article>
+
+          <article class="fa-card">
+            <div class="fa-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+            </div>
+            <h3>Call Insights</h3>
+            <p>Find out how many calls you miss, when you are busiest and who keeps calling back.</p>
+            <ul class="fa-features">
+              <li>Answered and missed calls</li>
+              <li>Your busiest hours</li>
+              <li>Repeat callers</li>
+              <li>A clear monthly report</li>
+            </ul>
+            <a href="/call-insights" class="fa-card-link">See how it works</a>
+          </article>
         </div>
       </section>
 

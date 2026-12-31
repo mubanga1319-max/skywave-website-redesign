@@ -35,7 +35,7 @@
 
   // Pages that have no tab of their own highlight their closest parent tab.
   // (Products, Solutions and Services now have their own tabs.)
-  var NAV_ALIASES = { voip: "solutions", fishafrica: "solutions", cybersecurity: "solutions" };
+  var NAV_ALIASES = { voip: "solutions", fishafrica: "solutions", cybersecurity: "solutions", "call-insights": "services" };
 
   links.forEach(function (link) {
     var raw = (link.getAttribute("href") || "").trim();
@@ -80,7 +80,7 @@
   if (!pageTab && NAV_ALIASES[currentPage]) {
     var aliasHref = NAV_ALIASES[currentPage];
     links.forEach(function (link) {
-      if (!pageTab && (link.getAttribute("href") || "").trim() === aliasHref) {
+      if (!pageTab && pageKey((link.getAttribute("href") || "").trim()) === aliasHref) {
         pageTab = link;
       }
     });

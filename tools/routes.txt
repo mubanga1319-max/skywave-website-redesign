@@ -4,6 +4,7 @@
 /products 200
 /solutions 200
 /services 200
+/call-insights 200
 /voip 200
 /fishafrica 302
 /cybersecurity 200

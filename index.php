@@ -144,6 +144,17 @@ require __DIR__ . '/app/partials/header.php';
       </div>
     </section>
 
+    <!-- CALL INSIGHTS TEASER -->
+    <section class="sw-ci-teaser" aria-labelledby="ci-teaser">
+      <div class="sw-ci-teaser__box">
+        <div>
+          <h2 id="ci-teaser">Call Insights</h2>
+          <p>Find out how many calls you miss, when you are busiest and who keeps calling back.</p>
+        </div>
+        <a class="sw-btn sw-btn--light" href="/call-insights">See how it works</a>
+      </div>
+    </section>
+
     <!-- WHY CHOOSE US -->
     <section class="section" id="why">
       <div class="section-head">
