@@ -32,8 +32,8 @@ const SW_QUOTE_PBX = [
     'yeastar-p520' => 20, 'yeastar-p550' => 50, 'yeastar-p560' => 200, 'yeastar-p570' => 500,
 ];
 const SW_QUOTE_PBX_ALT = [
-    'yeastar-s20' => 20, 'yeastar-s50' => 50, 'sangoma-pbxact-25' => 25, 'sangoma-pbxact-100' => 100,
-    'sangoma-e510' => 150, 'sangoma-starbox-2500' => 250, 'grandstream-ucm6300-audio' => 1500, 'grandstream-ucm6300' => 3000,
+    'yeastar-s20' => 20, 'yeastar-s50' => 50,
+    'grandstream-ucm6300-audio' => 1500, 'grandstream-ucm6300' => 3000,
 ];
 
 /** Trim text and cut it to $max characters (UTF-8 safe, without the mbstring extension). */
@@ -150,12 +150,12 @@ function sw_quote_suggest(array $a): array
         if ($desk > 0) {
             $out[] = sw_quote_line('desk', 'Desk phones', $desk, 'One per staff member' . ($a['managers'] || $a['mobile'] ? ' at a desk' : ''), [
                 'yealink-t33g' => 'Recommended', 'yealink-t31p' => 'Budget', 'yealink-t43u' => 'More buttons',
-                'grandstream-grp2614' => 'Alternative', 'sangoma-p325' => 'Alternative',
+                'grandstream-grp2614' => 'Alternative',
             ], $existing);
         }
         if ($a['managers'] > 0) {
             $out[] = sw_quote_line('manager', 'Manager phones', $a['managers'], 'Premium phone for managers', [
-                'yealink-t54w' => 'Recommended', 'yealink-t57w' => 'Touch screen', 'sangoma-p370' => 'Alternative', 'grandstream-gxp2170' => 'Alternative',
+                'yealink-t54w' => 'Recommended', 'yealink-t57w' => 'Touch screen', 'grandstream-gxp2170' => 'Alternative',
             ]);
         }
         if ($a['mobile'] > 0) {
@@ -168,7 +168,7 @@ function sw_quote_suggest(array $a): array
     // 3. Headsets for agents
     if ($cc && $a['agents'] > 0) {
         $out[] = sw_quote_line('headset', 'Headsets', $a['agents'], 'One per call centre agent', [
-            'sangoma-hc120' => 'Recommended', 'sangoma-h20' => 'Wireless', 'grandstream-guv3000' => 'Alternative',
+            'grandstream-guv3000' => 'Recommended',
         ]);
     }
 
@@ -185,7 +185,7 @@ function sw_quote_suggest(array $a): array
         }
         if (isset($l['landline'])) {
             $out[] = sw_quote_line('fxo', 'Gateway for landlines', 1, 'Keeps your current landline numbers',
-                ['yeastar-ta810' => 'Recommended', 'sangoma-vega-60g' => 'Alternative']);
+                ['yeastar-ta810' => 'Recommended']);
         }
         if (isset($l['sim'])) {
             $n = max(1, $a['sim_count'] ?: 2);
@@ -196,11 +196,11 @@ function sw_quote_suggest(array $a): array
         }
         if (isset($l['e1'])) {
             $out[] = sw_quote_line('e1', 'Gateway for the E1 / PRI line', 1, 'Keeps the digital line and its numbers',
-                ['yeastar-te200' => 'Recommended', 'sangoma-vega-100g' => 'Alternative', 'sangoma-vega-400g' => 'With failover']);
+                ['yeastar-te200' => 'Recommended']);
         }
         if (isset($l['isdn'])) {
             $out[] = sw_quote_line('isdn', 'Gateway for ISDN lines', 1, 'Keeps the ISDN lines and numbers',
-                ['yeastar-tb400' => 'Recommended', 'sangoma-vega-60g' => 'Alternative']);
+                ['yeastar-tb400' => 'Recommended']);
         }
         if (isset($l['internet'])) {
             $out[] = sw_quote_service('trunk', 'Internet calling lines (SIP trunk)', 1, 'Calls over the internet', 'Sales to size the number of channels.');

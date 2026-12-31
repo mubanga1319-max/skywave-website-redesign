@@ -139,7 +139,7 @@ require __DIR__ . '/app/partials/header.php';
           <div class="fa-cta-buttons">
             <a href="https://www.skywavetech.cloud/appointment" class="btn primary fa-cta-btn" target="_blank" rel="noopener">Schedule a Call</a>
             <a href="https://wa.me/260765651728" class="btn alt fa-cta-btn" target="_blank" rel="noopener">WhatsApp Us</a>
-            <a href="mailto:support@skywavetech.co.zm" class="btn alt fa-cta-btn">Email Support</a>
+            <a href="mailto:helpdesk@skywavetech.co.zm" class="btn alt fa-cta-btn">Email Support</a>
           </div>
         </div>
       </section>

@@ -68,7 +68,7 @@ require __DIR__ . '/app/partials/header.php';
           </article>
 
           <article class="fa-card">
-            <a class="sw-cat-img" href="/products/call-center" tabindex="-1" aria-hidden="true"><img src="/public/images/products/sangoma/sangoma-hc120-1.webp" alt="Call centre headset" width="1000" height="750" loading="lazy"></a>
+            <a class="sw-cat-img" href="/products/call-center" tabindex="-1" aria-hidden="true"><img src="/public/images/products/grandstream/grandstream-guv3000-1.webp" alt="Call centre headset" width="1000" height="750" loading="lazy"></a>
             <h3>Call Center Systems</h3>
             <p>Call center platforms that streamline customer interactions and help your agents handle high call volumes with ease.</p>
             <ul class="fa-features">
@@ -133,7 +133,6 @@ require __DIR__ . '/app/partials/header.php';
           <li><a href="/products/all#yeastar"><img src="/public/images/brands/yeast.png" alt="Yeastar" loading="lazy"></a></li>
           <li><a href="/products/all#fanvil"><img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil" loading="lazy"></a></li>
           <li><a href="/products/all#grandstream"><img src="/public/images/brands/grand.png" alt="Grandstream" loading="lazy"></a></li>
-          <li><a href="/products/all#sangoma"><img src="/public/images/brands/sang.png" alt="Sangoma" loading="lazy"></a></li>
         </ul>
       </section>
 

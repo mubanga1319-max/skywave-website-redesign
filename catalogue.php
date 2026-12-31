@@ -23,7 +23,7 @@ foreach ($list as $p) {
 }
 
 $title = $types[$cat] . ' | Skywave Technologies Zambia';
-$description = $types[$cat] . ' from Yealink, Yeastar, Fanvil, Grandstream and Sangoma, supplied, installed and supported by Skywave Technologies in Zambia.';
+$description = $types[$cat] . ' from Yealink, Yeastar, Fanvil and Grandstream, supplied, installed and supported by Skywave Technologies in Zambia.';
 $canonical = '/products/' . $cat;
 $css = ['/public/css/fishafrica.css', '/public/css/offerings.css'];
 $bodyClass = 'sw-page';
