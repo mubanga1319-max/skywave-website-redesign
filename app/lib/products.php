@@ -14,7 +14,6 @@ const SW_BRANDS = [
     'yeastar' => 'Yeastar',
     'fanvil' => 'Fanvil',
     'grandstream' => 'Grandstream',
-    'sangoma' => 'Sangoma',
 ];
 
 // The cards on the Products page, in page order.

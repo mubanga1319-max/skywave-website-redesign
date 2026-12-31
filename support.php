@@ -1,8 +1,8 @@
 <?php
 /**
  * Support page: /support. Contacts, the support we offer, priorities and response, self-checks, FAQ.
- * Answers marked with $tbc still need management to confirm (docs/plan/drafts.md 7.1); search "sw_tbc(" before going live.
- * Email: support@ and helpdesk@ both create Odoo helpdesk tickets; the page shows support@ only.
+ * Answers flagged true in $faq still need management to confirm; they are highlighted on the page.
+ * Email: tickets go to helpdesk@ (decided 31 Dec 2026).
  */
 $e = fn($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
 $tbc = fn(string $text, string $note = 'to confirm') => '<span class="sw-tbc" title="' . $e($note) . '">' . $e($text) . '</span>';
@@ -11,7 +11,7 @@ $phone = '+260 971 260 061';
 $phoneHref = 'tel:+260971260061';
 $whatsapp = '+260 765 651 728';
 $whatsappHref = 'https://wa.me/260765651728?text=' . rawurlencode('Hello Skywave Support, ');
-$email = 'support@skywavetech.co.zm';
+$email = 'helpdesk@skywavetech.co.zm';
 $emailHref = 'mailto:' . $email . '?subject=' . rawurlencode('Support request: ') . '&body=' . rawurlencode(
     "Company:\nYour name and phone number:\nWhat is wrong (one line, all users, one site?):\nWhen did it start:\nAnything on the phone screen:\n");
 
@@ -19,8 +19,8 @@ $faq = [
     ['How do I log a support ticket?', 'Send an email to ' . $email . '. It goes straight into our ticket system, so nothing gets lost. For anything urgent, call or WhatsApp us as well.', false],
     ['What counts as urgent?', 'When nobody can make or receive calls, or a whole system or site is down. Call or WhatsApp us straight away; please do not only send an email.', false],
     ['Can you add a new user, phone or extension, or change our call menu?', 'Yes. These are normal requests: email us with the details and we will schedule the change.', false],
-    ['Do you offer support contracts?', 'To confirm with management: whether we offer monthly or yearly support contracts, and what they include.', true],
-    ['Do you support phones and systems you did not supply?', 'To confirm with management: whether we support equipment bought elsewhere, and on what terms.', true],
+    ['Do you offer support contracts?', 'Yes. Support contracts are available across our range of solutions, shaped around how your business works. Talk to our team about the level of cover you need.', false],
+    ['Do you support phones and systems you did not supply?', 'Support for equipment bought elsewhere is available across our range of solutions. Send us the make and model and our team will confirm the level of cover.', false],
 ];
 
 $title = 'Support | Skywave Technologies Zambia';

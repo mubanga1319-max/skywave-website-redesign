@@ -44,7 +44,7 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
         </div>
-        <img class="sw-hero-bg" src="/public/images/home/hero-office-team.webp" alt="" style="object-position:60% 60%">
+        <img class="sw-hero-bg" src="/public/images/home/hero-office-team.webp" alt="" style="object-position:60% 5%">
         </div>
 
         <div class="slide slide2 sw-slide-cover">
@@ -129,14 +129,14 @@ require __DIR__ . '/app/partials/header.php';
         </div>
 
         <div class="card">
-          <img class="sw-card-photo" src="/public/images/home/card-services.webp" alt="Warehouse worker on a wireless DECT phone" loading="lazy">
+          <img class="sw-card-photo" src="/public/images/home/card-services.webp" alt="Engineer on a phone call on site" loading="lazy">
           <h3>Services</h3>
           <p>Installation, integration, and managed VoIP services tailored to your business.</p>
           <a class="sw-btn sw-btn--alt" href="/services">Explore Services</a>
         </div>
 
         <div class="card">
-          <img class="sw-card-photo" src="/public/images/home/card-solutions.webp" alt="Video call on a monitor-mounted camera" loading="lazy">
+          <img class="sw-card-photo" src="/public/images/home/card-solutions.webp" alt="A woman on a video call on her laptop" loading="lazy">
           <h3>Solutions</h3>
           <p>Contact center, call routing, and unified communication systems for customer-focused businesses.</p>
           <a class="sw-btn sw-btn--alt" href="/solutions">See Solutions</a>
@@ -151,7 +151,7 @@ require __DIR__ . '/app/partials/header.php';
       </div>
 
       <div class="sw-split sw-split--flip">
-        <div class="sw-split-photo sw-reveal" data-reveal="left"><img src="/public/images/home/people-why.webp" alt="Colleagues working together at a table" width="960" height="640" loading="lazy"></div>
+        <div class="sw-split-photo sw-reveal" data-reveal="left"><img src="/public/images/home/people-why.webp" alt="Colleagues looking at a laptop together" width="960" height="640" loading="lazy"></div>
       <div class="features">
         <div class="card">
           <span class="sw-why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
@@ -328,7 +328,6 @@ require __DIR__ . '/app/partials/header.php';
         <li><a href="/products/all#yeastar"><img src="/public/images/brands/yeast.png" alt="Yeastar" loading="lazy"></a></li>
         <li><a href="/products/all#fanvil"><img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil" loading="lazy"></a></li>
         <li><a href="/products/all#grandstream"><img src="/public/images/brands/grand.png" alt="Grandstream" loading="lazy"></a></li>
-        <li><a href="/products/all#sangoma"><img src="/public/images/brands/sang.png" alt="Sangoma" loading="lazy"></a></li>
       </ul>
     </section>
 
@@ -356,7 +355,7 @@ require __DIR__ . '/app/partials/header.php';
         </div>
       </div>
       </div>
-      <div class="sw-split-photo sw-reveal" data-reveal="right"><img src="/public/images/home/people-contact.webp" alt="A man talking on his phone in an office" width="960" height="640" loading="lazy"></div>
+      <div class="sw-split-photo sw-reveal" data-reveal="right"><img src="/public/images/home/people-contact.webp" alt="A man talking on his phone while working on a laptop" width="960" height="640" loading="lazy"></div>
       </div>
 
       <div class="contact-grid contact-grid-emails">

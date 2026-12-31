@@ -55,7 +55,7 @@ require __DIR__ . '/app/partials/header.php';
         <?php $vaptImg = 'public/images/cybersecurity/vapt.jpg'; $hasImg = file_exists(__DIR__ . '/' . $vaptImg); ?>
         <div class="cyber-why<?php echo $hasImg ? ' has-img' : ''; ?>">
           <?php if ($hasImg): ?>
-          <img class="cyber-photo" src="<?php echo $vaptImg; ?>" alt="Two IT specialists reviewing code on a laptop" loading="lazy" width="960" height="641">
+          <img class="cyber-photo" src="<?php echo $vaptImg; ?>" alt="Two colleagues looking at a laptop" loading="lazy" width="960" height="641">
           <?php endif; ?>
         <div class="cyber-reasons">
           <div class="cyber-reason">
